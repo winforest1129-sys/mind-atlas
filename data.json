@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-03 12:54",
+ "generated": "2026-12-03 22:33",
  "nodes": [
   {
    "id": "1948 Shannon",
@@ -1306,6 +1306,37 @@
    "stub": false
   },
   {
+   "id": "1994 Freeston",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Why do people worry?",
+     "url": "https://doi.org/10.1016/0191-8869(94)90048-5",
+     "note": "書誌のみ（2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/1994 Freeston.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "1994",
+    "著者": "Freeston MH・Rhéaume J・Letarte H・Dugas MJ・Ladouceur R",
+    "雑誌": "Personality and Individual Differences 17(6):791-802",
+    "DOI": "10.1016/0191-8869(94)90048-5",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-03）",
+    "本文": "取得できず"
+   },
+   "sections": {
+    "これは何か": "**Why do people worry?**\n\nFreeston MH・Rhéaume J・Letarte H・Dugas MJ・Ladouceur R（1994）／ *Personality and Individual Differences 17(6):791-802*",
+    "この地図で": "- 人はなぜ心配するのか、という問いから [[不確実性不耐性]] と [[不確実性不耐性尺度]] が生まれた原典\n- !!PubMed に無い。Crossref で書誌だけ確かめた。中身は読んでいない!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "1994 Irwin",
    "type": "論文",
    "confidence": "確認済",
@@ -1622,6 +1653,37 @@
    "sections": {
     "これは何か": "**Role of REM sleep and dream variables in the prediction of remission from depression**\n\nCartwright R・Young MA・Mercer P・Bears M（1998）／ *Psychiatry Research 80(3):249-255*",
     "この地図で": "- 夫婦が別居した**61人**を、別居の直後と1年後に、3晩ずつ睡眠を記録してベックの抑うつ尺度を測った\n- 1年後の抑うつの得点の分散の49%を、最初の抑うつの得点と、睡眠と夢の3つの変数（最初のレム睡眠の眼球運動の密度・最初の夢の感情の強さ・レム睡眠から起こして聞いた否定的な夢の数）で説明できた\n- ==最初に抑うつだった39人では、**夜の前半に否定的な夢が多く、後半に少ない**人ほど、1年後に回復していた==（判別分析で71.8%を正しく分類）\n- 著者の解釈＝夜の初めの否定的な夢は、眠りの中で気分を整える過程が進んでいるしるし。夜の終わりまで続くのは、その過程が終わりきらないしるし\n- !!動画との食い違い!!。動画は「元配偶者の夢をより多く、感情的により激しく見ていた人ほど回復が良かった」と言う。この論文で効いていたのは**夢の感情の強さ**と**否定的な夢が夜のどこに来るか**で、「元配偶者が出てくるか」は要旨に無い。元配偶者が夢に出ることの話は [[1991 Cartwright]] のほう",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "1998 Dugas",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Generalized anxiety disorder - a preliminary test of a conceptual model",
+     "url": "https://doi.org/10.1016/s0005-7967(97)00070-3",
+     "note": "要旨を確かめた（PMID 9613027・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/1998 Dugas.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "1998",
+    "著者": "Dugas MJ・Gagnon F・Ladouceur R・Freeston MH",
+    "雑誌": "Behaviour Research and Therapy 36(2):215-226",
+    "DOI": "10.1016/s0005-7967(97)00070-3",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Generalized anxiety disorder: a preliminary test of a conceptual model**\n\nDugas MJ・Gagnon F・Ladouceur R・Freeston MH（1998）／ *Behaviour Research and Therapy 36(2):215-226*",
+    "この地図で": "- 4要素＝不確実性不耐性・心配についての信念・問題への構えの弱さ・認知的回避\n- 患者24人と健常20人。==IU が2群を分けるいちばんの要素==。4要素で82%を正しく分類した\n- !!小さな標本の判別分析で、モデルの「予備的な」検証!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -2116,6 +2178,37 @@
    "stub": false
   },
   {
+   "id": "2000 Ladouceur",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Experimental manipulation of intolerance of uncertainty - a study of a theoretical model of worry",
+     "url": "https://doi.org/10.1016/s0005-7967(99)00133-3",
+     "note": "要旨を確かめた（PMID 10957827・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2000 Ladouceur.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2000",
+    "著者": "Ladouceur R・Gosselin P・Dugas MJ",
+    "雑誌": "Behaviour Research and Therapy 38(9):933-941",
+    "DOI": "10.1016/s0005-7967(99)00133-3",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Experimental manipulation of intolerance of uncertainty: a study of a theoretical model of worry**\n\nLadouceur R・Gosselin P・Dugas MJ（2000）／ *Behaviour Research and Therapy 38(9):933-941*",
+    "この地図で": "- 賭けの課題で IU を上げる群（21人）と下げる群（21人）\n- ==IU を上げた群のほうが心配が強かった==。IU が心配の原因でありうることの最初の手がかり\n- !!各群21人の1本の実験。因果を言い切るには細い!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2000 Nader",
    "type": "論文",
    "confidence": "確認済",
@@ -2534,6 +2627,37 @@
    "sections": {
     "これは何か": "**Successful aging**\n\nVaillant GE・Mukamal K（2001）／ *American Journal of Psychiatry 158(6):839-847*",
     "この地図で": "- 思春期の**男子**の2つのコホート（大学生237人・都市中心部の若者332人）を60年、または亡くなるまで追った\n- 70〜80歳の「良い老い」は、50歳より前の変数で予測できた。本人がある程度コントロールできる7つ（飲酒・喫煙・**結婚の安定**・運動・BMI・対処のしかた・教育）をそろえると、変えられない要因で効いたのは**うつ**だけ\n- ==この論文で前に出ているのは「関係」だけではない==。飲酒・喫煙・対処のしかたが並ぶ",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2002 Buhr",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The Intolerance of Uncertainty Scale - psychometric properties of the English version",
+     "url": "https://doi.org/10.1016/s0005-7967(01)00092-4",
+     "note": "要旨を確かめた（PMID 12186356・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2002 Buhr.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2002",
+    "著者": "Buhr K・Dugas MJ",
+    "雑誌": "Behaviour Research and Therapy 40(8):931-945",
+    "DOI": "10.1016/s0005-7967(01)00092-4",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The Intolerance of Uncertainty Scale: psychometric properties of the English version**\n\nBuhr K・Dugas MJ（2002）／ *Behaviour Research and Therapy 40(8):931-945*",
+    "この地図で": "- 4因子＝不確かさはストレスで心を乱す・行動できなくさせる・不確かな出来事は悪く避けるべき・不確かなのは不公平\n- 内的一貫性が高く、5週間の再検査信頼性が良い。心配・うつ・不安の尺度との収束的妥当性と弁別的妥当性",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -4124,6 +4248,37 @@
    "sections": {
     "これは何か": "**Empirical, Theoretical, and Practical Advantages of the HEXACO Model of Personality Structure**\n\nAshton & Lee（2007）／ *Personality and Social Psychology Review*",
     "この地図で、どこに効いているか": "**引いているのは 3 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[HEXACO]]** ── 6因子を立てる理論的な根拠を述べた論文。doi 10.1177/1088868306294907。2026-08-31に書誌を確認\n- **[[HEXACOの協調性]]** ── 協調性を正直さ-謙虚さとともに互恵的利他行動に結びつける説明。二次的な解説を通して確認\n- **[[HEXACOの情動性]]** ── 情動性を血縁利他行動に結びつける理論的説明。この点は二次的な解説を通して確認したもので、原論文そのものには当たっていない",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2007 Carleton",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Fearing the unknown - a short version of the Intolerance of Uncertainty Scale",
+     "url": "https://doi.org/10.1016/j.janxdis.2006.03.014",
+     "note": "要旨を確かめた（PMID 16647833・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2007 Carleton.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2007",
+    "著者": "Carleton RN・Norton MA・Asmundson GJ",
+    "雑誌": "Journal of Anxiety Disorders 21(1):105-117",
+    "DOI": "10.1016/j.janxdis.2006.03.014",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Fearing the unknown: a short version of the Intolerance of Uncertainty Scale**\n\nCarleton RN・Norton MA・Asmundson GJ（2007）／ *Journal of Anxiety Disorders 21(1):105-117*",
+    "この地図で": "- 定義＝==悪い出来事が起きる可能性を、その確率にかかわらず受け入れがたいと考える傾向==\n- IUS-27 は4因子と5因子で揺れ、項目間の相関が高すぎた → 12項目2因子（不安の成分と回避の成分）に絞った\n- 学部生の2標本。原版とよく相関し、内的一貫性も保たれた",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -6395,6 +6550,37 @@
    "stub": false
   },
   {
+   "id": "2011 Gentes",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "A meta-analysis of the relation of intolerance of uncertainty to symptoms of generalized anxiety disorder、 major depressive disorder、 and obsessive-compulsive disorder",
+     "url": "https://doi.org/10.1016/j.cpr.2011.05.001",
+     "note": "要旨を確かめた（PMID 21664339・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2011 Gentes.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2011",
+    "著者": "Gentes EL・Ruscio AM",
+    "雑誌": "Clinical Psychology Review 31(6):923-933",
+    "DOI": "10.1016/j.cpr.2011.05.001",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**A meta-analysis of the relation of intolerance of uncertainty to symptoms of generalized anxiety disorder, major depressive disorder, and obsessive-compulsive disorder**\n\nGentes EL・Ruscio AM（2011）／ *Clinical Psychology Review 31(6):923-933*",
+    "この地図で": "- GAD 研究の定義で56効果量・OCD 研究の定義で29効果量\n- ==相関は全般性不安症 .57・うつ .53・強迫症 .50==。全般性不安症が強迫症より強いだけで、ほかに差は無い\n- !!横断の相関だけ!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2011 Herre",
    "type": "論文",
    "confidence": "確認済",
@@ -6520,6 +6706,37 @@
    "sections": {
     "これは何か": "**Depression scores associate with chronotype and social jetlag in a rural population**\n\nLevandovski R・Dantas G・Fernandes LC・Caumo W・Torres I・Roenneberg T ほか（2011）／ *Chronobiology International 28(9):771-778*",
     "この地図で": "- ブラジルの農村の4051人。ベック抑うつ質問票（BDI）とミュンヘン・クロノタイプ質問票\n- 夜型ほど BDI が高い（喫煙とは独立）。==社会的時差ぼけが**2時間を超える**人で BDI が有意に高い==。31〜40歳でとくに目立つ\n- !!横断研究!!。因果は縦断研究で確かめるべきだと著者ら自身が書く",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2011 McEvoy",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Achieving certainty about the structure of intolerance of uncertainty in a treatment-seeking sample with anxiety and depression",
+     "url": "https://doi.org/10.1016/j.janxdis.2010.08.010",
+     "note": "要旨を確かめた（PMID 20828984・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2011 McEvoy.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2011",
+    "著者": "McEvoy PM・Mahoney AE",
+    "雑誌": "Journal of Anxiety Disorders 25(1):112-122",
+    "DOI": "10.1016/j.janxdis.2010.08.010",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Achieving certainty about the structure of intolerance of uncertainty in a treatment-seeking sample with anxiety and depression**\n\nMcEvoy PM・Mahoney AE（2011）／ *Journal of Anxiety Disorders 25(1):112-122*",
+    "この地図で": "- 不安とうつで治療を求める463人。確認的因子分析で5つのモデルを比べた\n- ==前向きの不安と抑制性の不安の2因子==がいちばん合った\n- 神経症的傾向とほかの症状を統制しても、IU はすべての症状の尺度に固有の説明力を残した",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -6984,6 +7201,37 @@
    "stub": false
   },
   {
+   "id": "2012 Hirsh",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Psychological entropy - a framework for understanding uncertainty-related anxiety",
+     "url": "https://doi.org/10.1037/a0026767",
+     "note": "要旨を確かめた（PMID 22250757・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2012 Hirsh.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2012",
+    "著者": "Hirsh JB・Mar RA・Peterson JB",
+    "雑誌": "Psychological Review 119(2):304-320",
+    "DOI": "10.1037/a0026767",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Psychological entropy: a framework for understanding uncertainty-related anxiety**\n\nHirsh JB・Mar RA・Peterson JB（2012）／ *Psychological Review 119(2):304-320*",
+    "この地図で": "- エントロピーを人の情報処理に当てはめた不確かさのモデル（EMU）\n- 中身は [[心理的エントロピー]] に書いた",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2012 Iliff",
    "type": "論文",
    "confidence": "確認済",
@@ -7177,6 +7425,37 @@
    "sections": {
     "これは何か": "**On the Function of Boredom**\n\nBench SW・Lench HC（2013）／ *Behavioral Sciences 3(3):459-472*",
     "この地図で": "- **[[退屈]]** の**機能説**。==退屈しているとき (1) いまの課題への注意が下がり (2) 経験は負で嫌悪的 (3) 自律神経の覚醒が上がって代わりを追う準備をする==。動画の「3点セット」はこの要旨どおり\n- 著者ら自身が「**限られた既存文献**」と書き・実験研究を求めている＝動画の「有力な仮説であって定説ではない」と同じ温度",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2013 Brown（三重脆弱性モデル）",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Evaluation of the unique and specific contributions of dimensions of the triple vulnerability model to the prediction of DSM-IV anxiety and mood disorder constructs",
+     "url": "https://doi.org/10.1016/j.beth.2012.11.002",
+     "note": "要旨を確かめた（PMID 23611077・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2013 Brown（三重脆弱性モデル）.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2013",
+    "著者": "Brown TA・Naragon-Gainey K",
+    "雑誌": "Behavior Therapy 44(2):277-292",
+    "DOI": "10.1016/j.beth.2012.11.002",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Evaluation of the unique and specific contributions of dimensions of the triple vulnerability model to the prediction of DSM-IV anxiety and mood disorder constructs**\n\nBrown TA・Naragon-Gainey K（2013）／ *Behavior Therapy 44(2):277-292*",
+    "この地図で": "- バーローの三重脆弱性モデル＝一般的な生物学的脆弱性（神経症的傾向など）・一般的な心理的脆弱性（統制感）・不調ごとの心理的脆弱性\n- 臨床の700人で構造方程式モデル\n- ==神経症的傾向はすべての不調に直接効いた。思考と行為の融合は強迫症に特異的だった。しかし IU は全般性不安症を有意に予測せず、ほかの不調に効いていた==",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -7402,6 +7681,37 @@
    "sections": {
     "これは何か": "**The Dark Triad of Personality: A 10 Year Review**\n\nFurnham ら（3名）（2013）／ *Social and Personality Psychology Compass*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[ダーク・トライアド]]** ── 提唱から10年の総説",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2013 Grupe",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Uncertainty and anticipation in anxiety - an integrated neurobiological and psychological perspective",
+     "url": "https://doi.org/10.1038/nrn3524",
+     "note": "要旨を確かめた（PMID 23783199・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2013 Grupe.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2013",
+    "著者": "Grupe DW・Nitschke JB",
+    "雑誌": "Nature Reviews Neuroscience 14(7):488-501",
+    "DOI": "10.1038/nrn3524",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective**\n\nGrupe DW・Nitschke JB（2013）／ *Nature Reviews Neuroscience 14(7):488-501*",
+    "この地図で": "- 不確かな将来の脅威は、避けることも和らげることも妨げるので不安を生む\n- 適応的な予期反応に欠かせない**5つの過程**を挙げ、その神経の実装の変化が病的な不安の不適応な反応になると提案\n- !!要旨には5つの中身が書かれていない。PMC で全文が読める!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -9804,6 +10114,37 @@
    "stub": false
   },
   {
+   "id": "2016 Carleton（未知への恐怖）",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Fear of the unknown - One fear to rule them all?",
+     "url": "https://doi.org/10.1016/j.janxdis.2016.03.011",
+     "note": "要旨を確かめた（PMID 27067453・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2016 Carleton（未知への恐怖）.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2016",
+    "著者": "Carleton RN",
+    "雑誌": "Journal of Anxiety Disorders 41:5-21",
+    "DOI": "10.1016/j.janxdis.2016.03.011",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Fear of the unknown: One fear to rule them all?**\n\nCarleton RN（2016）／ *Journal of Anxiety Disorders 41:5-21*",
+    "この地図で": "- 「未知への恐怖は根本の恐怖の一つ、あるいは唯一の根本の恐怖かもしれない」という命題を挑発的に立てて検討\n- 根本の恐怖を見分ける歴史的な基準を改め、いくつかの候補の恐怖をその基準で評価した\n- !!論理的な議論による総説。実験で確かめたものではない!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2016 Clementz",
    "type": "論文",
    "confidence": "確認済",
@@ -10719,6 +11060,37 @@
    "stub": false
   },
   {
+   "id": "2017 Brown（摂食障害）",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Intolerance of Uncertainty in Eating Disorders - A Systematic Review and Meta-Analysis",
+     "url": "https://doi.org/10.1002/erv.2523",
+     "note": "要旨を確かめた（PMID 28544668・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Brown（摂食障害）.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Brown M・Robinson L・Campione GC・Wuensch K・Hildebrandt T・Micali N",
+    "雑誌": "European Eating Disorders Review 25(5):329-343",
+    "DOI": "10.1002/erv.2523",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Intolerance of Uncertainty in Eating Disorders: A Systematic Review and Meta-Analysis**\n\nBrown M・Robinson L・Campione GC・Wuensch K・Hildebrandt T・Micali N（2017）／ *European Eating Disorders Review 25(5):329-343*",
+    "この地図で": "- 摂食障害の女性は健常の対照より IUS が高い（標準化平均差 1.90）\n- 神経性やせ症 2.16・神経性過食症 2.03",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2017 Crockett",
    "type": "論文",
    "confidence": "確認済",
@@ -10985,6 +11357,37 @@
    "sections": {
     "これは何か": "**Towards a consensus regarding global signal regression for resting state functional connectivity MRI**\n\nMurphy & Fox（2017）／ *NeuroImage*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[逆相関は前処理でも生まれる]]** ── ==対立していた二人が共著で書いた総説。==GSRの利点と落とし穴を整理しているが、!!逆相関が主に生物学的なのか人工産物なのかについては決定的な合意には至っていない。!!2026-09-08に確認",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2017 Peters",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Uncertainty and stress - Why it causes diseases and how it is mastered by the brain",
+     "url": "https://doi.org/10.1016/j.pneurobio.2017.05.004",
+     "note": "要旨を確かめた（PMID 28576664・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Peters.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Peters A・McEwen BS・Friston K",
+    "雑誌": "Progress in Neurobiology 156:164-188",
+    "DOI": "10.1016/j.pneurobio.2017.05.004",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Uncertainty and stress: Why it causes diseases and how it is mastered by the brain**\n\nPeters A・McEwen BS・Friston K（2017）／ *Progress in Neurobiology 156:164-188*",
+    "この地図で": "- 自由エネルギー原理にもとづき、ストレスの本質＝**不確かさ**（エントロピー＝期待される驚き）と定義\n- 不確かさを減らすには脳のエネルギーが要る。脳は自分のエネルギーを優先する（利己的な脳）ので、不確かな時期には体に余分なエネルギーを求める\n- 減らしきれないと脳のエネルギー危機が続き、アロスタティック負荷として記憶障害・動脈硬化・糖尿病などに至る\n- !!理論の総説。不確かさの度合いの個人差（IU）を直接扱ってはいない!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -11658,6 +12061,37 @@
    "stub": false
   },
   {
+   "id": "2018 Osmanağaoğlu",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Intolerance of Uncertainty、 anxiety、 and worry in children and adolescents - A meta-analysis",
+     "url": "https://doi.org/10.1016/j.jad.2017.07.035",
+     "note": "要旨を確かめた（PMID 28802117・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2018 Osmanağaoğlu.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2018",
+    "著者": "Osmanağaoğlu N・Creswell C・Dodd HF",
+    "雑誌": "Journal of Affective Disorders 225:80-90",
+    "DOI": "10.1016/j.jad.2017.07.035",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Intolerance of Uncertainty, anxiety, and worry in children and adolescents: A meta-analysis**\n\nOsmanağaoğlu N・Creswell C・Dodd HF（2018）／ *Journal of Affective Disorders 225:80-90*",
+    "この地図で": "- 31研究。IU は不安の分散の36%、心配の40%を説明した\n- !!1本を除いて横断研究・多くは地域の標本・英語の論文だけ!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2018 Patzelt",
    "type": "論文",
    "confidence": "確認済",
@@ -11824,6 +12258,37 @@
    "sections": {
     "これは何か": "**Temporal development of the gut microbiome in early childhood from the TEDDY study**\n\nStewart, Ajami, O'Brien ら（ベイラー医科大学ほか・TEDDY 研究）（2018）／ *Nature* 562:583-588（PMC で全文が読める）",
     "この地図で、どこに効いているか": "- 本 p.111「約一〇〇〇人の乳児から一定期間にわたって採取した便サンプル一万二〇〇〇件を解析した研究」＝903人・16S 12,005検体の元論文とみられる（!!本は論文名を挙げていない・大河の同定。TEDDY 研究は本来、1型糖尿病の研究!!）\n- 要旨＝腸内細菌は三相で進む＝**発達期（3〜14か月）・移行期（15〜30か月）・安定期（31〜46か月）**。本 p.112〜113 の「3〜14か月」「15〜30か月」と一致\n- ==母乳（完全でも部分でも）が、腸内細菌の構造と最も強く関連した要因。ビフィズス菌（B. breve・B. bifidum）が多く、授乳をやめると成熟が早まる==\n- ==分娩方法は発達期に有意。経膣分娩の乳児はバクテロイデス（特に B. fragilis）が多い。バクテロイデスが多いと、分娩方法によらず多様性と成熟が進んだ==。地域・きょうだい・ペットも関係\n- !!要旨は「母乳が最大の要因」の理由を述べない。本の「母乳は腸内細菌の餌」は別の知識（本の説明）。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2018 Tanovic",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Intolerance of uncertainty - Neural and psychophysiological correlates of the perception of uncertainty as threatening",
+     "url": "https://doi.org/10.1016/j.cpr.2018.01.001",
+     "note": "要旨を確かめた（PMID 29331446・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2018 Tanovic.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2018",
+    "著者": "Tanovic E・Gee DG・Joormann J",
+    "雑誌": "Clinical Psychology Review 60:87-99",
+    "DOI": "10.1016/j.cpr.2018.01.001",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Intolerance of uncertainty: Neural and psychophysiological correlates of the perception of uncertainty as threatening**\n\nTanovic E・Gee DG・Joormann J（2018）／ *Clinical Psychology Review 60:87-99*",
+    "この地図で": "- IU＝真の脅威の確率にかかわらず不確かさを脅威と知覚すること。関連する概念を統制してもうつと不安に固有に結びつき、症状を前向きに予測する\n- ==前部島皮質と扁桃体の反応が大きい==・報酬とエラーへの事象関連電位の変化・驚愕反応はまちまち・安全の学習の弱さ（驚愕と皮膚電気反応）",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -12020,6 +12485,37 @@
    "sections": {
     "これは何か": "**A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable.**\n\nColes ら（3名）（2019）／ *Psychological Bulletin*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[顔面フィードバック仮説]]** ── 効果は小さくばらつく、というメタ分析。2026-09-03に確認",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2019 Correa",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The role of intolerance of uncertainty in current and remitted internalizing and externalizing psychopathology",
+     "url": "https://doi.org/10.1016/j.janxdis.2019.01.001",
+     "note": "要旨を確かめた（PMID 30639836・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2019 Correa.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2019",
+    "著者": "Correa KA・Liu H・Shankman SA",
+    "雑誌": "Journal of Anxiety Disorders 62:68-76",
+    "DOI": "10.1016/j.janxdis.2019.01.001",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The role of intolerance of uncertainty in current and remitted internalizing and externalizing psychopathology**\n\nCorrea KA・Liu H・Shankman SA（2019）／ *Journal of Anxiety Disorders 62:68-76*",
+    "この地図で": "- 地域の517人に診断面接と IUS-12\n- 神経症的傾向を統制しても、IU は現在の恐怖系と苦痛系の不調で高く、外在化の不調では高くなかった\n- ==寛解した恐怖系の人でも高いまま==。下位尺度では抑制性の IU のほうが内在化とより確かに結びつく",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -12561,6 +13057,37 @@
     "これは何か": "**Lateralized Deficits of Disgust Processing After Insula-Basal Ganglia Damage**\n\nHoltmann ら（7名）（2020）／ *Frontiers in Psychology*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[島皮質]]** ── 嫌悪処理の障害には側性化がある、という整理。単純な「島皮質＝嫌悪」ではない。2026-09-02に確認",
     "本文を読んで分かったこと（2026-09-10）": "読んだのは Introduction・Results・Discussion。検査バッテリーの細部（Methods）は読んでいない。\n\n### まず、誰が書いたか\n\n==最終著者は Straube。つまり [[島皮質]] に「反証例」として書いた Straube ら2010（右半球損傷で嫌悪は無傷）の本人たち。==\n「左は障害・右は無傷」というばらつきを、**同じ研究室が側性化として整理し直した**論文。\nCalder 2000（患者NK・左）と自分たちの 2010（右）が矛盾しない、という説明を出している。\n\n### 何をしたか\n\n- 島皮質＋基底核に**片側**の損傷を持つ患者、**左 4 名・右 4 名**（全員男性）と、健常対照 19 名（全員男性）\n- 5 つの基本情動（嫌悪・怒り・喜び・悲しみ・恐れ）について、顔の認識・場面への反応・日常での頻度と強さの質問紙、\n  嫌悪だけは嫌悪感受性質問紙（QADS）も\n- ==単一の検査では、患者群どうしを分けられなかった（すべて P ≧ 0.069）==。\n  そこで検査をまとめた**合成得点**（z の平均）を情動ごとに作り、それで比べている\n\n### 結果\n\n| 群 | 嫌悪の合成得点（z） | 対照との比較 |\n|---|---|---|\n| 左損傷 | −0.49 | 低い（P=0.029） |\n| 対照 | −0.02 | ── |\n| 右損傷 | **+0.57** | !!高い!!（P=0.008） |\n\n左と右の差は P<0.001、ベイズ因子 BF10=7。他の 4 情動の合成得点には群差なし。\n損傷体積や視空間記憶を共変量にしても左右差は残った（ただし片側検定・P=0.04 のものを含む）。\n\n### 著者らの説明（仮説）\n\n左島皮質＝副交感神経の表象／右島皮質＝交感神経の表象（Craig 2005）で、\n嫌悪の立ち上がりには副交感神経の賦活が要る（Levenson 2014）。\nだから左が壊れると嫌悪が弱まり、右が壊れると左が脱抑制されて**嫌悪がむしろ強まる**、という筋。\n!!これは説明であって、この研究で自律神経は測っていない。!! 著者らも「今後の検証が要る」と書いている。\n\n### !!読むときの歯止め!!\n\n- ==n=4 対 4。== 著者ら自身が「最大の限界」「予備的で検証が要る」と明記している\n- 単一検査で分かれず、**合成得点でだけ分かれた**。合成のしかた（どの検査を足すか）が結果を左右しうると著者らも認めている\n- 右損傷群が対照より**高い**という結果は、「島皮質が嫌悪に要る」という単純な話とは合わない。\n  側性化仮説はそれを説明するために置かれている\n- 患者群をまとめると**悲しみ**の合成得点も対照より低かった（P=0.044）。\n  ==嫌悪だけに効いているわけではない可能性を、本文が自分で書いている==（「情動一般の機能」）\n- 全員男性。損傷は島皮質に限らず基底核を含む広い範囲。\n  Boucher 2015（てんかん手術で島皮質を片側切除・情動の障害はごく軽微）を「回路の断絶が要る」と読んでいる\n\n### この地図で、どう読むか\n\n[[島皮質]] の「①嫌悪──有名だが一貫していない」に対する、==いちばん新しい整理は「左右で向きが逆」==。\nただし整理の土台は 8 名の合成得点なので、「一貫していない」を「側性化で決着した」に書き換えてはいけない。\n==「決着した」ではなく「矛盾を説明しうる仮説が一つ出た（n=8）」==。\n\nこの論文の結論部で、島皮質を「内受容と顕著性の検出」の装置として位置づけ、\n嫌悪は「基本情動の中でいちばん内臓的」だからそこに乗る、と書いている。\n[[サリエンス・ネットワーク]]／[[2007 Seeley]] の見方と同じ向き。",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2020 Jenkinson",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The relationship between intolerance of uncertainty and anxiety in autism - A systematic literature review and meta-analysis",
+     "url": "https://doi.org/10.1177/1362361320932437",
+     "note": "要旨を確かめた（PMID 32564625・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2020 Jenkinson.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2020",
+    "著者": "Jenkinson R・Milne E・Thompson A",
+    "雑誌": "Autism 24(8):1933-1944",
+    "DOI": "10.1177/1362361320932437",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The relationship between intolerance of uncertainty and anxiety in autism: A systematic literature review and meta-analysis**\n\nJenkinson R・Milne E・Thompson A（2020）／ *Autism 24(8):1933-1944*",
+    "この地図で": "- 12研究。関連する統計を使った10本のうち9本で、不安と IU に有意な関連\n- 関連の強さは自閉スペクトラムの診断の無い人の先行研究とほぼ同じ",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -13820,6 +14347,37 @@
     "この地図で、どこに効いているか": "- **[[島皮質]]** ── ==脳が**特定の免疫応答を貯めて、取り出せる**==。マウスの大腸炎と腹膜炎のそれぞれで活動した島皮質のニューロン群を標識し、炎症が治ったあとで化学遺伝学で再び活動させると、**その炎症状態が広く再現された**。免疫学の「免疫の記憶」を、ニューロンの表象にまで広げた（PubMed の要旨）\n- **[[炎症]]** ── 刺激物を飲ませていないのに、脳を刺激しただけで腸に同じ炎症が起きた（本 p.51〜52）",
     "本の中で（16_ライマン）": "第2章 p.51〜52（イスラエル工科大学のチーム・2021年の終わり）と第8章 p.182（アシャ・ロールズの名で再び）。本は、最後に炎症を起こした状態でそのニューロンを止めると免疫応答が弱まったことも書く。p.182 では [[ニール・ハリソン]] が炎症で島皮質の活動が増えると示した場所と「同じ領域」と結ぶ。\n本の注（p.51）＝動物実験の犠牲を認めることは重要で、引用した研究は国際的な動物福祉の基準に従っている、と著者は断っている。\n\n!!マウスの研究。人で同じことが起きるかは確かめていない。再現研究も未調査。!!",
     "第8章での扱い（p.182〜183）": "本は第2章に続けて、アシャ・ロールズらの2021年の研究を再び取り上げる（→[[アシャ・ロールズ]]）。マウスが腸の炎症から回復したあと、島皮質のそのニューロンを**化学遺伝学**で再び活性化したところ、感染も刺激物も無いのに、腸に以前とまったく同じ炎症が起きた。==脳の特定の領域に、以前の炎症の具体的な記憶がコード化されていて、その記憶を活性化するだけで炎症を再び起こせる==。\n- 本は、島皮質が「ニール・ハリソン教授が2010年頃に疾病行動の主な調節器であることを明らかにした〔本書162ページ〕のと同じ領域」と書く（p.182）。!!地図の [[2009 Harrison]] の要旨は「身体の内部状態を表す領域」で、島皮質の「主な調節器」とまでは書かない。!!\n- ロールズの考え＝記憶は脳でコード化されるだけでなく、獲得免疫系の記憶細胞の形で組織部位に蓄積されているのでは（p.183・仮説）",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2021 Morriss",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The role of intolerance of uncertainty in classical threat conditioning - Recent developments and directions for future research",
+     "url": "https://doi.org/10.1016/j.ijpsycho.2021.05.011",
+     "note": "要旨を確かめた（PMID 34097936・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2021 Morriss.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2021",
+    "著者": "Morriss J・Zuj DV・Mertens G",
+    "雑誌": "International Journal of Psychophysiology 166:116-126",
+    "DOI": "10.1016/j.ijpsycho.2021.05.011",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The role of intolerance of uncertainty in classical threat conditioning: Recent developments and directions for future research**\n\nMorriss J・Zuj DV・Mertens G（2021）／ *International Journal of Psychophysiology 166:116-126*",
+    "この地図で": "- 危険と安全の対応が変わる**予期しない不確かさ**の場面で、IU の高さはほかの不安の尺度以上に、消去の学習と保持の悪さ・般化しすぎと結びつく\n- 対応を学んでいる最中の場面（獲得・回避学習）では結果がまちまち\n- ==変わりやすい環境で、学んだ恐怖を保つ側に効く==",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -15308,6 +15866,68 @@
    "stub": false
   },
   {
+   "id": "2023 Sahib",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Intolerance of uncertainty and emotion regulation - A meta-analytic and systematic review",
+     "url": "https://doi.org/10.1016/j.cpr.2023.102270",
+     "note": "要旨を確かめた（PMID 36965452・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2023 Sahib.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2023",
+    "著者": "Sahib A・Chen J・Cárdenas D・Calear AL",
+    "雑誌": "Clinical Psychology Review 101:102270",
+    "DOI": "10.1016/j.cpr.2023.102270",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Intolerance of uncertainty and emotion regulation: A meta-analytic and systematic review**\n\nSahib A・Chen J・Cárdenas D・Calear AL（2023）／ *Clinical Psychology Review 101:102270*",
+    "この地図で": "- 91研究・161効果量・30,239人\n- 不適応的な調整とは中程度の正、適応的な調整とは中程度の負の相関\n- ==いちばん強いのは認知的回避（正）とマインドフルネス（負）==。表出抑制は有意でなかった。標本・研究デザイン・年齢は効果を変えなかった",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2023 Sandhu",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Transdiagnostic computations of uncertainty - towards a new lens on intolerance of uncertainty",
+     "url": "https://doi.org/10.1016/j.neubiorev.2023.105123",
+     "note": "要旨を確かめた（PMID 36914079・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2023 Sandhu.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2023",
+    "著者": "Sandhu TR・Xiao B・Lawson RP",
+    "雑誌": "Neuroscience and Biobehavioral Reviews 148:105123",
+    "DOI": "10.1016/j.neubiorev.2023.105123",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Transdiagnostic computations of uncertainty: towards a new lens on intolerance of uncertainty**\n\nSandhu TR・Xiao B・Lawson RP（2023）／ *Neuroscience and Biobehavioral Reviews 148:105123*",
+    "この地図で": "- IU は精神医学的な不調と神経発達の状態で広く高い\n- 不確かさのさまざまな形をどう推論するかを計算モデルで分ければ、IU の背後にある異なる仕組みの道筋が見えるかもしれない\n- 行動と薬の介入への含意も論じる",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2023 Sims",
    "type": "論文",
    "confidence": "確認済",
@@ -15377,6 +15997,37 @@
    "sections": {
     "これは何か": "**Optimal dietary patterns for prevention of chronic disease**\n\nWang, Song, Eliassen ら（ハーバード T.H. チャン公衆衛生大学院・最終著者 Edward Giovannucci）（2023）／ *Nat Med* 29:719-728（PMC で全文が読める・2024年に著者訂正）",
     "この地図で、どこに効いているか": "- 本 p.247「二〇二三年にハーバード大学のチームが行った研究では、二〇万人以上の人々を対象に三〇年間にわたって続いている調査結果から、八つの食事パターンのデータを分析した。…炎症を抑える食生活をすると、心臓病やがん、糖尿病といった慢性疾患の減少が最大になるという結果を得た」の元論文とみられる（!!本は論文名を挙げていない・大河の同定!!）\n- 要旨＝米国の三つのコホートの**医療従事者205,852人**を最長32年追跡。8つの食事パターン（仕組みに基づく2つ＋推奨に基づく6つ）と、主な慢性疾患（主要な心血管疾患・2型糖尿病・がんの合成）。==健康な食事に沿うほどリスクが低い（ハザード比0.58〜0.80）。低下がもっとも大きかったのは、**インスリンを上げにくい食事（0.58）**、**炎症を起こしにくい食事（0.61）**、糖尿病リスクを下げる食事（0.70）==\n- !!本の「炎症を抑える食生活で減少が**最大**」は、要旨では**インスリンを上げにくい食事がわずかに上**（0.58 対 0.61）で、ほぼ並ぶ。**観察研究**で、対象は医療従事者（健康意識が高く、一般の人と違う）。食べたものは質問票の自己申告。「炎症を起こしにくい食事」は、血中の炎症マーカーと結びつく食品から作った指標で、炎症そのものを下げた証拠ではない。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2023 Wilson",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The impact of psychological treatment on intolerance of uncertainty in generalized anxiety disorder - A systematic review and meta-analysis",
+     "url": "https://doi.org/10.1016/j.janxdis.2023.102729",
+     "note": "要旨を確かめた（PMID 37271039・2026-12-03）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2023 Wilson.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2023",
+    "著者": "Wilson EJ・Abbott MJ・Norton AR",
+    "雑誌": "Journal of Anxiety Disorders 97:102729",
+    "DOI": "10.1016/j.janxdis.2023.102729",
+    "書誌の出どころ": "PubMed（2026-12-03）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The impact of psychological treatment on intolerance of uncertainty in generalized anxiety disorder: A systematic review and meta-analysis**\n\nWilson EJ・Abbott MJ・Norton AR（2023）／ *Journal of Anxiety Disorders 97:102729*",
+    "この地図で": "- 全般性不安症の26研究・1,199人\n- 治療前後で IU が大きく下がった（g=0.88・追跡時 1.05）。群間でも大きい（g=1.35）\n- IU を直接ねらう認知行動療法は、一般の認知行動療法より治療直後に IU と心配をよく下げたが、==追跡時には差が保たれなかった==",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -31180,6 +31831,76 @@
    "stub": false
   },
   {
+   "id": "不確実性不耐性",
+   "type": "用語",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Carleton RN・Norton MA・Asmundson GJ 2007 Fearing the unknown - a short version of the Intolerance of Uncertainty Scale（J Anxiety Disord 21 105-117）",
+     "url": "https://doi.org/10.1016/j.janxdis.2006.03.014",
+     "note": "定義＝悪い出来事が起きる可能性を、その確率にかかわらず受け入れがたいと考える傾向。2026-12-03にPubMedの要旨で確認"
+    },
+    {
+     "title": "Gentes EL・Ruscio AM 2011 A meta-analysis of the relation of intolerance of uncertainty to symptoms of GAD・MDD・OCD（Clin Psychol Rev 31 923-933）",
+     "url": "https://doi.org/10.1016/j.cpr.2011.05.001",
+     "note": "GAD .57・MDD .53・OCD .50。2026-12-03にPubMedの要旨で確認"
+    },
+    {
+     "title": "Shihata S・McEvoy PM・Mullan BA・Carleton RN 2016 Intolerance of uncertainty in emotional disorders - What uncertainties remain?（J Anxiety Disord 41 115-124）",
+     "url": "https://doi.org/10.1016/j.janxdis.2016.05.001",
+     "note": "感情障害の診断をまたぐ危険因子・維持因子と位置づけ、発達・測定・行動・脅威とリスク・他の認知的脆弱性との関係の未解決点を挙げた研究の見取り図。2026-12-03にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [
+    "insula",
+    "amygdala",
+    "acc"
+   ],
+   "file": "nodes/不確実性不耐性.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "**intolerance of uncertainty（IU）**。先がどうなるか分からない状態そのものを、**脅威として受けとめ、耐えがたいと感じる傾向**。==悪いことが起きる確率がどれだけ低くても、「起きうる」こと自体が受け入れられない==（[[2007 Carleton]] の定義）。\n\n- 1990年代にカナダ・ラヴァル大学の Freeston・Dugas・Ladouceur らが、**心配**と[[全般性不安症]]を説明する鍵として提唱した（[[1994 Freeston]]・[[1998 Dugas]]）\n- いまは**診断をまたぐ（transdiagnostic）脆弱性**と考えられている。全般性不安症・うつ・強迫症・社会不安・摂食障害・自閉スペクトラムの不安で高い\n- 測りかたは質問紙＝[[不確実性不耐性尺度]]（IUS-27 と IUS-12）\n- ==不確かさを嫌うのは誰にでもある。IU はその**度合いの個人差**で、高い人ほど不確かさに出会ったときの不快が大きく、回避や確認に走りやすい==\n- その奥にある恐怖として [[未知への恐怖]] を置く理論もある",
+    "何が分かっているか": "- **全般性不安症の4要素モデル**＝不確実性不耐性・心配は役に立つという信念・問題への構えの弱さ・認知的回避。患者24人と健常20人の比較で、==IU が2群を分けるいちばんの要素==だった（[[1998 Dugas]]）\n- **因果の手がかり**＝賭けの課題で IU を実験的に上げた群は、下げた群より心配が強くなった（[[2000 Ladouceur]]・各群21人）。!!小さな実験1本で、因果の証拠としては細い!!\n- **全般性不安症に特有か**＝メタ分析では IU と症状の相関は ==**全般性不安症 .57・うつ .53・強迫症 .50**==（[[2011 Gentes]]）。全般性不安症がわずかに強いだけで、ほぼ横並び\n- **神経症的傾向の言い換えではないか**＝治療を求める463人で、神経症的傾向を統制しても IU はすべての症状に固有の説明力を残した（[[2011 McEvoy]]）。地域の517人でも同じで、恐怖系（パニック・恐怖症・社交不安）でより一貫し、外在化の不調では高くない。寛解した恐怖系の人でも高いまま（[[2019 Correa]]）\n- ==反対の結果もある==＝臨床の700人で構造方程式モデルを組むと、神経症的傾向と統制感を入れたあとでは、**IU は全般性不安症を有意に予測しなかった**（ほかの不調には効いていた）（[[2013 Brown（三重脆弱性モデル）]]）。!!「全般性不安症に特有の脆弱性」という元の看板は、ここで崩れている!!\n- **子ども・青年**＝31研究のメタ分析で、IU は不安の分散の36%、心配の40%を説明した。!!1本を除いて横断研究!!（[[2018 Osmanağaoğlu]]）\n- **自閉スペクトラム**＝不安と IU の関係の強さは、定型発達とほぼ同じ（[[2020 Jenkinson]]・12研究）\n- **摂食障害**＝健常の女性との差が大きい（標準化平均差 1.90）（[[2017 Brown（摂食障害）]]）\n- **感情の調整**＝91研究・約3万人のメタ分析で、いちばん強く結びついたのは**認知的回避**（正）と**マインドフルネス**（負）。表出抑制は有意でなかった（[[2023 Sahib]]）\n- **治療**＝全般性不安症の26研究で、心理療法は IU を大きく下げた（g=0.88）。IU を直接ねらう認知行動療法は、一般の認知行動療法より治療直後の効果が大きいが、==**追跡時には差が消えた**==（[[2023 Wilson]]）",
+    "脳と身体の側から": "- 不確かさへの反応が強い＝**前部島皮質**と**扁桃体**の活動が大きい。報酬とエラーへの脳波の反応の変化、**安全の学習の弱さ**も（[[2018 Tanovic]] の総説）\n- **恐怖の条件づけ**＝IU が高い人は、危険と安全の対応が入れ替わる場面（予期しない不確かさ）で、恐怖の**消去が遅く**、**般化しすぎる**。対応を学んでいる最中の場面では結果がまちまち（[[2021 Morriss]]）\n- 不安の神経生物学を「将来の脅威の不確かさ」から読み直す枠組み＝適応的な予期反応に要る**5つの過程**の変調として病的な不安を捉える（[[2013 Grupe]]）",
+    "予測する脳の側から（理論の橋）": "- [[心理的エントロピー]]＝不確かさを「競合する知覚と行動の選択肢の衝突」と捉え、それが不安として感じられるとする（[[2012 Hirsh]]）\n- **ストレスの本質は不確かさ**＝自由エネルギー原理の言葉で、不確かさ＝エントロピー（期待される驚き）。脳が不確かさを減らせないと、エネルギーの危機が続いて [[アロスタティック負荷]] になる（[[2017 Peters]]）。!!理論の提案で、検証された命題ではない!!\n- **計算論的な読み直し**＝不確かさをどう見積もるかの個人差を計算モデルで分ければ、IU に至る道筋が複数あると分かるかもしれない（[[2023 Sandhu]]・[[計算論的精神医学]]）。例として、環境の変わりやすさの見積もりと、偶然の揺らぎの見積もりの違いが考えられる（!!例は大河の補足!!）",
+    "大河の見立て（!!出典のない橋!!）": "- [[2004 Dickerson]] でコルチゾールを上げた要因の一つは**制御できなさ**だった。IU は「先が読めない」、制御できなさは「手が出せない」で、隣どうしの概念に見える。[[ローカス・オブ・コントロール]] とも近い\n- [[退屈]] は「情報が少なすぎる」ことの警報で、IU は「不確かさが多すぎる」ことへの過敏さ。**同じ情報の軸の反対側**に置けそうだ。ただし、二つを一緒に測った研究にはまだ当たっていない\n- 治療の目標は「不確かさを消す」ことではなく「**不確かさと共にいられるようになる**」ことに置かれている、と僕は読んだ（マインドフルネスとの逆相関もその向きと合う）",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "不確実性不耐性尺度",
+   "type": "用語",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Buhr K・Dugas MJ 2002 The Intolerance of Uncertainty Scale - psychometric properties of the English version（Behav Res Ther 40 931-945）",
+     "url": "https://doi.org/10.1016/s0005-7967(01)00092-4",
+     "note": "英語版の4因子・高い内的一貫性・5週間の再検査信頼性。2026-12-03にPubMedの要旨で確認"
+    },
+    {
+     "title": "Carleton RN・Norton MA・Asmundson GJ 2007 Fearing the unknown（J Anxiety Disord 21 105-117）",
+     "url": "https://doi.org/10.1016/j.janxdis.2006.03.014",
+     "note": "IUS-12 の2因子。2026-12-03にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/不確実性不耐性尺度.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "**Intolerance of Uncertainty Scale（IUS）**。[[不確実性不耐性]] を測る自己記入式の質問紙。\n\n- **IUS-27**＝フランス語で作られた27項目版（[[1994 Freeston]]）。英語版の因子分析では4因子＝「不確かさはストレスで心を乱す」「不確かさは行動できなくさせる」「不確かな出来事は悪いもので避けるべき」「不確かなのは不公平だ」（[[2002 Buhr]]）。内的一貫性が高く、5週間の再検査信頼性も良い\n- ⚠因子の数は研究ごとに4か5かで揺れた。項目どうしの相関が高すぎることもあって、短縮版が作られた\n- **IUS-12**＝12項目の短縮版。==**前向きの不安**（先のことが気になる）と**抑制性の不安**（不確かだと動けなくなる）の2因子==で安定した（[[2007 Carleton]]・学部生の2標本）。不安とうつで治療を求める463人でも、この2因子がいちばん合った（[[2011 McEvoy]]）\n- 内在化の不調とより確かに結びつくのは**抑制性**のほう（[[2019 Correa]]）",
+    "定義が一つではない": "- 全般性不安症の研究で育った定義（IUS）と、強迫症の研究で育った定義が並んでいて、メタ分析では分けて集計された（[[2011 Gentes]]）\n- 強迫症側の物差しは強迫的信念の質問紙の下位尺度（OBQ）だったはず（!!質問紙の名前は大河の記憶!!）",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "世界の道徳的多数派（エピローグ）",
    "type": "用語",
    "confidence": "確認済",
@@ -32928,6 +33649,20 @@
     "燻太さんの考え": ""
    },
    "stub": false
+  },
+  {
+   "id": "全般性不安症",
+   "type": "用語",
+   "confidence": "未調査",
+   "sources": [],
+   "refs": [],
+   "brain": [],
+   "file": null,
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {},
+   "stub": true
   },
   {
    "id": "共感",
@@ -37262,6 +37997,51 @@
    "stub": false
   },
   {
+   "id": "心理的エントロピー",
+   "type": "理論",
+   "confidence": "推測",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Hirsh JB・Mar RA・Peterson JB 2012 Psychological entropy - a framework for understanding uncertainty-related anxiety（Psychol Rev 119 304-320）",
+     "url": "https://doi.org/10.1037/a0026767",
+     "note": "不確かさのエントロピーモデル（EMU）の4つの主張。2026-12-03にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [
+    "acc"
+   ],
+   "file": "nodes/心理的エントロピー.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "**psychological entropy**。熱力学と情報理論の「エントロピー（不確かさと乱雑さの量）」を人の情報処理に当てはめ、不確かさに関わる不安を説明する枠組み（[[2012 Hirsh]]・EMU＝entropy model of uncertainty）。\n\n主張は4つ（要旨より）:\n- 不確かさはどの生き物にとっても適応上の大問題で、人は不確かさを扱える量に保とうとする\n- 不確かさは、**競合する知覚と行動の選択肢（アフォーダンス）の衝突**から生まれる\n- はっきりした目標と信念の構造が、選択肢の広がりを絞り、不確かさを抑える\n- 不確かさは主観的には**不安**として経験され、**前帯状皮質**の活動と**ノルアドレナリン**の放出の高まりを伴う",
+    "確度を推測にした理由": "- 理論的な枠組みの提案。4つめの脳の対応は既存の研究の寄せ集めで、この枠組みの予測として検証されたものではない",
+    "大河の見立て": "- 「目標と信念が不確かさを抑える」は、[[予測処理]] で言えば、強い事前の予測が選択肢を絞ることに近い。のちの [[2017 Peters]] は同じ直観を自由エネルギー原理の言葉で書いている",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "心配",
+   "type": "用語",
+   "confidence": "推測",
+   "sources": [],
+   "refs": [],
+   "brain": [],
+   "file": "nodes/心配.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "**worry**。未来の悪い出来事について、主に言葉で、くり返し考えつづけること。[[全般性不安症]] の中核の症状。\n\n- [[不確実性不耐性]] がその燃料とされる。IU を実験的に上げると心配が強くなった（[[2000 Ladouceur]]）\n- 全般性不安症のモデルでは、IU のほかに「心配は役に立つ」という信念と認知的回避が心配を保つ（[[1998 Dugas]]）",
+    "大河の記憶（!!外部の情報源には当たっていない!!）": "- ボルコヴェックらは心配を「否定的な感情を伴う、言語的な思考の連鎖」と捉えた。言葉で考えることが、身体の不安反応や生々しい心像をかえって弱め、それが心配を強化する（**回避説**）\n- [[反芻]] との違いは、反芻が過去と現在の落ち込みに、心配が未来の脅威に向くという整理がよく使われる。両方を「くり返す否定的思考」として一つにまとめる見方もある",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "必要じゃない言葉",
    "type": "用語",
    "confidence": "推測",
@@ -39710,6 +40490,35 @@
    "sections": {
     "これは何か": "memory of the future。**ダヴィド・イングヴァール**の造語。過去の記憶の断片から組み立てられた、これから起きることの予測的な神経モデル。前頭前野が「過去の記憶」の断片から「未来の記憶」を組み立てる（→ [[生成能力]]）。",
     "著者の犬の観察（4章）": "- ブルマスチフの**ブリット**＝著者がリーシュを手に取るのを見ると、しばらくエサにありつけないと予期して先にエサを食べに行く。==この初歩的な「未来の記憶」が発達するのに8-9年かかった。==数分先までしか予測できない。一方、長期記憶に導かれた行動（餌の場所）はよく発達していた。\n- 生後2ヶ月のイングリッシュマスチフの**ブルータス**＝予測的行為の欠片もないが、2週間ドッグホテルに預けた後、消臭してあっても餌の場所へ走った＝**長期記憶に導かれたワーキングメモリ**は良い。11ヶ月齢では「予期的行動はまったく無いが、過去の経験を反映した長期記憶の利用はかなり発達」という**解離**。イヌ科の前頭葉は皮質比でほぼマカクに匹敵。\n==著者はこれを、動物のWM実験（直近の感覚情報の保持）と実生活のWM（長期記憶へのアクセスが大部分）の違いの例にする。==",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "未知への恐怖",
+   "type": "理論",
+   "confidence": "推測",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Carleton RN 2016 Into the unknown - A review and synthesis of contemporary models involving uncertainty（J Anxiety Disord 39 30-43）",
+     "url": "https://doi.org/10.1016/j.janxdis.2016.02.007",
+     "note": "未知への恐怖を不確実性不耐性や情動・愛着・神経症的傾向の現代のモデルと関係づけ、それらが未知への反応という共通の核を持つと整理。2026-12-03にPubMedの要旨で確認"
+    },
+    {
+     "title": "Carleton RN 2016 Fear of the unknown - One fear to rule them all?（J Anxiety Disord 41 5-21）",
+     "url": "https://doi.org/10.1016/j.janxdis.2016.03.011",
+     "note": "根本の恐怖の基準を改め、未知への恐怖がそれを満たすかを論じた。2026-12-03にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/未知への恐怖.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "**fear of the unknown**。知るべきことが足りない状態そのものへの恐怖。\n\n- Carleton は「未知への恐怖は根本の恐怖の一つ、あるいは**唯一の根本の恐怖**かもしれない」という命題を、本人の言葉で「挑発的に」立てて検討した（[[2016 Carleton（未知への恐怖）]]）。不安の、さらに [[神経症的傾向]] の土台にあるという見立て\n- 同じ年の総説では、情動・愛着・神経症的傾向の現代のモデルが「未知への反応」を共通の核に持つと整理した（refs の Into the unknown）\n- [[不確実性不耐性]] はこの恐怖へのなりやすさ、という位置づけになる（!!この言い方は大河の要約!!）",
+    "確度を推測にした理由": "- 論理的な議論による**提案**で、「根本の恐怖である」ことを直接確かめた研究ではない。理論を紹介することと、支持することは別",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -45583,6 +46392,20 @@
    "stub": false
   },
   {
+   "id": "自閉スペクトラム症",
+   "type": "用語",
+   "confidence": "未調査",
+   "sources": [],
+   "refs": [],
+   "brain": [],
+   "file": null,
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {},
+   "stub": true
+  },
+  {
    "id": "自閉スペクトラム症と腸内細菌",
    "type": "理論",
    "confidence": "推測",
@@ -50068,6 +50891,18 @@
    "weight": "標準"
   },
   {
+   "source": "1994 Freeston",
+   "target": "不確実性不耐性",
+   "rel": "概念と尺度を最初に出した論文",
+   "weight": "強"
+  },
+  {
+   "source": "1994 Freeston",
+   "target": "不確実性不耐性尺度",
+   "rel": "IUS-27 の原典（フランス語）",
+   "weight": "標準"
+  },
+  {
    "source": "1994 Irwin",
    "target": "睡眠と免疫",
    "rel": "夜の後半の断眠で NK 細胞の活性が基準値の72%に下がる（23人）",
@@ -50131,6 +50966,12 @@
    "source": "1998 Cartwright",
    "target": "別れた相手の夢（カートライト）",
    "rel": "夫婦の別居直後と1年後の睡眠と夢",
+   "weight": "強"
+  },
+  {
+   "source": "1998 Dugas",
+   "target": "不確実性不耐性",
+   "rel": "全般性不安症の4要素モデルの中心に置いた",
    "weight": "強"
   },
   {
@@ -50266,6 +51107,12 @@
    "weight": "強"
   },
   {
+   "source": "2000 Ladouceur",
+   "target": "心配",
+   "rel": "IU を実験で上げ下げすると心配が変わった",
+   "weight": "強"
+  },
+  {
    "source": "2000 Nader",
    "target": "記憶の再固定化",
    "rel": "近年の再固定化研究の出発点",
@@ -50347,6 +51194,12 @@
    "source": "2001 Vaillant",
    "target": "ハーバード成人発達研究",
    "rel": "60年追った2つのコホートで良い老いを予測",
+   "weight": "強"
+  },
+  {
+   "source": "2002 Buhr",
+   "target": "不確実性不耐性尺度",
+   "rel": "英語版の心理測定的性質",
    "weight": "強"
   },
   {
@@ -50726,6 +51579,12 @@
    "target": "HEXACOの情動性",
    "rel": "裏づけ",
    "weight": "標準"
+  },
+  {
+   "source": "2007 Carleton",
+   "target": "不確実性不耐性尺度",
+   "rel": "12項目の短縮版 IUS-12",
+   "weight": "強"
   },
   {
    "source": "2007 Choi",
@@ -51352,6 +52211,12 @@
    "weight": "標準"
   },
   {
+   "source": "2011 Gentes",
+   "target": "不確実性不耐性",
+   "rel": "全般性不安症に特有かを確かめたメタ分析",
+   "weight": "強"
+  },
+  {
    "source": "2011 Herre",
    "target": "包括適応度論争",
    "rel": "裏づけ",
@@ -51374,6 +52239,18 @@
    "target": "社会的時差ぼけ",
    "rel": "抑うつ得点との関連",
    "weight": "強"
+  },
+  {
+   "source": "2011 McEvoy",
+   "target": "不確実性不耐性尺度",
+   "rel": "臨床の標本で2因子を確かめた",
+   "weight": "標準"
+  },
+  {
+   "source": "2011 McEvoy",
+   "target": "不確実性不耐性",
+   "rel": "神経症的傾向を統制しても固有の説明力が残る",
+   "weight": "標準"
   },
   {
    "source": "2011 Menon",
@@ -51478,6 +52355,12 @@
    "weight": "強"
   },
   {
+   "source": "2012 Hirsh",
+   "target": "心理的エントロピー",
+   "rel": "提唱した論文",
+   "weight": "強"
+  },
+  {
    "source": "2012 Iliff",
    "target": "グリンパティック系",
    "rel": "裏づけ",
@@ -51526,6 +52409,18 @@
    "weight": "強"
   },
   {
+   "source": "2013 Brown（三重脆弱性モデル）",
+   "target": "不確実性不耐性",
+   "rel": "全般性不安症に特有の脆弱性という見方への批判",
+   "weight": "強"
+  },
+  {
+   "source": "2013 Brown（三重脆弱性モデル）",
+   "target": "神経症的傾向",
+   "rel": "すべての不調に直接効いた一般的な脆弱性",
+   "weight": "標準"
+  },
+  {
    "source": "2013 Cosci",
    "target": "うつ病の病期モデル",
    "rel": "精神疾患の病期分類の系統的総説",
@@ -51571,6 +52466,12 @@
    "source": "2013 Furnham",
    "target": "ダーク・トライアド",
    "rel": "裏づけ",
+   "weight": "標準"
+  },
+  {
+   "source": "2013 Grupe",
+   "target": "不確実性不耐性",
+   "rel": "不安を将来の脅威の不確かさから読む神経生物学の枠組み",
    "weight": "標準"
   },
   {
@@ -52138,6 +53039,12 @@
    "weight": "標準"
   },
   {
+   "source": "2016 Carleton（未知への恐怖）",
+   "target": "未知への恐怖",
+   "rel": "根本の恐怖かを論じた",
+   "weight": "強"
+  },
+  {
    "source": "2016 Clementz",
    "target": "バイオタイプ",
    "rel": "裏づけ",
@@ -52336,6 +53243,12 @@
    "weight": "強"
   },
   {
+   "source": "2017 Brown（摂食障害）",
+   "target": "不確実性不耐性",
+   "rel": "摂食障害で高いことを示したメタ分析",
+   "weight": "標準"
+  },
+  {
    "source": "2017 Crockett",
    "target": "道徳的義憤",
    "rel": "論評＝デジタル時代に義憤の表明のコストと報酬が変わる",
@@ -52393,6 +53306,24 @@
    "source": "2017 Murphy",
    "target": "逆相関は前処理でも生まれる",
    "rel": "裏づけ",
+   "weight": "標準"
+  },
+  {
+   "source": "2017 Peters",
+   "target": "ストレス応答",
+   "rel": "ストレスの本質を不確かさと定義する提案",
+   "weight": "強"
+  },
+  {
+   "source": "2017 Peters",
+   "target": "アロスタティック負荷",
+   "rel": "不確かさを減らせないとエネルギーの危機が続いてこれになる",
+   "weight": "標準"
+  },
+  {
+   "source": "2017 Peters",
+   "target": "不確実性不耐性",
+   "rel": "不確かさをストレスの核に置く理論の側（大河の橋）",
    "weight": "標準"
   },
   {
@@ -52576,6 +53507,12 @@
    "weight": "強"
   },
   {
+   "source": "2018 Osmanağaoğlu",
+   "target": "不確実性不耐性",
+   "rel": "子どもと青年でも強く結びつくメタ分析",
+   "weight": "標準"
+  },
+  {
    "source": "2018 Patzelt",
    "target": "能動的推論と認知機能",
    "rel": "裏づけ",
@@ -52624,6 +53561,18 @@
    "weight": "標準"
   },
   {
+   "source": "2018 Tanovic",
+   "target": "不確実性不耐性",
+   "rel": "脳と精神生理の相関の総説",
+   "weight": "強"
+  },
+  {
+   "source": "2018 Tanovic",
+   "target": "島皮質",
+   "rel": "IU が高いと不確かさへの前部島皮質の反応が大きい",
+   "weight": "標準"
+  },
+  {
    "source": "2018 Westgate",
    "target": "退屈",
    "rel": "MACモデル＝注意の欠け（刺激の少なすぎ・多すぎ）と意味の欠けが別々に退屈を生む",
@@ -52663,6 +53612,12 @@
    "source": "2019 Coles",
    "target": "顔面フィードバック仮説",
    "rel": "裏づけ",
+   "weight": "標準"
+  },
+  {
+   "source": "2019 Correa",
+   "target": "不確実性不耐性",
+   "rel": "神経症的傾向を超える説明力と寛解後の持続",
    "weight": "標準"
   },
   {
@@ -52783,6 +53738,12 @@
    "source": "2020 Holtmann",
    "target": "島皮質",
    "rel": "裏づけ",
+   "weight": "標準"
+  },
+  {
+   "source": "2020 Jenkinson",
+   "target": "不確実性不耐性",
+   "rel": "自閉スペクトラムでの不安との関係",
    "weight": "標準"
   },
   {
@@ -53107,6 +54068,12 @@
    "source": "2021 Koren",
    "target": "炎症",
    "rel": "脳を刺激するだけで炎症が再現された",
+   "weight": "標準"
+  },
+  {
+   "source": "2021 Morriss",
+   "target": "不確実性不耐性",
+   "rel": "恐怖の条件づけでの役割の総説",
    "weight": "標準"
   },
   {
@@ -53446,6 +54413,24 @@
    "weight": "標準"
   },
   {
+   "source": "2023 Sahib",
+   "target": "不確実性不耐性",
+   "rel": "感情の調整との関係のメタ分析",
+   "weight": "標準"
+  },
+  {
+   "source": "2023 Sandhu",
+   "target": "不確実性不耐性",
+   "rel": "計算モデルで読み直す提案",
+   "weight": "標準"
+  },
+  {
+   "source": "2023 Sandhu",
+   "target": "計算論的精神医学",
+   "rel": "不確かさの見積もりの個人差という同じ流れ",
+   "weight": "標準"
+  },
+  {
    "source": "2023 Sims",
    "target": "アミロイド仮説",
    "rel": "アミロイドを標的にした抗体で臨床の進行を遅らせた（ARIA のリスクも）",
@@ -53461,6 +54446,12 @@
    "source": "2023 Wang",
    "target": "慢性疾患の四騎士",
    "rel": "心血管疾患・2型糖尿病・がんの合成評価項目",
+   "weight": "標準"
+  },
+  {
+   "source": "2023 Wilson",
+   "target": "不確実性不耐性",
+   "rel": "心理療法で下がるかのメタ分析",
    "weight": "標準"
   },
   {
@@ -59506,6 +60497,78 @@
    "weight": "標準"
   },
   {
+   "source": "不確実性不耐性",
+   "target": "心配",
+   "rel": "過剰な心配の燃料とされる",
+   "weight": "強"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "全般性不安症",
+   "rel": "中核の脆弱性として提唱された",
+   "weight": "強"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "神経症的傾向",
+   "rel": "重なるが神経症的傾向を統制しても残る分がある",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "うつ病（大うつ病性障害）",
+   "rel": "症状とr=.53で相関",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "社会不安",
+   "rel": "恐怖系の不調でより一貫して高い",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "自閉スペクトラム症",
+   "rel": "不安との関係の強さは定型発達と同程度",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "マインドフルネス",
+   "rel": "いちばん強く逆相関する適応的な感情の調整",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "古典的条件づけ",
+   "rel": "高いと恐怖の消去が遅く般化しすぎる",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "予測処理",
+   "rel": "予測の不確かさそのものを嫌う傾向（大河の橋）",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "ローカス・オブ・コントロール",
+   "rel": "先が読めないと手が出せないの隣どうし（大河の見立て）",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性",
+   "target": "退屈",
+   "rel": "同じ情報の軸の反対側の警報（大河の見立て）",
+   "weight": "標準"
+  },
+  {
+   "source": "不確実性不耐性尺度",
+   "target": "不確実性不耐性",
+   "rel": "それを測る質問紙",
+   "weight": "強"
+  },
+  {
    "source": "世界の道徳的多数派（エピローグ）",
    "target": "集団脅威",
    "rel": "外部の脅威（彗星・疫病・気候）が集団を団結させる＝チンパンジーのパトロールと同じ。ただし道徳律は集団の内側だけ（p.166-169・433）",
@@ -63142,6 +64205,30 @@
    "weight": "標準"
   },
   {
+   "source": "心理的エントロピー",
+   "target": "不確実性不耐性",
+   "rel": "不確かさが不安として感じられる仕組みの枠組み",
+   "weight": "標準"
+  },
+  {
+   "source": "心理的エントロピー",
+   "target": "予測処理",
+   "rel": "同じ情報理論の系譜（大河の見立て）",
+   "weight": "標準"
+  },
+  {
+   "source": "心配",
+   "target": "全般性不安症",
+   "rel": "中核の症状",
+   "weight": "強"
+  },
+  {
+   "source": "心配",
+   "target": "反芻",
+   "rel": "未来に向く反復思考と過去に向く反復思考（大河の整理）",
+   "weight": "標準"
+  },
+  {
    "source": "必要じゃない言葉",
    "target": "感情労働",
    "rel": "本書の定義の、いちばん個人的な根",
@@ -64579,6 +65666,18 @@
    "source": "未来の記憶",
    "target": "イヌ",
    "rel": "著者の犬ブリットは数分先の未来モデルを晩年にやっと形成した",
+   "weight": "標準"
+  },
+  {
+   "source": "未知への恐怖",
+   "target": "不確実性不耐性",
+   "rel": "その奥にある恐怖とされる",
+   "weight": "強"
+  },
+  {
+   "source": "未知への恐怖",
+   "target": "神経症的傾向",
+   "rel": "不安と神経症的傾向の土台とする仮説",
    "weight": "標準"
   },
   {
