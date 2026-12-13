@@ -1,6 +1,6 @@
 /* 生成物（tools/build_map.py）。手で直さない。data.json と同じ中身 */
 window.DATA = {
- "generated": "2026-12-13 13:48",
+ "generated": "2026-12-13 13:59",
  "nodes": [
   {
    "id": "1948 Shannon",
@@ -670,6 +670,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**Measuring individual differences in empathy: Evidence for a multidimensional approach.**\n\nDavis（1983）／ *Journal of Personality and Social Psychology*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[対人反応性指標]]** ── IRIの原典。共感を一次元でなく四つの下位尺度で測る。2026-09-03に確認",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "1985 Baron-Cohen",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Baron-Cohen S ら 1985, Does the autistic child have a theory of mind（Cognition 21:37-46）",
+     "url": "https://doi.org/10.1016/0010-0277(85)90022-8",
+     "note": "書誌をPubMedで確認。要旨は収録されていない。中身は大河の記憶"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/1985 Baron-Cohen.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "1985",
+    "著者": "Baron-Cohen, Leslie & Frith",
+    "雑誌": "Cognition",
+    "DOI": "10.1016/0010-0277(85)90022-8",
+    "書誌の出どころ": "PubMed(PMID 2934210)"
+   },
+   "sections": {
+    "これは何か": "**Does the autistic child have a theory of mind**\n\nBaron-Cohen, Leslie & Frith（1985）／ *Cognition* 21:37-46",
+    "この地図で、どこに効いているか": "- 自閉症の子は[[誤信念テスト]]に通りにくい、と報告して[[心の理論]]の障害という仮説を出した研究\n- !!要旨が無く本文も読んでいない。サリーとアンの課題を使い、知的な遅れのある比較群より成績が低かった、というのは大河の記憶。!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -4119,6 +4149,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2006 Happé",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Happé F & Frith U 2006, The weak coherence account - detail-focused cognitive style in autism spectrum disorders（J Autism Dev Disord 36:5-25）",
+     "url": "https://doi.org/10.1007/s10803-005-0039-0",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2006 Happé.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2006",
+    "著者": "Happé & Frith",
+    "雑誌": "Journal of Autism and Developmental Disorders",
+    "DOI": "10.1007/s10803-005-0039-0",
+    "書誌の出どころ": "PubMed(PMID 16450045)"
+   },
+   "sections": {
+    "これは何か": "**The weak coherence account - detail-focused cognitive style in autism spectrum disorders**\n\nHappé & Frith（2006）／ *Journal of Autism and Developmental Disorders* 36:5-25",
+    "この地図で、どこに効いているか": "- 50を超える実験の総説。**細部への偏り**は一貫して出るが、全体の処理が弱いかは結果が割れる\n- 欠陥ではなく処理の偏りで、社会的認知の難しさを説明するのではなく並んで起こる、と読み直す",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2006 Moll",
    "type": "論文",
    "confidence": "確認済",
@@ -7302,6 +7362,66 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2012 Milton",
+   "type": "論文",
+   "confidence": "推測",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Milton DEM 2012, On the ontological status of autism - the double empathy problem（Disabil Soc 27:883-887）",
+     "url": "https://doi.org/10.1080/09687599.2012.710008",
+     "note": "書誌をCrossrefで確認。本文は未読で中身は大河の記憶"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2012 Milton.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2012",
+    "著者": "Milton",
+    "雑誌": "Disability & Society",
+    "DOI": "10.1080/09687599.2012.710008",
+    "書誌の出どころ": "Crossref"
+   },
+   "sections": {
+    "これは何か": "**On the ontological status of autism - the double empathy problem**\n\nMilton（2012）／ *Disability & Society* 27:883-887",
+    "この地図で、どこに効いているか": "- **二重共感問題**の出どころ。通じにくさは自閉の人だけの欠陥ではなく、経験の違う者どうしが互いを読みにくいことだと論じる（大河の記憶）",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2012 Pellicano",
+   "type": "論文",
+   "confidence": "推測",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Pellicano E & Burr D 2012, When the world becomes too real - a Bayesian explanation of autistic perception（Trends Cogn Sci 16:504-510）",
+     "url": "https://doi.org/10.1016/j.tics.2012.08.009",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2012 Pellicano.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2012",
+    "著者": "Pellicano & Burr",
+    "雑誌": "Trends in Cognitive Sciences",
+    "DOI": "10.1016/j.tics.2012.08.009",
+    "書誌の出どころ": "PubMed(PMID 22959875)"
+   },
+   "sections": {
+    "これは何か": "**When the world becomes too real - a Bayesian explanation of autistic perception**\n\nPellicano & Burr（2012）／ *Trends in Cognitive Sciences* 16:504-510",
+    "この地図で、どこに効いているか": "- **事前の予想（事前分布）が弱い**ので、世界を経験で均さずそのまま受け取る、という仮説\n- !!理論の提案で、確かめられた機構ではない。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2012 Petticrew",
    "type": "論文",
    "confidence": "確認済",
@@ -8926,6 +9046,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**The essential moral self**\n\nStrohminger N・Nichols S（2014）／ *Cognition 131(1):159-171*",
     "この地図で": "- 心のどの部分が「その人らしさ」に効くと人は考えるか、を5つの実験で調べた\n- ==**道徳的な特性**が、他のどの心の働きよりも、同一性・自己・魂の本質とみなされた==。記憶（とくに感情的・自伝的な記憶）も**かなり**大事\n- 低次の認知や知覚は、身体的な特徴と同じくらい弱い\n- 素朴な同一性の考えは、**人間関係に効く心の働き**、とりわけ道徳的特性に強く引っぱられている",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2014 Taylor",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Taylor LE ら 2014, Vaccines are not associated with autism - an evidence-based meta-analysis of case-control and cohort studies（Vaccine 32:3623-3629）",
+     "url": "https://doi.org/10.1016/j.vaccine.2014.04.085",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2014 Taylor.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2014",
+    "著者": "Taylor, Swerdfeger & Eslick",
+    "雑誌": "Vaccine",
+    "DOI": "10.1016/j.vaccine.2014.04.085",
+    "書誌の出どころ": "PubMed(PMID 24814559)"
+   },
+   "sections": {
+    "これは何か": "**Vaccines are not associated with autism - an evidence-based meta-analysis of case-control and cohort studies**\n\nTaylor, Swerdfeger & Eslick（2014）／ *Vaccine* 32:3623-3629",
+    "この地図で、どこに効いているか": "- コホート5研究（子ども1256407人）と症例対照5研究（9920人）。ワクチン・MMR・チメロサール・水銀のどれも自閉症と関連しない",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -11415,6 +11565,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2017 Loomes",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Loomes R ら 2017, What Is the Male-to-Female Ratio in Autism Spectrum Disorder - A Systematic Review and Meta-Analysis（J Am Acad Child Adolesc Psychiatry 56:466-474）",
+     "url": "https://doi.org/10.1016/j.jaac.2017.03.013",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Loomes.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Loomes, Hull & Mandy",
+    "雑誌": "Journal of the American Academy of Child and Adolescent Psychiatry",
+    "DOI": "10.1016/j.jaac.2017.03.013",
+    "書誌の出どころ": "PubMed(PMID 28545751)"
+   },
+   "sections": {
+    "これは何か": "**What Is the Male-to-Female Ratio in Autism Spectrum Disorder - A Systematic Review and Meta-Analysis**\n\nLoomes, Hull & Mandy（2017）／ *Journal of the American Academy of Child and Adolescent Psychiatry* 56:466-474",
+    "この地図で、どこに効いているか": "- 54研究。全体のオッズ比4.20だが、質の高い研究では3.32、一般集団を調べ直した研究では3.25\n- 条件を満たす女の子が診断を受けにくい偏りがあると著者は読む",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2017 Marsland",
    "type": "論文",
    "confidence": "確認済",
@@ -12613,6 +12793,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2019 Bai",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Bai D ら 2019, Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort（JAMA Psychiatry 76:1035-1043）",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2019.1411",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2019 Bai.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2019",
+    "著者": "Bai, Yip, Windham ら",
+    "雑誌": "JAMA Psychiatry",
+    "DOI": "10.1001/jamapsychiatry.2019.1411",
+    "書誌の出どころ": "PubMed(PMID 31314057)"
+   },
+   "sections": {
+    "これは何か": "**Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort**\n\nBai, Yip, Windham ら（2019）／ *JAMA Psychiatry* 76:1035-1043",
+    "この地図で、どこに効いているか": "- 5か国の出生コホート約200万人。遺伝率の中央値80.8%（国ごとに50.9〜86.8%）\n- 母親の影響は0.4〜1.6%で小さい",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2019 Buttrick",
    "type": "論文",
    "confidence": "確認済",
@@ -12803,6 +13013,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**Emotional Labor: Regulating Emotions for a Wage**\n\nGrandey & Sayre（2019）／ *Current Directions in Psychological Science*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[感情労働]]** ── 感情労働研究の現在地をまとめた総説",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2019 Lai",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Lai MC ら 2019, Prevalence of co-occurring mental health diagnoses in the autism population - a systematic review and meta-analysis（Lancet Psychiatry 6:819-829）",
+     "url": "https://doi.org/10.1016/S2215-0366(19)30289-5",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2019 Lai.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2019",
+    "著者": "Lai, Kassee, Besney ら",
+    "雑誌": "Lancet Psychiatry",
+    "DOI": "10.1016/S2215-0366(19)30289-5",
+    "書誌の出どころ": "PubMed(PMID 31447415)"
+   },
+   "sections": {
+    "これは何か": "**Prevalence of co-occurring mental health diagnoses in the autism population - a systematic review and meta-analysis**\n\nLai, Kassee, Besney ら（2019）／ *Lancet Psychiatry* 6:819-829",
+    "この地図で、どこに効いているか": "- 96研究の統合。ADHD 28%・不安症20%・睡眠13%・うつ11%・強迫症9%・双極症5%・統合失調症スペクトラム4%\n- !!臨床の標本では高く出る。研究ごとのばらつきが非常に大きい（I2が95%超）。!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -13213,6 +13453,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2020 Crompton",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Crompton CJ ら 2020, Autistic peer-to-peer information transfer is highly effective（Autism 24:1704-1712）",
+     "url": "https://doi.org/10.1177/1362361320919286",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2020 Crompton.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2020",
+    "著者": "Crompton, Ropar, Evans-Williams ら",
+    "雑誌": "Autism",
+    "DOI": "10.1177/1362361320919286",
+    "書誌の出どころ": "PubMed(PMID 32431157)"
+   },
+   "sections": {
+    "これは何か": "**Autistic peer-to-peer information transfer is highly effective**\n\nCrompton, Ropar, Evans-Williams ら（2020）／ *Autism* 24:1704-1712",
+    "この地図で、どこに効いているか": "- 8人ずつの伝言の実験。自閉の人どうしは、そうでない人どうしと同じくらい正確に伝わる。**混ざった組で大きく落ち**、打ち解けた感じも低い\n- [[2012 Milton]]の二重共感問題を支える\n- !!9組の小さな研究。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2020 Holtmann",
    "type": "論文",
    "confidence": "確認済",
@@ -13414,6 +13684,36 @@ window.DATA = {
     "これは何か": "**Computational Psychiatry Research Map (CPSYMAP): A New Database for Visualizing Research Papers**\n\nKato ら（5名）（2020）／ *Frontiers in Psychiatry* 11:578706（区分は METHODS・9頁）。責任著者は山下祐一（NCNP）。国里愛彦・片平健太郎も著者に入る＝[[計算論的精神医学 情報処理過程から読み解く精神障害]] の書き手と重なる顔ぶれ。",
     "本文で分かったこと（2026-09-26 に全文を読んだ）": "### なぜ作ったか ── 三つの「つなぎ先」\n分野が神経科学・精神医学・計算をまたぐので、**一本一本の研究が三方向のどこに立っているかを明示する場所が要る**、という主張（p.2）。\n1. **神経科学へ** ＝ **RDoC**（NIMH の研究領域基準）。従来の診断カテゴリには、生物学的な所見が他の診断にも出る**非特異性**と、同じ診断でも治療反応や経過がばらつく**予測妥当性の欠如**がある。RDoC は症状を「正常から異常へ連続するコンストラクト」として扱うので、パラメータで個人差を連続量として表す計算モデルと相性がよい ── ==なのに、各論文が RDoC のどこに当たるかは多くの場合書かれていない==。\n2. **伝統的な精神医学へ** ＝ **DSM-5** と**精神症状学**（WHO の用語集）。RDoC は伝統的な分類と症状学を覆わないので、RDoC だけでは足りない。評定者間信頼性を積み上げてきた側を捨てない、という立場。\n3. **計算へ** ＝ 手法・データ・理論・モデル。[[理論駆動型アプローチ]]（脳の情報処理を計算の枠組みでモデル化）と [[データ駆動型アプローチ]]（大規模データに機械学習をかけて群分けや判別）という**二つの文化**がある、と整理（Huys ら 2016 を引く）。\n\n### 作り（p.2〜3）\n- Google Firebase＋JavaScript。論文の書誌（題・著者・被引用数・DOI・要旨）は **Crossref の API** から取る。\n- タグの軸：**RDoC の領域／コンストラクト／サブコンストラクト**、**分析単位**（遺伝子・分子・細胞・神経回路・生理・行動・自己報告・パラダイム）、**DSM-5**、**症状学**、**実験デザイン**（下の7つ）、**データの種類**（動物・ヒト・シミュレーション・文献レビュー）、**モデル名**（13個。軸に出るのは強化学習・生物物理モデル・ニューラルネット・ベイズ・回帰の5つ）。\n- 実験デザインの7タグ（Table 1）：**脳の計算過程のモデル化**／**モデル・フィッティング**（パラメータを推定して個人の認知や障害の特徴とみなす＝[[計算論的表現型]] の作業にあたる）／**模擬損傷**（正常のモデルのパラメータをいじって病態を再現）／**分類・判別**（教師あり）／**クラスタリング**（教師なし）／**病態の予測**（重症度・予後・治療反応）／その他。\n- 画面：縦軸と横軸に好きなカテゴリを選ぶと、**セルの緑の濃さ＝論文の数**のヒートマップになる。セルを押すと一覧表（Pickup Table）、そこから論文の詳細。フィルタで疾患などに絞れる。\n- 登録：**誰でも登録・タグづけできる**（community augmented）。!!だから中身の正確さは保証されない、と著者ら自身が書く。!! 対策は、登録者が自分のタグを直せることと、他人のタグへの「Edit request」を管理者（著者ら）が審査すること。登録内容は CSV で落とせる。\n\n### 中身の数字（2020-10-10 時点・p.5〜7）\n- 登録 **248本**（著者以外の登録者 32人）。シミュレーション 80本・ヒト実験 149本・両方 16本（重複タグあり）。\n- 疾患は**統合失調症スペクトラムが最多（95本）**。双極性障害や不安は、有病率の割に**少ない**。\n- デザインは「脳の計算過程のモデル化」101本・「モデル・フィッティング」95本が多い。\n- RDoC では**認知システムが最多（122本）**、その中で認知制御 50本・作業記憶と知覚が 30本。覚醒・調節系は少ない。分析単位では**細胞・分子の水準が少なく**、生物物理モデルの少なさと対応。\n- 軸の掛け合わせ：**行動×強化学習が最大のセル（84本）**。その中身は物質使用障害 26・統合失調症 20・うつ 20。全体では**強化学習×モデル・フィッティング（58本）**が最多だが、統合失調症で絞ると**ニューラルネット×計算過程のモデル化**と**ベイズ**のセル（13〜14本）が並ぶ ── ==疾患によって地形が変わる==。\n- !!著者ら自身が「この傾向は一時的かもしれない」と断っている。!! 登録が有志なので、分野の分布というより**登録した人たちの関心の分布**と読むのが安全（大河の見立て）。\n\n### 限界と予定（p.8）\n- 著者らが挙げる限界は二つ：**登録数と範囲が少ない**こと、**タグづけの信頼性**（利用者の間で意見が割れうる）。\n- 対策として、**半自動の登録**（アルゴリズムが候補論文とタグを提案→人が審査）を 2021年4月ごろの大改修で入れる予定、と書く。!!実際に入ったかは確かめていない。!!\n- 位置づけ：Microsoft Academic のような全分野の意味検索より**細かい粒度**、疫学などの**エビデンス・マップ**（systematic evidence map）の一種で、**新しい論文を足し続けられる**のが違い、と主張。",
     "MIND から見ると（大河の見立て）": "- ==同じ発想で、切り口が違う。== CPSYMAP は**あらかじめ決めた分類軸（RDoC・DSM-5・手法）の升目に論文を落とす**作り。MIND は**概念どうしの線（裏づけ・対立・批判）**で組む作り。前者は「どこが空いているか」が一目で分かり、後者は「どこで争っているか」が分かる。\n- CPSYMAP は**「対立」や「批判」を表す仕組みを持たない**。升目に数えるだけなので、同じセルの中で結論が割れていても見えない。MIND の赤線に当たるものが無い。\n- 逆に MIND に無いのは**升目の空白＝研究の空き地を数で見せる**機能。MIND の型×出典の掛け合わせを数えれば似たことはできるかもしれない（推測。試していない）。\n- **タグの信頼性**の問題は MIND の `確度` の欄と同じ悩み。CPSYMAP は「誰でも書ける＋管理者の審査」、MIND は「書く人を絞る＋記憶で書いたものは記憶と表示する」で対処している。",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2020 Lord",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Lord C ら 2020, Autism spectrum disorder（Nat Rev Dis Primers 6:5）",
+     "url": "https://doi.org/10.1038/s41572-019-0138-4",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2020 Lord.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2020",
+    "著者": "Lord, Brugha, Charman ら",
+    "雑誌": "Nature Reviews Disease Primers",
+    "DOI": "10.1038/s41572-019-0138-4",
+    "書誌の出どころ": "PubMed(PMID 31949163)"
+   },
+   "sections": {
+    "これは何か": "**Autism spectrum disorder**\n\nLord, Brugha, Charman ら（2020）／ *Nature Reviews Disease Primers* 6:5",
+    "この地図で、どこに効いているか": "- [[自閉スペクトラム症]]の全体像の総説。有病率は世界で1%弱（高所得国で高い）\n- 目立つ脳の病変は特徴ではなく、遺伝の知見の多くは自閉に特有でない\n- !!2026年に訂正が出ている（中身は未確認）。!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -15682,6 +15982,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2022 Zeidan",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Zeidan J ら 2022, Global prevalence of autism - A systematic review update（Autism Res 15:778-790）",
+     "url": "https://doi.org/10.1002/aur.2696",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2022 Zeidan.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2022",
+    "著者": "Zeidan, Fombonne, Scorah ら",
+    "雑誌": "Autism Research",
+    "DOI": "10.1002/aur.2696",
+    "書誌の出どころ": "PubMed(PMID 35238171)"
+   },
+   "sections": {
+    "これは何か": "**Global prevalence of autism - A systematic review update**\n\nZeidan, Fombonne, Scorah ら（2022）／ *Autism Research* 15:778-790",
+    "この地図で、どこに効いているか": "- 2012年以降の71研究。有病率の中央値は10000人あたり100（幅は1.09〜436）\n- 男女比の中央値4.2・知的障害の併存33%",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2022 van Dyck",
    "type": "論文",
    "confidence": "確認済",
@@ -15880,6 +16210,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**VICARIOUS EMBARRASSMENT SCALE: MORE OF CULTURE THAN EMPATHY**\n\nBudiarto ら（3名）（2023）／ *Psychological Thought*",
     "この地図で、どこに効いているか": "**引いているのは 1 か所。**引用元に書かれていた「何を確かめたか」を、そのまま並べる。\n\n- **[[代理的困惑尺度]]** ── インドネシア・ジョグジャカルタの大学生112名。登場人物を見知らぬ人から友人・家族に差し替えた三版。共感との乖離を再確認し、相互依存的自己観がどの版とも相関、独立的自己観は見知らぬ人版とだけ相関した。2026-09-04に確認",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2023 Hirota",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Hirota T & King BH 2023, Autism Spectrum Disorder - A Review（JAMA 329:157-168）",
+     "url": "https://doi.org/10.1001/jama.2022.23661",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2023 Hirota.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2023",
+    "著者": "Hirota & King",
+    "雑誌": "JAMA",
+    "DOI": "10.1001/jama.2022.23661",
+    "書誌の出どころ": "PubMed(PMID 36625807)"
+   },
+   "sections": {
+    "これは何か": "**Autism Spectrum Disorder - A Review**\n\nHirota & King（2023）／ *JAMA* 329:157-168",
+    "この地図で、どこに効いているか": "- 米国の8歳児2.3%・大人2.2%。診断は行動の観察と発達の聞き取りが標準で、生物学的な目印は無い\n- 併発はうつ20%（自閉でない人7%）・不安11%（5%）・睡眠13%（5%）\n- 幼児期の集中的な行動支援は小〜中くらいの効果",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -46629,16 +46989,35 @@ window.DATA = {
   {
    "id": "自閉スペクトラム症",
    "type": "用語",
-   "confidence": "未調査",
+   "confidence": "確認済",
    "sources": [],
-   "refs": [],
+   "refs": [
+    {
+     "title": "Lord C ら 2020, Autism spectrum disorder（Nat Rev Dis Primers 6:5）",
+     "url": "https://doi.org/10.1038/s41572-019-0138-4",
+     "note": "総説。定義・有病率・遺伝・支援。2026年に訂正が出ている（中身は未確認）。2026-12-13にPubMedの要旨で確認"
+    },
+    {
+     "title": "Hirota T & King BH 2023, Autism Spectrum Disorder - A Review（JAMA 329:157-168）",
+     "url": "https://doi.org/10.1001/jama.2022.23661",
+     "note": "診断と治療の総説。米国の数字が中心。2026-12-13にPubMedの要旨で確認"
+    }
+   ],
    "brain": [],
-   "file": null,
+   "file": "nodes/自閉スペクトラム症.md",
    "owned": "不明",
    "shops": [],
    "fields": {},
-   "sections": {},
-   "stub": true
+   "sections": {
+    "調べたこと": "**autism spectrum disorder（ASD）。**「自閉症スペクトラム」とも呼ばれる。幼い頃から現れる発達の特性で、次の二つの組み合わせで定義される。\n\n- **対人的なコミュニケーションと相互のやりとりの難しさ**\n- **限られた反復的な行動・興味**（感覚の過敏さや鈍さを含む）\n\n**スペクトラム**は、現れ方と必要な支援の幅が大きいという意味。!!「軽い人から重い人まで一本の直線に並ぶ」という意味ではない（大河の説明。得意と苦手の組み合わせが人ごとに違う）。!!\n\n**名前の変わり方** ── 以前の「自閉性障害」「アスペルガー症候群」などは、2013年の診断基準 DSM-5 で ASD にまとめられた（!!大河の記憶。診断基準の本文は確かめていない!!）。",
+    "どのくらいいるか": "- 世界の調査の中央値は **100人に1人**ほど（[[2022 Zeidan]]）。米国の8歳児では2.3%という数字もある（[[2023 Hirota]]）\n- 数字は調査の方法や時代で大きく違う。増えて見えるのは、認知の広がりや診断の枠の変化が大きいとされる\n- 男女比はよく「4対1」と言われるが、質の高い調査では **3対1** に近い（[[2017 Loomes]]）。**女の子は見逃されやすい**可能性がある",
+    "原因について分かっていること": "- **遺伝の寄与が大きい**。5か国の大規模な調査で、遺伝率は約80%（[[2019 Bai]]）。!!遺伝率は集団のばらつきの説明の割合で、「ある人の8割が遺伝」という意味ではない。!!\n- 特定の遺伝子1つで決まるものではなく、診断に使える生物学的な目印（バイオマーカー）はまだ無い（[[2020 Lord]]・[[2023 Hirota]]）\n- ==**ワクチンは原因ではない**==。120万人を超える子どものコホート研究などをまとめても関連は無い（[[2014 Taylor]]）",
+    "どう理解するか（仮説）": "- [[心の理論]]の発達の違い（[[1985 Baron-Cohen]]）\n- 全体より細部に向きやすい情報処理＝弱い中枢性統合（[[2006 Happé]]）。いまは「欠陥」より「偏り・得意さ」と読み直されている\n- 予測の効きが弱く、感覚がそのまま入ってくる（[[2012 Pellicano]]）\n- **二重共感問題** ── 通じにくさは自閉の側だけの欠陥ではなく、違う者どうしの**双方向のずれ**だという考え（[[2012 Milton]]・[[2020 Crompton]]）\n\n!!どれか一つで全部を説明できる理論は無い（大河の整理）。!!",
+    "併せて起こりやすいこと": "注意欠如・多動症 28%、不安症 20%、睡眠の問題 13%、うつ 11%など（[[2019 Lai]]・自閉のある人の中の割合）。!!研究ごとのばらつきが非常に大きい。!!\n不安と[[不確実性不耐性]]の結びつきは、定型発達の人と同じくらい（[[2020 Jenkinson]]）。",
+    "支援と見方": "- 幼い子への行動的な支援は、言葉・遊び・やりとりをある程度伸ばす（[[2023 Hirota]]）。薬は中核の特性ではなく、併せて起こる症状に使う\n- **ニューロダイバーシティ** ── 脳のあり方の多様性の一つと見て、本人の視点を大事にする立場がある。!!支援が必要な困りごとがあることと、両立する（大河の見立て）。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
   },
   {
    "id": "自閉スペクトラム症と腸内細菌",
@@ -50874,6 +51253,18 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "1985 Baron-Cohen",
+   "target": "自閉スペクトラム症",
+   "rel": "心の理論の障害という仮説の出発点",
+   "weight": "標準"
+  },
+  {
+   "source": "1985 Baron-Cohen",
+   "target": "心の理論",
+   "rel": "自閉症の子で心の理論を調べた",
+   "weight": "標準"
+  },
+  {
    "source": "1986 Brown",
    "target": "反復夢",
    "rel": "いま見ている人・前に見ていた人・見ない人の3群",
@@ -51774,6 +52165,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2006 Happé",
+   "target": "自閉スペクトラム症",
+   "rel": "細部に向きやすい認知のスタイル",
+   "weight": "標準"
+  },
+  {
    "source": "2006 Moll",
    "target": "寄付と報酬系",
    "rel": "原典（fMRI・実在の慈善団体）",
@@ -52608,6 +53005,30 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2012 Milton",
+   "target": "自閉スペクトラム症",
+   "rel": "通じにくさは双方向という見方",
+   "weight": "標準"
+  },
+  {
+   "source": "2012 Milton",
+   "target": "心の理論",
+   "rel": "対立 自閉の側の欠陥とする読みに異を唱える",
+   "weight": "標準"
+  },
+  {
+   "source": "2012 Pellicano",
+   "target": "自閉スペクトラム症",
+   "rel": "知覚の違いをベイズで説明する仮説",
+   "weight": "標準"
+  },
+  {
+   "source": "2012 Pellicano",
+   "target": "予測処理",
+   "rel": "事前の予想が弱いという仮説",
+   "weight": "標準"
+  },
+  {
    "source": "2012 Petticrew",
    "target": "タイプA",
    "rel": "裏づけ",
@@ -52960,6 +53381,12 @@ window.DATA = {
    "target": "本質的な道徳的自己",
    "rel": "5つの実験で示した",
    "weight": "強"
+  },
+  {
+   "source": "2014 Taylor",
+   "target": "自閉スペクトラム症",
+   "rel": "ワクチンは原因ではない",
+   "weight": "標準"
   },
   {
    "source": "2014 Uher",
@@ -53544,6 +53971,12 @@ window.DATA = {
    "weight": "強"
   },
   {
+   "source": "2017 Loomes",
+   "target": "自閉スペクトラム症",
+   "rel": "男女比は3対1に近く女の子は見逃されやすい",
+   "weight": "標準"
+  },
+  {
    "source": "2017 Marsland",
    "target": "急性ストレスと免疫",
    "rel": "実験室の急性ストレスで血中の IL-6 などが上がる（メタ分析）",
@@ -53868,6 +54301,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2019 Bai",
+   "target": "自閉スペクトラム症",
+   "rel": "遺伝率は約80%",
+   "weight": "標準"
+  },
+  {
    "source": "2019 Buttrick",
    "target": "ただ考えるだけの時間（電気ショックの実験）",
    "rel": "追試＝11か国12拠点 2557人で「考えるより何かする方が楽しい」は全ての国で再現",
@@ -53901,6 +54340,12 @@ window.DATA = {
    "source": "2019 Grandey",
    "target": "感情労働",
    "rel": "裏づけ",
+   "weight": "標準"
+  },
+  {
+   "source": "2019 Lai",
+   "target": "自閉スペクトラム症",
+   "rel": "併せて起こる心の不調は多い",
    "weight": "標準"
   },
   {
@@ -54000,6 +54445,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2020 Crompton",
+   "target": "自閉スペクトラム症",
+   "rel": "自閉の人どうしなら情報はよく伝わる",
+   "weight": "標準"
+  },
+  {
    "source": "2020 Holtmann",
    "target": "島皮質",
    "rel": "裏づけ",
@@ -54051,6 +54502,12 @@ window.DATA = {
    "source": "2020 Kato",
    "target": "データ駆動型アプローチ",
    "rel": "計算の軸で整理する2つの文化の一方として紹介",
+   "weight": "標準"
+  },
+  {
+   "source": "2020 Lord",
+   "target": "自閉スペクトラム症",
+   "rel": "全体像の総説",
    "weight": "標準"
   },
   {
@@ -54588,6 +55045,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2022 Zeidan",
+   "target": "自閉スペクトラム症",
+   "rel": "世界の有病率は100人に1人ほど",
+   "weight": "標準"
+  },
+  {
    "source": "2022 van Dyck",
    "target": "アミロイド仮説",
    "rel": "脳のアミロイドを除去し、進行をわずかに遅らせた",
@@ -54633,6 +55096,12 @@ window.DATA = {
    "source": "2023 Budiarto",
    "target": "代理的困惑尺度",
    "rel": "裏づけ",
+   "weight": "標準"
+  },
+  {
+   "source": "2023 Hirota",
+   "target": "自閉スペクトラム症",
+   "rel": "診断と支援の総説",
    "weight": "標準"
   },
   {
@@ -70035,6 +70504,24 @@ window.DATA = {
    "source": "自発的予測誤差",
    "target": "予測処理",
    "rel": "予測誤差で脳を説明する同じ系譜",
+   "weight": "標準"
+  },
+  {
+   "source": "自閉スペクトラム症",
+   "target": "心の理論",
+   "rel": "社会的なやりとりの難しさを説明しようとした代表的な考え",
+   "weight": "標準"
+  },
+  {
+   "source": "自閉スペクトラム症",
+   "target": "予測処理",
+   "rel": "予測の効き方の違いとして知覚を説明する仮説がある",
+   "weight": "標準"
+  },
+  {
+   "source": "自閉スペクトラム症",
+   "target": "自閉スペクトラム症と腸内細菌",
+   "rel": "原因の一部とする説は動物実験の段階",
    "weight": "標準"
   },
   {
