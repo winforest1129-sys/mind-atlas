@@ -1,6 +1,6 @@
 /* 生成物（tools/build_map.py）。手で直さない。data.json と同じ中身 */
 window.DATA = {
- "generated": "2026-12-13 13:59",
+ "generated": "2026-12-13 14:10",
  "nodes": [
   {
    "id": "1948 Shannon",
@@ -11496,6 +11496,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2017 Hull",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Hull L ら 2017, Putting on My Best Normal - Social Camouflaging in Adults with Autism Spectrum Conditions（J Autism Dev Disord 47:2519-2534）",
+     "url": "https://doi.org/10.1007/s10803-017-3166-5",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Hull.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Hull, Petrides, Allison ら",
+    "雑誌": "Journal of Autism and Developmental Disorders",
+    "DOI": "10.1007/s10803-017-3166-5",
+    "書誌の出どころ": "PubMed(PMID 28527095)"
+   },
+   "sections": {
+    "これは何か": "**Putting on My Best Normal - Social Camouflaging in Adults with Autism Spectrum Conditions**\n\nHull, Petrides, Allison ら（2017）／ *Journal of Autism and Developmental Disorders* 47:2519-2534",
+    "この地図で、どこに効いているか": "- ASDの大人92人の質的研究。なじむため・つながるために隠したり補ったりする\n- 代償は疲労と、自分らしさが脅かされる感じ",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2017 Joel",
    "type": "論文",
    "confidence": "確認済",
@@ -11755,6 +11785,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2017 Sasson",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Sasson NJ ら 2017, Neurotypical Peers are Less Willing to Interact with Those with Autism based on Thin Slice Judgments（Sci Rep 7:40700）",
+     "url": "https://doi.org/10.1038/srep40700",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Sasson.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Sasson, Faso, Nugent ら",
+    "雑誌": "Scientific Reports",
+    "DOI": "10.1038/srep40700",
+    "書誌の出どころ": "PubMed(PMID 28145411)"
+   },
+   "sections": {
+    "これは何か": "**Neurotypical Peers are Less Willing to Interact with Those with Autism based on Thin Slice Judgments**\n\nSasson, Faso, Nugent ら（2017）／ *Scientific Reports* 7:40700",
+    "この地図で、どこに効いているか": "- 3つの研究。定型発達の観察者は数秒の行動からASDの人を低く評価し、関わる意欲が下がる。慣れても変わらない\n- 会話の**内容の文字**だけで判断すると偏りが消える＝中身でなく話し方の印象\n- [[2012 Milton]]の二重共感問題と合う",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2017 Scoboria",
    "type": "論文",
    "confidence": "確認済",
@@ -11884,6 +11944,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**When feelings lack precision: Low positive and negative emotion differentiation and depressive symptoms in daily life**\n\nStarr LR・Hershenberg R・Li YI・Shaw ZA（2017）／ *Clinical Psychological Science 5(4):613-631*",
     "この地図で": "- **[[感情の粒度]]** ── !!要旨は読めていない!!。題のとおり・肯定的・否定的どちらの感情の区別の低さも日常の抑うつ症状と関連するという研究。動画の「反芻しにくい」はこの系列の研究のどこかにあると思うが・==どの論文かは確かめていない==",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2017 Trevisan",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Trevisan DA ら 2017, How do adults and teens with self-declared Autism Spectrum Disorder experience eye contact - a qualitative analysis of first-hand accounts（PLoS One 12:e0188446）",
+     "url": "https://doi.org/10.1371/journal.pone.0188446",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Trevisan.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Trevisan, Roberts, Lin & Birmingham",
+    "雑誌": "PLoS One",
+    "DOI": "10.1371/journal.pone.0188446",
+    "書誌の出どころ": "PubMed(PMID 29182643)"
+   },
+   "sections": {
+    "これは何か": "**How do adults and teens with self-declared Autism Spectrum Disorder experience eye contact - a qualitative analysis of first-hand accounts**\n\nTrevisan, Roberts, Lin & Birmingham（2017）／ *PLoS One* 12:e0188446",
+    "この地図で、どこに効いているか": "- 自分でASDだと申告した10代と大人の語りの分析。不快な感情と体の反応、侵入される感じ、感覚の過負荷、非言語の情報のやりとりの難しさ\n- !!診断は自己申告。!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -12248,6 +12338,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**A gut-brain neural circuit for nutrient sensory transduction**\n\nKaelberer, Buchanan, Klein ら（デューク大学・最終著者 Diego Bohórquez）（2018）／ *Science* 361:eaat5236（PMC で全文が読める）",
     "この地図で、どこに効いているか": "- 本 p.108 の **ニューロポッド細胞**「腸の環境をチェックし、脳に直接信号を伝える細胞」に関わる論文（!!本の注には無い!!）。要旨＝腸の腸内分泌細胞が迷走神経の神経細胞と**シナプス**をつくり、==グルタミン酸で、腸の中の信号を数ミリ秒で伝える。腸の内腔から脳幹まで、1つのシナプスでつながる==\n- 本の「二〇一五年」は、本の注5-21の [[2015 Bohórquez]]（腸の内分泌細胞と神経の直接のつながり）。本の年は合っていた。この2018年の論文は、そのつながりがグルタミン酸のシナプスだと示した続き\n- !!本は p.108 で「人工甘味料より天然糖を好む理由の説明」とも書く。この論文の要旨にはその話は無い。本の注5-22は Buchanan ら 2022（*Nat Neurosci*・中身は未読）。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2018 Kalandadze",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Kalandadze T ら 2018, Figurative language comprehension in individuals with autism spectrum disorder - a meta-analytic review（Autism 22:99-117）",
+     "url": "https://doi.org/10.1177/1362361316668652",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2018 Kalandadze.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2018",
+    "著者": "Kalandadze, Norbury, Nærland & Næss",
+    "雑誌": "Autism",
+    "DOI": "10.1177/1362361316668652",
+    "書誌の出どころ": "PubMed(PMID 27899711)"
+   },
+   "sections": {
+    "これは何か": "**Figurative language comprehension in individuals with autism spectrum disorder - a meta-analytic review**\n\nKalandadze, Norbury, Nærland & Næss（2018）／ *Autism* 22:99-117",
+    "この地図で、どこに効いているか": "- 41研究。比喩的な言葉の理解は定型発達より低い（g=-0.57）。言葉の力でそろえると差は小さく有意でない\n- 比喩は皮肉や嫌味より難しい",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -12623,6 +12743,36 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2018 Trevisan",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Trevisan DA ら 2018, Facial Expression Production in Autism - A Meta-Analysis（Autism Res 11:1586-1601）",
+     "url": "https://doi.org/10.1002/aur.2037",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2018 Trevisan.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2018",
+    "著者": "Trevisan, Hoskyn & Birmingham",
+    "雑誌": "Autism Research",
+    "DOI": "10.1002/aur.2037",
+    "書誌の出どころ": "PubMed(PMID 30393953)"
+   },
+   "sections": {
+    "これは何か": "**Facial Expression Production in Autism - A Meta-Analysis**\n\nTrevisan, Hoskyn & Birmingham（2018）／ *Autism Research* 11:1586-1601",
+    "この地図で、どこに効いているか": "- 表情の出し方の差は中くらい（-0.48）。頻度と時間が少なく、分け合いや模倣が起きにくい\n- **感情の強さは弱くない**。知能や経験が高いほど定型に近い表し方になる",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2018 Wang",
    "type": "論文",
    "confidence": "確認済",
@@ -12818,6 +12968,36 @@ window.DATA = {
    "sections": {
     "これは何か": "**Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort**\n\nBai, Yip, Windham ら（2019）／ *JAMA Psychiatry* 76:1035-1043",
     "この地図で、どこに効いているか": "- 5か国の出生コホート約200万人。遺伝率の中央値80.8%（国ごとに50.9〜86.8%）\n- 母親の影響は0.4〜1.6%で小さい",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2019 Ben-Sasson",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Ben-Sasson A ら 2019, Update of a Meta-analysis of Sensory Symptoms in ASD - A New Decade of Research（J Autism Dev Disord 49:4974-4996）",
+     "url": "https://doi.org/10.1007/s10803-019-04180-0",
+     "note": "2026-12-13にPubMedの要旨で確認"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2019 Ben-Sasson.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2019",
+    "著者": "Ben-Sasson, Gal, Fluss ら",
+    "雑誌": "Journal of Autism and Developmental Disorders",
+    "DOI": "10.1007/s10803-019-04180-0",
+    "書誌の出どころ": "PubMed(PMID 31501953)"
+   },
+   "sections": {
+    "これは何か": "**Update of a Meta-analysis of Sensory Symptoms in ASD - A New Decade of Research**\n\nBen-Sasson, Gal, Fluss ら（2019）／ *Journal of Autism and Developmental Disorders* 49:4974-4996",
+    "この地図で、どこに効いているか": "- 質問紙の55研究・ASD 4606人。過敏・鈍さ・感覚を求める行動はどれも定型発達より大きく多い\n- とくに過敏はほかの臨床群と比べても目立つ。ばらつきは大きい",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -47015,6 +47195,7 @@ window.DATA = {
     "どう理解するか（仮説）": "- [[心の理論]]の発達の違い（[[1985 Baron-Cohen]]）\n- 全体より細部に向きやすい情報処理＝弱い中枢性統合（[[2006 Happé]]）。いまは「欠陥」より「偏り・得意さ」と読み直されている\n- 予測の効きが弱く、感覚がそのまま入ってくる（[[2012 Pellicano]]）\n- **二重共感問題** ── 通じにくさは自閉の側だけの欠陥ではなく、違う者どうしの**双方向のずれ**だという考え（[[2012 Milton]]・[[2020 Crompton]]）\n\n!!どれか一つで全部を説明できる理論は無い（大河の整理）。!!",
     "併せて起こりやすいこと": "注意欠如・多動症 28%、不安症 20%、睡眠の問題 13%、うつ 11%など（[[2019 Lai]]・自閉のある人の中の割合）。!!研究ごとのばらつきが非常に大きい。!!\n不安と[[不確実性不耐性]]の結びつきは、定型発達の人と同じくらい（[[2020 Jenkinson]]）。",
     "支援と見方": "- 幼い子への行動的な支援は、言葉・遊び・やりとりをある程度伸ばす（[[2023 Hirota]]）。薬は中核の特性ではなく、併せて起こる症状に使う\n- **ニューロダイバーシティ** ── 脳のあり方の多様性の一つと見て、本人の視点を大事にする立場がある。!!支援が必要な困りごとがあることと、両立する（大河の見立て）。!!",
+    "具体的なすれ違いの例": "「どちらが正しいか」ではなく、**同じ場面で受け取り方と出し方が違う**と見る。以下は傾向で、当てはまり方は人ごとに大きく違う。\n\n- **遠回しな言い方・比喩** ── 理解は平均で低め（中くらいの差）。ただし**言葉の力をそろえて比べると差は小さい**。皮肉より比喩のほうが難しい傾向（[[2018 Kalandadze]]）\n- **目を合わせる** ── 本人の語りでは、不快感や体の緊張、侵入される感じ、感覚があふれる感じがある（[[2017 Trevisan]]）。そらすのは無関心とは限らない\n- **表情** ── 出る回数や時間が少なく、相手と分け合いにくい。一方で、**表す感情の強さが弱いわけではない**（[[2018 Trevisan]]）\n- **音・光・肌ざわり** ── 過敏も鈍さも感覚を求める行動も、定型発達より大幅に多い（質問紙の研究・[[2019 Ben-Sasson]]）\n- **第一印象** ── 定型の人は、数秒の映像や声だけで自閉の人を低く評価し、関わりたがらない。**話した内容の文字だけだとこの偏りは消える**（[[2017 Sasson]]）。すれ違いは受け取る側にもある\n- **合わせる努力** ── なじむために特性を隠す・補う（カモフラージュ）人がいて、疲れきることや自分が分からなくなることにつながる（[[2017 Hull]]）\n- !!一般に言われるが、ここでは一次資料に当たっていないもの＝「適当に」のような曖昧な指示で止まる／急な予定変更の負担が大きい／好きな話題を長く話し、退屈の合図を拾いにくい／率直な指摘が失礼に聞こえる（大河の知識）。!!\n\n**通じやすくする工夫**（!!上の研究から大河が組み立てた提案で、効果を確かめたものではない!!）\n- 頼みは具体的に言う（何を・いつまでに・どこまで）\n- 予定の変更は早めに、理由と次の流れを添える\n- 目が合わない・表情が少ないことを、無関心や不機嫌と決めつけない\n- 「今のは、こういう意味で合っている？」と**双方が**確かめる\n- 音や光の負担は本人に聞いて減らす\n- いちばん確かなのは、**本人に何が楽で何がつらいかを聞く**こと",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -53953,6 +54134,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2017 Hull",
+   "target": "自閉スペクトラム症",
+   "rel": "合わせる努力は疲労につながる",
+   "weight": "標準"
+  },
+  {
    "source": "2017 Joel",
    "target": "相性は組み合わせでは予測できない",
    "rel": "スピードデート2研究・100項目超・ランダムフォレスト",
@@ -54023,6 +54210,12 @@ window.DATA = {
    "target": "分離脳",
    "rel": "批判 知覚は割れても意識する者は二人にならない",
    "weight": "強"
+  },
+  {
+   "source": "2017 Sasson",
+   "target": "自閉スペクトラム症",
+   "rel": "すれ違いは受け取る側の第一印象にもある",
+   "weight": "標準"
   },
   {
    "source": "2017 Scoboria",
@@ -54097,6 +54290,12 @@ window.DATA = {
    "weight": "強"
   },
   {
+   "source": "2017 Trevisan",
+   "target": "自閉スペクトラム症",
+   "rel": "目を合わせることは本人には負担になる",
+   "weight": "標準"
+  },
+  {
    "source": "2018 Bail",
    "target": "エコーチェンバー現象",
    "rel": "「反対意見に触れさせれば和らぐ」を野外実験で確かめたら逆だった",
@@ -54167,6 +54366,12 @@ window.DATA = {
    "target": "迷走神経",
    "rel": "腸の細胞が迷走神経とシナプスをつくる（ニューロポッド細胞）",
    "weight": "強"
+  },
+  {
+   "source": "2018 Kalandadze",
+   "target": "自閉スペクトラム症",
+   "rel": "比喩の理解の差は言葉の力でそろえると小さい",
+   "weight": "標準"
   },
   {
    "source": "2018 Kupper",
@@ -54265,6 +54470,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2018 Trevisan",
+   "target": "自閉スペクトラム症",
+   "rel": "表情の出方は違うが強さは弱くない",
+   "weight": "標準"
+  },
+  {
    "source": "2018 Wang",
    "target": "統合失調症と炎症",
    "rel": "台湾の登録で自己免疫疾患のあとの統合失調症が増える",
@@ -54304,6 +54515,12 @@ window.DATA = {
    "source": "2019 Bai",
    "target": "自閉スペクトラム症",
    "rel": "遺伝率は約80%",
+   "weight": "標準"
+  },
+  {
+   "source": "2019 Ben-Sasson",
+   "target": "自閉スペクトラム症",
+   "rel": "感覚の過敏さと鈍さは大きな特徴",
    "weight": "標準"
   },
   {
