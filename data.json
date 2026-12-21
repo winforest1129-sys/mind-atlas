@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 14:10",
+ "generated": "2026-12-21 23:12",
  "nodes": [
   {
    "id": "1948 Shannon",
@@ -1650,6 +1650,37 @@
     "これは何か": "**Multiple and ancient origins of the domestic dog（Vilà ら 1997・Science）**\n世界27地点のオオカミ162頭と、67品種のイヌ140頭のミトコンドリア DNA 制御領域を比べた研究。",
     "この地図で、どこに効いているか": "- **[[イヌ]]** ── ==イヌはオオカミ由来の一つの単系統群をなす==。ジャッカルは祖先に入らない。\n  『[[ソロモンの指環]]』第10章の「ジャッカル系／オオカミ系」の二系統説（pp.201-206）は、ここで遺伝学の側から成り立たなくなった\n- 要旨にある他の主張＝家畜化は10万年以上前（!!この年代はその後の研究で大きく修正されている!!・大河の知識）／オオカミとの遺伝子交流が繰り返しあった",
     "!!歯止め!!": "- 要旨しか読んでいない。**ジャッカルを外群として比べた数字**は本文にあるはずだが未確認\n- 「オオカミだけが祖先」の総説としての言い切りは Ostrander & Wayne 2005（Genome Research）にある、と検索結果の要約で見たが、本文には当たれていない（購読の壁）",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "1998 Bedeian",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The cesspool syndrome - How dreck floats to the top of declining organizations",
+     "url": "https://doi.org/10.5465/ame.1998.254978",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/1998 Bedeian.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "1998",
+    "著者": "Bedeian AG・Armenakis AA",
+    "雑誌": "Academy of Management Executive 12(1):58-63",
+    "DOI": "10.5465/ame.1998.254978",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The cesspool syndrome - How dreck floats to the top of declining organizations**\n\nBedeian AG・Armenakis AA（1998）／ *Academy of Management Executive 12(1):58-63*",
+    "この地図で": "- 沈んでいく組織では、有能な人が早く抜け、そうでない人が上に残っていくと論じ、**汚水だめ症候群（cesspool syndrome）**と名づけた\n- ==有能な人の早い離脱は回復を妨げ、放っておくと衰退を速める==、という循環の主張\n- !!要旨を読むかぎり、データで検証した研究ではなく経営者向けの論考!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -5142,6 +5173,37 @@
    "stub": false
   },
   {
+   "id": "2008 Trevor",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Keeping your headcount when all about you are losing theirs - Downsizing・voluntary turnover rates・and the moderating role of HR practices",
+     "url": "https://doi.org/10.5465/amj.2008.31767250",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2008 Trevor.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2008",
+    "著者": "Trevor CO・Nyberg AJ",
+    "雑誌": "Academy of Management Journal 51(2):259-276",
+    "DOI": "10.5465/amj.2008.31767250",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Keeping your headcount when all about you are losing theirs - Downsizing・voluntary turnover rates・and the moderating role of HR practices**\n\nTrevor CO・Nyberg AJ（2008）／ *Academy of Management Journal 51(2):259-276*",
+    "この地図で": "- 複数の業種の組織を単位にしたデータ。==人員削減は、その後の自発的な離職率の高さを予測した==\n- 組織への愛着（コミットメント）の低下が、あいだをつないでいた\n- 手続きが公正だと伝わる施策や、人を組織につなぎとめる施策があると弱まり、**キャリア開発の施策があると逆に強まった**",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2008 Wirz-Justice",
    "type": "論文",
    "confidence": "確認済",
@@ -5295,6 +5357,37 @@
    "sections": {
     "これは何か": "**Prevalence and correlates of psychopathic traits in the household population of Great Britain**\n\nCoid J・Yang M・Ullrich S・Roberts A・Hare RD（2009）／ *International Journal of Law and Psychiatry 32(2):65-73*",
     "この地図で": "- イギリスの一般世帯の代表標本638人（16〜74歳）に PCL:SV（スクリーニング版）。==カットオフ13点で有病率 **0.6%**（95%信頼区間 0.2〜1.6%）==\n- 特性の分布は**半正規分布**＝多くの人は0点、ゼロでない人がかなりいて、端に重い小集団\n- 動画の「一般人口の約1%」は、代表標本で測ると**それより少し低い**。ただし信頼区間には1%も入る\n- ⭐「分布の端・坂だけがある」という動画の結びは、この半正規分布と合う",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2009 Felps",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Turnover contagion - How coworkers job embeddedness and job search behaviors influence quitting",
+     "url": "https://doi.org/10.5465/amj.2009.41331075",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2009 Felps.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2009",
+    "著者": "Felps W・Mitchell TR・Hekman DR ら",
+    "雑誌": "Academy of Management Journal 52(3):545-561",
+    "DOI": "10.5465/amj.2009.41331075",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Turnover contagion - How coworkers job embeddedness and job search behaviors influence quitting**\n\nFelps W・Mitchell TR・Hekman DR ら（2009）／ *Academy of Management Journal 52(3):545-561*",
+    "この地図で": "- 地方銀行の45支店と、宿泊・飲食系企業の1038部門\n- ==同僚がどれだけ職場に根を下ろしているか、どれだけ職探しをしているかが、本人の離職を説明した==。本人や集団のほかの要因を入れても残る\n- **離職の伝染（turnover contagion）**のモデルを立てて確かめた研究。沈みかけの組織に限った話ではない",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -10412,6 +10505,37 @@
    "stub": false
   },
   {
+   "id": "2016 Brown（沈む船への応募）",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Boarding a Sinking Ship? An Investigation of Job Applications to Distressed Firms",
+     "url": "https://doi.org/10.1111/jofi.12367",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2016 Brown（沈む船への応募）.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2016",
+    "著者": "Brown J・Matsa DA",
+    "雑誌": "The Journal of Finance 71(2):507-550",
+    "DOI": "10.1111/jofi.12367",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Boarding a Sinking Ship? An Investigation of Job Applications to Distressed Firms**\n\nBrown J・Matsa DA（2016）／ *The Journal of Finance 71(2):507-550*",
+    "この地図で": "- 求人サイトのデータ。求職者は、企業の財務の状態をおおむね正しく感じとっていた\n- 大不況期の大手金融企業では、==経営が苦しくなるほど応募者が減り、応募者の質も下がった==\n- 失業時の保障が弱いとき、大卒を求める職で、とくにはっきり出た\n- 題に「沈む船」とあるが、調べたのは**辞める側ではなく、乗り込む側**",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2016 Carleton（未知への恐怖）",
    "type": "論文",
    "confidence": "確認済",
@@ -14365,6 +14489,37 @@
    "stub": false
   },
   {
+   "id": "2021 Baghai",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Talent in Distressed Firms - Investigating the Labor Costs of Financial Distress",
+     "url": "https://doi.org/10.1111/jofi.13077",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2021 Baghai.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2021",
+    "著者": "Baghai RP・Silva RC・Thell V・Vig V",
+    "雑誌": "The Journal of Finance 76(6):2907-2961",
+    "DOI": "10.1111/jofi.13077",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Talent in Distressed Firms - Investigating the Labor Costs of Financial Distress**\n\nBaghai RP・Silva RC・Thell V・Vig V（2021）／ *The Journal of Finance 76(6):2907-2961*",
+    "この地図で": "- スウェーデンの個票データ。==企業は倒産に近づくにつれて、認知的・非認知的な技能がいちばん高い働き手を失っていた==\n- 為替の動きによる輸出の打撃を使った準実験でも、才能のある人が離れた。!!ただし、借入れの多い企業に限られた!!\n- 「優秀な人から抜ける」を、実際のデータで直接支える研究",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2021 Bhat",
    "type": "論文",
    "confidence": "確認済",
@@ -15110,6 +15265,37 @@
     "これは何か": "**On the relation of boredom and sadistic aggression**\n\nPfattheicher S・Lazarević LB・Westgate EC・Schindler S（2021）／ *Journal of Personality and Social Psychology 121(3):573-600*",
     "この地図で": "- **[[退屈とサディズム]]** ── 9研究。退屈しやすい人ほどサディスティック（研究1A-1F・**N=1,780**）／荒らし・軍隊・親・空想でも同じ（研究2-5・N=1,740）／退屈を実験で起こすとサディスティックな行動が増える（虫をつぶす・他の参加者の報酬を壊す・研究6-9・**N=4,097**）\n- ⚠⚠**選択肢しだい**＝選択肢がいくつもあると・退屈がサディズムを動かすのは**もともとサディズム傾向の高い人だけ**（研究7）。選択肢が無いと・低い人でも増える（研究8・9）\n- 媒介＝**興奮と新奇さの追求**",
     "注意": "!!動画は「退屈が加害を引き起こす方向の証拠」とだけ言い・**選択肢があれば傾向の高い人に限られる**という条件を言わない。また動画は著者を「デンマークの心理学者」と言うが・所属は Crossref の著者欄に無く未確認!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2021 Porter",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "The turnover contagion process - An integrative review of theoretical and empirical research",
+     "url": "https://doi.org/10.1002/job.2483",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2021 Porter.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2021",
+    "著者": "Porter CM・Rigby JR",
+    "雑誌": "Journal of Organizational Behavior 42(2):212-228",
+    "DOI": "10.1002/job.2483",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**The turnover contagion process - An integrative review of theoretical and empirical research**\n\nPorter CM・Rigby JR（2021）／ *Journal of Organizational Behavior 42(2):212-228*",
+    "この地図で": "- 離職の伝染に関わる42本をまとめた総説。オンライン公開は2020年\n- ==同僚の離職に関わる態度や行動を、まわりがまねる傾向==として整理した\n- 研究がいくつもの話題に割れていて、**伝染とは何か、どう進むかの見取り図が無かった**と指摘している",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -17049,6 +17235,37 @@
    "sections": {
     "これは何か": "**Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials**\n\nNoetel, Sanders, Gallardo-Gómez ら（クイーンズランド大学・オーストラリア・カトリック大学ほか）（2024年2月）／ *BMJ* 384:e075847（PMC で全文が読める）",
     "この地図で、どこに効いているか": "- 本 p.263「二〇二三年のメタアナリシスでは抑うつ状態の各種治療法を検討した膨大な研究を調べ、ウォーキングから筋トレまで、大半の運動は有効であることを示している。興味深いのは、最大の効果をもたらした運動がダンスだったことだ」の元論文とみられる（!!本の注8は同じ著者らの SSRN のプレプリント「Running from depression」2023 で、本の「2023年」はこの年。地図には査読後の BMJ 版を置いた!!）\n- 要旨＝大うつ病の基準を満たす人の**ランダム化試験218件**（14,170人）。==能動的な対照と比べ、歩行・ジョギング（g -0.62）・ヨガ（-0.55）・筋トレ（-0.49）・混合有酸素（-0.43）・太極拳や気功（-0.42）で中程度の改善。効果は**強度に比例**==。筋トレとヨガがもっとも受け入れやすい。「心理療法や抗うつ薬と並ぶ中心の治療として考えうる」と著者\n- ==ただし**バイアスのリスクが低い研究は1件だけ**で、確信度は歩行・ジョギングで「低」、ほかは「非常に低」==\n- !!要旨は**ダンスに触れない**。本文の表でダンスの点推定がもっとも大きかったが、研究の数が少なく幅が広い、というのは**大河の記憶**で、確かめていない。運動の試験は参加者を盲検にできず、**期待の効果**が混ざりうる（著者も指摘）。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2024 Peltokorpi",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Job embeddedness and voluntary turnover in the face of job insecurity",
+     "url": "https://doi.org/10.1002/job.2728",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2024 Peltokorpi.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2024",
+    "著者": "Peltokorpi V・Allen DG",
+    "雑誌": "Journal of Organizational Behavior 45(3):416-433",
+    "DOI": "10.1002/job.2728",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-21）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Job embeddedness and voluntary turnover in the face of job insecurity**\n\nPeltokorpi V・Allen DG（2024）／ *Journal of Organizational Behavior 45(3):416-433*",
+    "この地図で": "- 時点を分けた2つの研究。オンライン公開は2023年\n- ==雇用の不安が、職探しや辞める意図を通って、実際の離職につながった==\n- 職場の中に根を下ろしている人は、不安があっても職探しや辞める意図に向かいにくかった\n- !!職場の外（地域など）に根を下ろしていることは、逆に離職とのつながりを強めた!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -24285,6 +24502,73 @@
    },
    "sections": {
     "この本での役どころ": "==**「クジラがある意味で創造的かもしれない」ことを支持するのに、しばしば引用される研究**==（8章）。1965年（本書の記述。論文は1969年刊）ハワイのマカプウ海洋センターで、2頭のメス**マリア（Malia）とホウ（Hou）**が「新しい行動を生み出すように励まされた」＝**毎日、その前日に認められなかった行動のみが強化された**。数日のうちに、空中フリップ・尾で水上を滑る・水槽の床を横滑りするなど、職員がこの種で見たことのない行動を展開した。\n\n著者の読み＝**「新規な行動」という一般的な概念を形成する能力**があり、以前の訓練で出した行動を記憶していなければならないので**ワーキングメモリ**の芸当でもある。==個体差＝マリアの新しい行動はホウより「華々しく創作力に富んで」いた== → [[最近接発達領域]] の大小の個体を比べる動物モデルの例。\n\nクジラ類は視覚路が完全に交叉する（ヒトは鼻側のみ）ので、左目優位＝右半球と読みやすい。研究の結論＝クジラの脳は機能的に側性化し、**新規さと熟知・ユニークと一般則の区別**がその重要な特徴。\n\n!!本書の訳文は「シワハイルカ」と「ネズミイルカ」のあいだで揺れる（原著の porpoise の訳し分け）。原論文の種はシワハイルカ。学名は論文による。!!",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "シンキングシップ・シンドローム",
+   "type": "用語",
+   "confidence": "推測",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Bedeian AG・Armenakis AA 1998 The cesspool syndrome - How dreck floats to the top of declining organizations",
+     "url": "https://doi.org/10.5465/ame.1998.254978",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Trevor CO・Nyberg AJ 2008 Keeping your headcount when all about you are losing theirs - Downsizing・voluntary turnover rates・and the moderating role of HR practices",
+     "url": "https://doi.org/10.5465/amj.2008.31767250",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Felps W・Mitchell TR・Hekman DR ら 2009 Turnover contagion - How coworkers job embeddedness and job search behaviors influence quitting",
+     "url": "https://doi.org/10.5465/amj.2009.41331075",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Brown J・Matsa DA 2016 Boarding a Sinking Ship? An Investigation of Job Applications to Distressed Firms",
+     "url": "https://doi.org/10.1111/jofi.12367",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Baghai RP・Silva RC・Thell V・Vig V 2021 Talent in Distressed Firms - Investigating the Labor Costs of Financial Distress",
+     "url": "https://doi.org/10.1111/jofi.13077",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Porter CM・Rigby JR 2021 The turnover contagion process - An integrative review of theoretical and empirical research",
+     "url": "https://doi.org/10.1002/job.2483",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Peltokorpi V・Allen DG 2024 Job embeddedness and voluntary turnover in the face of job insecurity",
+     "url": "https://doi.org/10.1002/job.2728",
+     "note": "OpenAlex の要旨で確認。書誌は Crossref（2026-12-21）"
+    },
+    {
+     "title": "Petzer M 2020 How to limit the sinking ship syndrome during redundancies（CIPD）",
+     "url": "https://researchonline.ljmu.ac.uk/id/eprint/14198/",
+     "note": "名前の用例。本文を確認。この語が出るのは題名だけで定義は無く中身は survivor syndrome（2026-12-21）"
+    },
+    {
+     "title": "Hansson M 2008 On Closedowns - Towards a Pattern of Explanations to the Closedown effect（博士論文・エーレブルー大学）",
+     "url": "https://doi.org/10.13140/rg.2.2.29703.62881",
+     "note": "閉鎖の過程で生産性が上がる現象。OpenAlex の要旨で確認（2026-12-21）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/シンキングシップ・シンドローム.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "sinking ship syndrome（沈む船の症候群）。==組織が沈みかけていると感じた人が次々に離れ、その離脱がさらに組織を沈めていく==、という現象を指す言いかたとして、ここでは扱う。\n\n!!定まった定義のある学術用語ではない!!。2026-12-21 に日本語と英語で探したが、この名前を定義した研究は見つからなかった。病名でもない。上の説明は、大河が近い研究に合わせて置いた仮のもの。確度を「推測」にしてあるのはこのため。",
+    "名前の使われかたは揺れている": "- Petzer（2020）は人員削減の解説記事の題に使っているが、本文に定義は無い。中身は**残った人**の罪悪感・不安・不信（survivor syndrome）の話で、辞めていく人の話ではない\n- よく似た名前に、[[1998 Bedeian]] の**汚水だめ症候群**がある。有能な人から抜けていく、という中身はこちらのほうが近い\n\nだから、この語に出会ったら、**離れる人の話か、残る人の話か**を先に確かめる。",
+    "研究で支えられている部分": "**1. 技能の高い人から離れる**\n[[2021 Baghai]]（スウェーデン）では、倒産に近づく企業は、技能のいちばん高い働き手を失っていた。\n\n**2. 離職はうつる**\n同僚の職探しは、本人の離職を予測する（[[2009 Felps]]）。42本をまとめた総説もある（[[2021 Porter]]）。\n\n**3. 削減のあと、残った人も辞める**\n人員削減は、その後の自発的な離職率を高める（[[2008 Trevor]]）。\n\n**4. 新しい人も来にくくなる**\n経営の苦しい企業には、応募が減り、応募者の質も下がる（[[2016 Brown（沈む船への応募）]]）。\n\n==抜ける・うつる・補えない、の三つがつながると悪循環になる==。ただし、三つを一続きの過程として確かめた研究は、今回は見つけていない。つなげたのは大河の見立て。",
+    "当てはまらないところ": "- **みんなが逃げるわけではない。** 職場に根を下ろしている人は、雇用の不安があっても、職探しや辞めることを考えにくい（[[2024 Peltokorpi]]）\n- **沈むと分かっても、働きが落ちるとは限らない。** 閉鎖が決まった職場で、かえって生産性が上がる現象が報告されている（closedown effect・Hansson 2008）\n- **止める手がある。** 手続きの公正さが伝わる施策があると、削減と離職のつながりは弱まる（[[2008 Trevor]]）\n- **離れる人が続くことは、沈んでいる証拠にはならない。** 離職の伝染の研究は、沈みかけの組織だけを選んで調べたものではない（[[2009 Felps]]）",
+    "確かめていないこと": "論文7本と博士論文は、どれも要旨だけで本文は未読。効果の大きさは見ていない。日本の職場で調べた研究も、探していない。",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -51769,6 +52053,12 @@
    "weight": "標準"
   },
   {
+   "source": "1998 Bedeian",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "有能な人が先に抜けると回復が妨げられ衰退が加速する",
+   "weight": "標準"
+  },
+  {
    "source": "1998 Cartwright",
    "target": "別れた相手の夢（カートライト）",
    "rel": "夫婦の別居直後と1年後の睡眠と夢",
@@ -52645,6 +52935,12 @@
    "weight": "標準"
   },
   {
+   "source": "2008 Trevor",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "人員削減のあとに自分から辞める人が増える",
+   "weight": "標準"
+  },
+  {
    "source": "2008 Wirz-Justice",
    "target": "気分の日内変動",
    "rel": "日内変動はうつの芯だが人によって形はまちまち",
@@ -52679,6 +52975,12 @@
    "target": "サイコパシーの有病率",
    "rel": "一般世帯の代表標本で0.6%",
    "weight": "強"
+  },
+  {
+   "source": "2009 Felps",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "同僚の職探しが本人の離職を予測する",
+   "weight": "標準"
   },
   {
    "source": "2009 Ford",
@@ -53905,6 +54207,12 @@
    "weight": "標準"
   },
   {
+   "source": "2016 Brown（沈む船への応募）",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "外からも人が来にくくなる",
+   "weight": "標準"
+  },
+  {
    "source": "2016 Carleton（未知への恐怖）",
    "target": "未知への恐怖",
    "rel": "根本の恐怖かを論じた",
@@ -54823,6 +55131,12 @@
    "weight": "強"
   },
   {
+   "source": "2021 Baghai",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "倒産に近づくと技能の高い人から失われる",
+   "weight": "強"
+  },
+  {
    "source": "2021 Bhat",
    "target": "免疫受容感覚",
    "rel": "免疫受容感覚に基づく推論を提案",
@@ -55025,6 +55339,12 @@
    "target": "退屈とサディズム",
    "rel": "原典（9研究）",
    "weight": "強"
+  },
+  {
+   "source": "2021 Porter",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "離職の伝染の研究をまとめた総説",
+   "weight": "標準"
   },
   {
    "source": "2021 Reimer",
@@ -55481,6 +55801,12 @@
    "target": "運動とうつ",
    "rel": "ランダム化試験218件のネットワーク・メタ分析",
    "weight": "強"
+  },
+  {
+   "source": "2024 Peltokorpi",
+   "target": "シンキングシップ・シンドローム",
+   "rel": "雇用の不安から離職への道と踏みとどまる条件",
+   "weight": "標準"
   },
   {
    "source": "2024 Shumailov",
@@ -58420,6 +58746,18 @@
    "source": "シワハイルカ",
    "target": "最近接発達領域",
    "rel": "個体差（マリア>ホウ）＝創造性の動物モデルの例",
+   "weight": "標準"
+  },
+  {
+   "source": "シンキングシップ・シンドローム",
+   "target": "情動伝染",
+   "rel": "伝染という語は同じだがうつるのは感情とは限らない（大河の見立て）",
+   "weight": "標準"
+  },
+  {
+   "source": "シンキングシップ・シンドローム",
+   "target": "合成の誤謬",
+   "rel": "一人ずつには合理的な離脱が全体を沈める（大河の見立て）",
    "weight": "標準"
   },
   {
