@@ -41,6 +41,7 @@
   input[type=search]{width:170px}
   #qhit{font-size:11px;color:var(--sub);margin-left:6px;white-space:nowrap}
   .filters{display:flex;gap:9px;flex-wrap:wrap;font-size:12px;color:var(--sub)}
+  .filters.shut{display:none !important}   /* FOLDFILTERS-MIND-2026-12-26 既定でたたむ */
   .filters label{display:flex;align-items:center;gap:3px;cursor:pointer;user-select:none}
   .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
   #list{width:250px;border-right:1px solid var(--line);background:var(--panel);
@@ -306,7 +307,8 @@
       </select>
       <button class="btn" id="resetview"
               title="拡大・縮小や移動でどこを見ているか分からなくなったら、これで戻す（Homeキーでも同じ）">表示を戻す</button>
-      <div class="filters" id="filters"></div>
+      <button class="btn" id="foldFilters" aria-expanded="false" title="出すノードの種類をえらぶチェックボックスを出す／しまう">種類をえらぶ ▾</button>
+      <div class="filters shut" id="filters"></div>
     </header>
     <div id="cy"></div>
   </div>
@@ -1319,6 +1321,26 @@ function renderLists(){
     if (!id || (NODE_IDS && !NODE_IDS.has(id))) return;   // まだ無い相手は動かさない
     focusNode(id);
   });
+})();
+
+/* FOLDFILTERS-MIND-2026-12-26 「種類をえらぶ」のチェックボックスを出す／しまう（燻太さんの依頼）。
+   ⭐保存が無ければ、たたんだ状態で開く。状態は localStorage の mindatlas.filtersOpen。 */
+(function setupFoldFilters(){
+  const KEY = 'mindatlas.filtersOpen';
+  const box = document.getElementById('filters');
+  const b = document.getElementById('foldFilters');
+  if (!box || !b) return;
+  const apply = (open, save) => {
+    box.classList.toggle('shut', !open);
+    b.textContent = open ? '種類をえらぶ ▴' : '種類をえらぶ ▾';
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (save){ try { localStorage.setItem(KEY, open ? '1' : '0'); } catch(e){} }
+    if (typeof cy !== 'undefined' && cy) setTimeout(() => { try { cy.resize(); } catch(e){} }, 30);
+  };
+  b.onclick = () => apply(box.classList.contains('shut'), true);
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch(e){}
+  apply(saved === '1', false);
 })();
 
 /* ヘッダをしまう／出す（2026-09-11・燻太さんの依頼）。
