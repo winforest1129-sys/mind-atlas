@@ -1,6 +1,6 @@
 /* 生成物（tools/build_map.py）。手で直さない。data.json と同じ中身 */
 window.DATA = {
- "generated": "2026-12-26 12:51",
+ "generated": "2026-12-29 18:28",
  "nodes": [
   {
    "id": "1948 Shannon",
@@ -9174,6 +9174,37 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2014 Tyler（MS）",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Non-invasive neuromodulation to improve gait in chronic multiple sclerosis - a randomized double blind controlled pilot trial",
+     "url": "https://doi.org/10.1186/1743-0003-11-79",
+     "note": "本文を確認（Europe PMC の本文・2026-12-29）。書誌は Crossref"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2014 Tyler（MS）.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2014",
+    "著者": "Tyler ME・Kaczmarek KA・Rust KL・Subbotin AM・Skinner KL・Danilov YP",
+    "雑誌": "Journal of NeuroEngineering and Rehabilitation 11:79",
+    "DOI": "10.1186/1743-0003-11-79",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-29）",
+    "本文": "読了"
+   },
+   "sections": {
+    "これは何か": "**Non-invasive neuromodulation to improve gait in chronic multiple sclerosis - a randomized double blind controlled pilot trial**\n\nTyler ME ら（2014）／ *Journal of NeuroEngineering and Rehabilitation 11:79*",
+    "この地図で": "- 米国・ウィスコンシン大学。歩行に障害のある MS の20人を、10人ずつ2群に分けた二重盲検の試験。14週、運動療法と舌の刺激を組み合わせた\n- 対照の装置は見た目が同じで、感じとれる強さのおよそ1000分の1の刺激を出すもの\n- ==14週の歩行の点数（DGI）の伸びは、刺激の群が7.95点、対照の群が3.45点==。群の差が有意だったのは10週と14週だけ\n- 対照の群も伸びている。著者も「新しい治療を療法士と受けると、それだけで良くなることはよくある」と書いている\n- !!著者のうち3人は PoNS の共同発明者で、装置の会社に経済的な利害がある!!。資金はウィスコンシン大学の財団\n- 評価は歩行の点数1つだけ。人数が少ない予備的な試験",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2014 Uher",
    "type": "論文",
    "confidence": "確認済",
@@ -13551,6 +13582,37 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2019 Tyler（脳外傷）",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Translingual Neurostimulation for the Treatment of Chronic Symptoms Due to Mild-to-Moderate Traumatic Brain Injury",
+     "url": "https://doi.org/10.1016/j.arrct.2019.100026",
+     "note": "本文を確認（Europe PMC の本文・2026-12-29）。書誌は Crossref"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2019 Tyler（脳外傷）.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2019",
+    "著者": "Tyler M・Skinner K・Prabhakaran V・Kaczmarek K ら",
+    "雑誌": "Archives of Rehabilitation Research and Clinical Translation 1(3-4):100026",
+    "DOI": "10.1016/j.arrct.2019.100026",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-29）",
+    "本文": "読了"
+   },
+   "sections": {
+    "これは何か": "**Translingual Neurostimulation for the Treatment of Chronic Symptoms Due to Mild-to-Moderate Traumatic Brain Injury**\n\nTyler M ら（2019）／ *Archives of Rehabilitation Research and Clinical Translation 1(3-4):100026*",
+    "この地図で": "- 米国の1施設、26週。けがから1年以上たち、運動療法での回復が頭打ちになった軽度から中等度の脳外傷の44人。強い刺激（高周波）と弱い刺激（低周波）に分け、どちらも運動療法と組み合わせた\n- ==両群ともバランスの点数がはっきり良くなったが、群の間に差は無かった==\n- 治療をやめて12週たっても、改善は続いていた\n- 弱い刺激はもともと対照のつもりだった。だが、弱い刺激でも脳が反応しうるという報告が出たため、途中で「量の比べ合い」に組み直した\n- !!著者は「2つの量が同じように効いたのか、運動療法のおかげなのかは、今は決められない」と書いている!!\n- 開発者の3人は PoNS の権利を持つ会社の創業者で、販売会社の株を持つ。資金は米国防総省",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2019 White",
    "type": "論文",
    "confidence": "確認済",
@@ -14934,6 +14996,37 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2021 Diep",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "A Review of the Evidence and Current Applications of Portable Translingual Neurostimulation Technology",
+     "url": "https://doi.org/10.1111/ner.13260",
+     "note": "PubMed の要旨で確認（2026-12-29）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2021 Diep.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2021",
+    "著者": "Diep D・Lam ACL・Ko G",
+    "雑誌": "Neuromodulation 24(8):1377-1387",
+    "DOI": "10.1111/ner.13260",
+    "書誌の出どころ": "PubMed（2026-12-29）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**A Review of the Evidence and Current Applications of Portable Translingual Neurostimulation Technology**\n\nDiep D・Lam ACL・Ko G（2021）／ *Neuromodulation 24(8):1377-1387*",
+    "この地図で": "- 舌の刺激の装置についての物語的な総説。無作為化試験5本、準実験3本、事例報告7本を集めた\n- 脳外傷と MS のバランスと歩行で改善を示す研究が多く、脳卒中などでも少しある\n- ==安全で続けやすいことは、はっきり示された==\n- !!効くかどうかは、研究の中の偏りと交絡、研究どうしの結果のばらつきのため、まだ分からない!!\n- 質の高い無作為化試験と、適切な対照の作り方が必要、としている",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2021 Dinan",
    "type": "論文",
    "confidence": "確認済",
@@ -15297,6 +15390,37 @@ window.DATA = {
    "sections": {
     "これは何か": "**The turnover contagion process - An integrative review of theoretical and empirical research**\n\nPorter CM・Rigby JR（2021）／ *Journal of Organizational Behavior 42(2):212-228*",
     "この地図で": "- 離職の伝染に関わる42本をまとめた総説。オンライン公開は2020年\n- ==同僚の離職に関わる態度や行動を、まわりがまねる傾向==として整理した\n- 研究がいくつもの話題に割れていて、**伝染とは何か、どう進むかの見取り図が無かった**と指摘している",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "2021 Ptito",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "A Prospective Multicenter Study to Assess the Safety and Efficacy of Translingual Neurostimulation Plus Physical Therapy for the Treatment of a Chronic Balance Deficit Due to Mild-to-Moderate Traumatic Brain Injury",
+     "url": "https://doi.org/10.1111/ner.13159",
+     "note": "本文を確認（Europe PMC の本文・2026-12-29）。書誌は Crossref"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2021 Ptito.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2021",
+    "著者": "Ptito A・Papa L・Gregory K・Folmer RL ら",
+    "雑誌": "Neuromodulation 24(8):1412-1421",
+    "DOI": "10.1111/ner.13159",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-29）",
+    "本文": "読了"
+   },
+   "sections": {
+    "これは何か": "**A Prospective Multicenter Study to Assess the Safety and Efficacy of Translingual Neurostimulation Plus Physical Therapy for the Treatment of a Chronic Balance Deficit Due to Mild-to-Moderate Traumatic Brain Injury**\n\nPtito A ら（2021）／ *Neuromodulation 24(8):1412-1421*",
+    "この地図で": "- 米国とカナダの7施設。運動療法で回復が頭打ちになった、軽度から中等度の脳外傷の122人。強い刺激と弱い刺激に分け、どちらも運動療法と組み合わせて5週\n- バランスの点数が大きく伸びた人の割合は、強い刺激の群で71.2%、弱い刺激の群で63.5%。==群の間に差は無かった（p=0.37）==\n- 計画の段階では、強い刺激の群の90%と弱い刺激の群の60%が伸びると見込んでいた。つまり弱い刺激は、もともと比べる相手のつもりだった\n- 頭痛・睡眠・転倒も、両群で良くなった\n- 5週で終わり、治療後の追跡は無い\n- !!資金は米陸軍と販売会社（Helius Medical）。著者の何人かは会社の社員や顧問!!",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -18007,6 +18131,37 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2026 Donkers",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Translingual neural stimulation to improve gait and balance in multiple sclerosis - A randomized controlled trial",
+     "url": "https://doi.org/10.1016/j.apmr.2026.03.025",
+     "note": "PubMed の要旨で確認（2026-12-29）。書誌は Crossref"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2026 Donkers.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2026",
+    "著者": "Donkers SJ・Lohse KR・Melam GR・Buragadda S・Levin MC・Clift F・Stefanelli M・Ploughman M",
+    "雑誌": "Archives of Physical Medicine and Rehabilitation",
+    "DOI": "10.1016/j.apmr.2026.03.025",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-29）",
+    "本文": "要旨のみ"
+   },
+   "sections": {
+    "これは何か": "**Translingual neural stimulation to improve gait and balance in multiple sclerosis - A randomized controlled trial**\n\nDonkers SJ ら（2026）／ *Archives of Physical Medicine and Rehabilitation*",
+    "この地図で": "- カナダ。軽度から中等度の歩行障害のある MS の人を、運動療法と PoNS の群（21人）と、運動療法と偽の刺激の群（23人）に分けた。14週\n- ==主要評価項目の歩行の点数（DGI）で、2つの群に差は無かった==。ほかの歩行とバランスの評価も同じだった\n- どちらの群も、運動療法で良くなった（歩く速さを除く）\n- PoNS の群は、認知の疲れと心の健康に関する生活の質が、より良くなった\n- 装置を使ったのは、決められた量の7割（PoNS 群）と5割余り（偽の群）\n- 著者の結論は「この量では、上乗せの効果は無かった」",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2026 Galán",
    "type": "論文",
    "confidence": "確認済",
@@ -19453,6 +19608,48 @@ window.DATA = {
    "sections": {
     "調べたこと": "**Ni（内向的直観, introverted iNtuition）**。[[認知機能]] の8つのうちのひとつ。\n\n内に向いた直観。**多くのものをひとつの像に収束させる**。先の見通しが不意にまとまって現れる。\n\n[[MBTI]] の指標でいうと [[感覚-直観]] の側にあたるはたらきを、**外向き／内向き**に分けたもの。",
     "確度について": "**このノートの確度は「推測」にしてある。**\n書いてあるのは理論が主張している中身の要約で、大河の思いつきではない。\nただし**その理論そのものの足場が弱い**ので、\nこの地図の「どれだけ寄りかかれるか」という意味では `推測` が正しい。\n→ 根拠と経緯は [[認知機能]] にまとめてある。",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
+   "id": "PoNS",
+   "type": "用語",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "FDA 2021 De Novo classification request for Portable Neuromodulation Stimulator (PoNS) DEN200050",
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200050.pdf",
+     "note": "決定要旨の本文を確認（数値の多くは黒塗り・2026-12-29）"
+    },
+    {
+     "title": "FDA 2021 FDA authorizes marketing of device to improve gait in multiple sclerosis patients（発表）",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-device-improve-gait-multiple-sclerosis-patients",
+     "note": "検索結果の要約で確認（2026-12-29）"
+    },
+    {
+     "title": "Leonard G ら 2017 Noninvasive tongue stimulation combined with intensive cognitive and physical rehabilitation induces neuroplastic changes in patients with multiple sclerosis（Mult Scler J Exp Transl Clin 3:2055217317690561）",
+     "url": "https://doi.org/10.1177/2055217317690561",
+     "note": "MS の14人（実刺激7人・偽刺激7人）。PubMed の要旨で確認（2026-12-29）"
+    },
+    {
+     "title": "Officer K ら 2024 ALSUntangled 75 - Portable neuromodulation stimulator therapy（Amyotroph Lateral Scler Frontotemporal Degener）",
+     "url": "https://doi.org/10.1080/21678421.2024.2346825",
+     "note": "ALS への研究は無く勧められない。PubMed の要旨で確認（2026-12-29）"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/PoNS.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {},
+   "sections": {
+    "これは何か": "**PoNS**（Portable Neuromodulation Stimulator・携帯型の神経調節刺激装置）。口にくわえた板から、**舌に弱い電気刺激**を流す装置。舌の神経（三叉神経・顔面神経）を通して脳幹を刺激し、その間に運動療法をする。開発はウィスコンシン大学の Danilov・Kaczmarek・Tyler ら。\n\n- 2021年、米国 FDA が De Novo（新しい種類の機器の審査）で販売を認めた。==認められた使いみちは、軽度から中等度の多発性硬化症による歩行障害の、**短期の治療**。監督のついた運動療法の**補助として**使う==\n- 22歳未満・妊娠中・ニッケルや金や銅に過敏な人は使わない。処方が要る",
+    "効くのか": "!!「運動療法に PoNS を足すと、運動療法だけより良くなる」は、まだ確かめられていない!!。\n\n- **脳外傷の試験は2つとも、群の間に差が無かった。** 強い刺激（高周波）と弱い刺激（低周波）を比べ、どちらの群もバランスが良くなった（[[2019 Tyler（脳外傷）]]・[[2021 Ptito]]）。著者も「刺激の効果か、運動療法の効果かは決められない」と書いている\n- **MS の小さな試験では、差が出た。** 20人で、14週の歩行の点数の伸びは、実刺激の群が7.95点、ごく弱い刺激の群が3.45点（[[2014 Tyler（MS）]]）。FDA はこの試験を拠りどころの一つにした\n- **偽の刺激と比べた新しい MS の試験では、上乗せの効果が無かった。** 両群とも運動療法で良くなった（[[2026 Donkers]]・要旨のみ）\n- 総説は、安全で続けやすいことは示されたが、効くかどうかは偏りと結果のばらつきでまだ分からない、とまとめている（[[2021 Diep]]・要旨のみ）",
+    "FDA が書いた不確かさ": "- 実際の診療のデータを足し合わせるとき、別の歩行の尺度を 8/7 倍して換算した。この換算は検証されていない\n- 足し合わせた改善の幅は、[[2014 Tyler（MS）]] の対照群の改善とあまり変わらない\n- 障害の重い人には、効きにくいかもしれない",
+    "研究の読みかたで気をつけること": "- 対照の置き方がむずかしい。舌の刺激は感じとれるので、偽物だと気づかれやすい。かといって弱い刺激を対照にすると、それ自体が効いてしまうかもしれない、と著者たちは書いている\n- 「運動療法と一緒に使う」ので、良くなった分のどこまでが装置の働きかを分けにくい\n- 初期の試験の多くは、開発者や販売会社（Helius Medical）と利害関係のある研究者によるもの\n- 脳の画像の変化を示した研究は、多くが対照の無い少人数のもの",
+    "確かめていないこと": "本文を読んだのは、[[2014 Tyler（MS）]]・[[2019 Tyler（脳外傷）]]・[[2021 Ptito]] と FDA の決定要旨。[[2026 Donkers]]・[[2021 Diep]]・Leonard 2017・ALSUntangled は要旨だけ。FDA の文書は数値の多くが黒塗りで、FDA が試験の結果をどう採点したかの数は読めない。",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -53872,6 +54069,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2014 Tyler（MS）",
+   "target": "PoNS",
+   "rel": "MS の小さな試験では刺激の群のほうが歩行の伸びが大きかった",
+   "weight": "標準"
+  },
+  {
    "source": "2014 Uher",
    "target": "うつ病（大うつ病性障害）",
    "rel": "DSM-IV から DSM-5 での診断基準の変化",
@@ -54922,6 +55125,12 @@ window.DATA = {
    "weight": "強"
   },
   {
+   "source": "2019 Tyler（脳外傷）",
+   "target": "PoNS",
+   "rel": "脳外傷では強い刺激と弱い刺激で差が無かった",
+   "weight": "標準"
+  },
+  {
    "source": "2019 White",
    "target": "自然の中で過ごす時間",
    "rel": "週120分以上の自然との接触と自己申告の健康・幸福（19806人）",
@@ -55246,6 +55455,12 @@ window.DATA = {
    "weight": "強"
   },
   {
+   "source": "2021 Diep",
+   "target": "PoNS",
+   "rel": "安全だが効くかはまだ分からないとする総説",
+   "weight": "標準"
+  },
+  {
    "source": "2021 Dinan",
    "target": "帝王切開とマイクロバイオーム",
    "rel": "帝王切開で生まれた若い成人はストレスへの脆弱性が高い（小規模）",
@@ -55345,6 +55560,12 @@ window.DATA = {
    "source": "2021 Porter",
    "target": "シンキングシップ・シンドローム",
    "rel": "離職の伝染の研究をまとめた総説",
+   "weight": "標準"
+  },
+  {
+   "source": "2021 Ptito",
+   "target": "PoNS",
+   "rel": "脳外傷の122人でも強い刺激と弱い刺激で差が無かった",
    "weight": "標準"
   },
   {
@@ -55990,6 +56211,12 @@ window.DATA = {
    "weight": "標準"
   },
   {
+   "source": "2026 Donkers",
+   "target": "PoNS",
+   "rel": "偽の刺激と比べると上乗せの効果は無かった",
+   "weight": "強"
+  },
+  {
    "source": "2026 Galán",
    "target": "ダークエンパス",
    "rel": "別の標本で似た4群＝ただし中身は認知的共感だけが高い群",
@@ -56629,6 +56856,12 @@ window.DATA = {
    "source": "Ni（内向的直観）",
    "target": "感覚-直観",
    "rel": "この軸の機能",
+   "weight": "標準"
+  },
+  {
+   "source": "PoNS",
+   "target": "多発性硬化症",
+   "rel": "米国で認められた使いみちは MS による歩行障害の短期の治療",
    "weight": "標準"
   },
   {
