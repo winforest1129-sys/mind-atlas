@@ -1,6 +1,6 @@
 /* 生成物（tools/build_map.py）。手で直さない。data.json と同じ中身 */
 window.DATA = {
- "generated": "2026-12-29 18:28",
+ "generated": "2026-12-30 19:25",
  "nodes": [
   {
    "id": "1948 Shannon",
@@ -11750,6 +11750,37 @@ window.DATA = {
    "stub": false
   },
   {
+   "id": "2017 Leonard",
+   "type": "論文",
+   "confidence": "確認済",
+   "sources": [],
+   "refs": [
+    {
+     "title": "Noninvasive tongue stimulation combined with intensive cognitive and physical rehabilitation induces neuroplastic changes in patients with multiple sclerosis - A multimodal neuroimaging study",
+     "url": "https://doi.org/10.1177/2055217317690561",
+     "note": "本文を確認（出版社の無料公開版・2026-12-30）。書誌は Crossref"
+    }
+   ],
+   "brain": [],
+   "file": "nodes/2017 Leonard.md",
+   "owned": "不明",
+   "shops": [],
+   "fields": {
+    "年": "2017",
+    "著者": "Leonard G・Lapierre Y・Chen JK・Wardini R・Crane J・Ptito A",
+    "雑誌": "Multiple Sclerosis Journal - Experimental Translational and Clinical 3(1):2055217317690561",
+    "DOI": "10.1177/2055217317690561",
+    "書誌の出どころ": "Crossref(DOI)（2026-12-30）",
+    "本文": "読了"
+   },
+   "sections": {
+    "これは何か": "**Noninvasive tongue stimulation combined with intensive cognitive and physical rehabilitation induces neuroplastic changes in patients with multiple sclerosis - A multimodal neuroimaging study**\n\nLeonard G ら（2017）／ *Multiple Sclerosis Journal - Experimental Translational and Clinical 3(1)*",
+    "この地図で": "- カナダ（モントリオール）。MS の14人を、感じとれる刺激の PoNS の群（7人）と、感じとれない刺激の群（7人）に分けた。14週（はじめの2週は通いで、あとの12週は自宅）。運動療法とワーキングメモリの訓練を一緒にした。著者は「予備的な試験」と書く\n- ==歩行の点数（DGI）・ペグボード・動作の検査・ワーキングメモリの検査では、2つの群に差が無かった==。DGI は刺激の群がやや良い傾向だけで、有意ではなかった\n- バランスの検査（SOT）は、刺激の群だけが始めより有意に良くなった。ただし**群どうしを比べた結果は書かれていない**\n- 脳の画像（fMRI）も、各群の前後を比べただけ。刺激の群は左の運動野と前頭前野の活動が増え、感じとれない刺激の群は運動前野の活動が増えた。**群どうしの比較は無い**。少人数で、多重比較の補正の記載も無い\n- 結論は「刺激が運動の機能とワーキングメモリを高めうる」。臨床の検査で群の差が無かったという本文の記述と合っていない\n- 資金は PoNS を作る Helius Medical。利益相反は「無い」と書かれている。主要評価項目・脱落・使った量・有害事象は書かれていない\n- FDA が PoNS を認めるときの拠りどころの一つ",
+    "燻太さんの考え": ""
+   },
+   "stub": false
+  },
+  {
    "id": "2017 Loomes",
    "type": "論文",
    "confidence": "確認済",
@@ -18139,7 +18170,7 @@ window.DATA = {
     {
      "title": "Translingual neural stimulation to improve gait and balance in multiple sclerosis - A randomized controlled trial",
      "url": "https://doi.org/10.1016/j.apmr.2026.03.025",
-     "note": "PubMed の要旨で確認（2026-12-29）。書誌は Crossref"
+     "note": "本文を確認（出版社の無料公開の受理稿 Journal Pre-proof・2026-12-30）。図と補足資料は読んでいない。書誌は Crossref"
     }
    ],
    "brain": [],
@@ -18152,11 +18183,11 @@ window.DATA = {
     "雑誌": "Archives of Physical Medicine and Rehabilitation",
     "DOI": "10.1016/j.apmr.2026.03.025",
     "書誌の出どころ": "Crossref(DOI)（2026-12-29）",
-    "本文": "要旨のみ"
+    "本文": "読了"
    },
    "sections": {
     "これは何か": "**Translingual neural stimulation to improve gait and balance in multiple sclerosis - A randomized controlled trial**\n\nDonkers SJ ら（2026）／ *Archives of Physical Medicine and Rehabilitation*",
-    "この地図で": "- カナダ。軽度から中等度の歩行障害のある MS の人を、運動療法と PoNS の群（21人）と、運動療法と偽の刺激の群（23人）に分けた。14週\n- ==主要評価項目の歩行の点数（DGI）で、2つの群に差は無かった==。ほかの歩行とバランスの評価も同じだった\n- どちらの群も、運動療法で良くなった（歩く速さを除く）\n- PoNS の群は、認知の疲れと心の健康に関する生活の質が、より良くなった\n- 装置を使ったのは、決められた量の7割（PoNS 群）と5割余り（偽の群）\n- 著者の結論は「この量では、上乗せの効果は無かった」",
+    "この地図で": "- カナダの2施設。軽度から中等度の歩行障害のある MS の人を、運動療法と PoNS の群と、運動療法と偽の装置の群に分けた。14週の運動療法のあと、3か月後にも測った\n- 偽の装置は、見た目とボタンとランプが同じで、刺激が出ない。参加者には、偽の装置があること自体を知らせなかった。参加者・療法士・評価者・研究者の4者に伏せた\n- 51人が加わり、7人がやめた。解析は44人（PoNS 21人・偽 23人）\n- ==主要評価項目の歩行の点数（DGI）で、2つの群に差は無かった==（差 0.8点・95%信頼区間 -1.5〜3.1・p=0.483）。歩く速さとバランスも同じだった\n- **どちらの群も、運動療法で良くなった**（DGI はそれぞれ約3点）。3か月後も大きくは落ちなかった\n- PoNS の群は、認知の疲れと心の健康に関する生活の質が、より良くなったと要旨に書かれている。ただし!!著者が決めていた多重比較の補正をかけると、この差は消える!!（補正後 p=0.567 と 0.576）。著者も本文では「探索的」と呼び、結論には入れていない\n- 装置を使ったのは、決めた量の70%（PoNS 群）と54%（偽の群）。偽の群のほうが有意に短かった。参加者がどちらの装置か気づいたかもしれない、と著者は書く。気づいたかどうかは確かめていない\n- 著者の結論は「運動療法で歩行とバランスは良くなった。**この量の PoNS では**、上乗せの効果は無かった」\n- [[2014 Tyler（MS）]] と食い違う理由は分からないとしたうえで、その試験は始めの障害が重かったこと、伸びの多くが最初の2週に出ていたことを挙げている\n- 資金は PoNS を作る Helius Medical の研究助成。装置の貸し出しと、運動の手順づくりも Helius がした。解析と結論には関わっていないと書かれている",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -19629,11 +19660,6 @@ window.DATA = {
      "note": "検索結果の要約で確認（2026-12-29）"
     },
     {
-     "title": "Leonard G ら 2017 Noninvasive tongue stimulation combined with intensive cognitive and physical rehabilitation induces neuroplastic changes in patients with multiple sclerosis（Mult Scler J Exp Transl Clin 3:2055217317690561）",
-     "url": "https://doi.org/10.1177/2055217317690561",
-     "note": "MS の14人（実刺激7人・偽刺激7人）。PubMed の要旨で確認（2026-12-29）"
-    },
-    {
      "title": "Officer K ら 2024 ALSUntangled 75 - Portable neuromodulation stimulator therapy（Amyotroph Lateral Scler Frontotemporal Degener）",
      "url": "https://doi.org/10.1080/21678421.2024.2346825",
      "note": "ALS への研究は無く勧められない。PubMed の要旨で確認（2026-12-29）"
@@ -19646,10 +19672,10 @@ window.DATA = {
    "fields": {},
    "sections": {
     "これは何か": "**PoNS**（Portable Neuromodulation Stimulator・携帯型の神経調節刺激装置）。口にくわえた板から、**舌に弱い電気刺激**を流す装置。舌の神経（三叉神経・顔面神経）を通して脳幹を刺激し、その間に運動療法をする。開発はウィスコンシン大学の Danilov・Kaczmarek・Tyler ら。\n\n- 2021年、米国 FDA が De Novo（新しい種類の機器の審査）で販売を認めた。==認められた使いみちは、軽度から中等度の多発性硬化症による歩行障害の、**短期の治療**。監督のついた運動療法の**補助として**使う==\n- 22歳未満・妊娠中・ニッケルや金や銅に過敏な人は使わない。処方が要る",
-    "効くのか": "!!「運動療法に PoNS を足すと、運動療法だけより良くなる」は、まだ確かめられていない!!。\n\n- **脳外傷の試験は2つとも、群の間に差が無かった。** 強い刺激（高周波）と弱い刺激（低周波）を比べ、どちらの群もバランスが良くなった（[[2019 Tyler（脳外傷）]]・[[2021 Ptito]]）。著者も「刺激の効果か、運動療法の効果かは決められない」と書いている\n- **MS の小さな試験では、差が出た。** 20人で、14週の歩行の点数の伸びは、実刺激の群が7.95点、ごく弱い刺激の群が3.45点（[[2014 Tyler（MS）]]）。FDA はこの試験を拠りどころの一つにした\n- **偽の刺激と比べた新しい MS の試験では、上乗せの効果が無かった。** 両群とも運動療法で良くなった（[[2026 Donkers]]・要旨のみ）\n- 総説は、安全で続けやすいことは示されたが、効くかどうかは偏りと結果のばらつきでまだ分からない、とまとめている（[[2021 Diep]]・要旨のみ）",
+    "効くのか": "!!「運動療法に PoNS を足すと、運動療法だけより良くなる」は、まだ確かめられていない!!。\n\n- **脳外傷の試験は2つとも、群の間に差が無かった。** 強い刺激（高周波）と弱い刺激（低周波）を比べ、どちらの群もバランスが良くなった（[[2019 Tyler（脳外傷）]]・[[2021 Ptito]]）。著者も「刺激の効果か、運動療法の効果かは決められない」と書いている\n- **MS の小さな試験では、差が出た。** 20人で、14週の歩行の点数の伸びは、実刺激の群が7.95点、ごく弱い刺激の群が3.45点（[[2014 Tyler（MS）]]）。FDA はこの試験を拠りどころの一つにした\n- **偽の刺激と比べた新しい MS の試験では、上乗せの効果が無かった。** 44人で、両群とも運動療法で良くなった。PoNS の群で疲れや心の生活の質が良かったという結果は、著者が決めた多重比較の補正をかけると消える（[[2026 Donkers]]）\n- **MS の14人の試験でも、歩行やワーキングメモリの検査で群の差は無かった。** 脳の画像とバランスの変化は各群の前後の比較だけで、群どうしは比べていない（[[2017 Leonard]]）。FDA はこの試験も拠りどころにした\n- 総説は、安全で続けやすいことは示されたが、効くかどうかは偏りと結果のばらつきでまだ分からない、とまとめている（[[2021 Diep]]・要旨のみ）",
     "FDA が書いた不確かさ": "- 実際の診療のデータを足し合わせるとき、別の歩行の尺度を 8/7 倍して換算した。この換算は検証されていない\n- 足し合わせた改善の幅は、[[2014 Tyler（MS）]] の対照群の改善とあまり変わらない\n- 障害の重い人には、効きにくいかもしれない",
     "研究の読みかたで気をつけること": "- 対照の置き方がむずかしい。舌の刺激は感じとれるので、偽物だと気づかれやすい。かといって弱い刺激を対照にすると、それ自体が効いてしまうかもしれない、と著者たちは書いている\n- 「運動療法と一緒に使う」ので、良くなった分のどこまでが装置の働きかを分けにくい\n- 初期の試験の多くは、開発者や販売会社（Helius Medical）と利害関係のある研究者によるもの\n- 脳の画像の変化を示した研究は、多くが対照の無い少人数のもの",
-    "確かめていないこと": "本文を読んだのは、[[2014 Tyler（MS）]]・[[2019 Tyler（脳外傷）]]・[[2021 Ptito]] と FDA の決定要旨。[[2026 Donkers]]・[[2021 Diep]]・Leonard 2017・ALSUntangled は要旨だけ。FDA の文書は数値の多くが黒塗りで、FDA が試験の結果をどう採点したかの数は読めない。",
+    "確かめていないこと": "本文を読んだのは、[[2014 Tyler（MS）]]・[[2017 Leonard]]・[[2019 Tyler（脳外傷）]]・[[2021 Ptito]]・[[2026 Donkers]]（受理稿。図と補足資料は除く）と FDA の決定要旨。[[2021 Diep]]・ALSUntangled は要旨だけ。FDA の文書は数値の多くが黒塗りで、FDA が試験の結果をどう採点したかの数は読めない。",
     "燻太さんの考え": ""
    },
    "stub": false
@@ -54667,6 +54693,12 @@ window.DATA = {
    "target": "自己免疫性精神病",
    "rel": "初発精神病でのニューロン表面抗体の頻度（9%・NMDAR は3%）",
    "weight": "強"
+  },
+  {
+   "source": "2017 Leonard",
+   "target": "PoNS",
+   "rel": "MS の14人の試験で群の間の差は臨床の検査では出なかった",
+   "weight": "標準"
   },
   {
    "source": "2017 Loomes",
