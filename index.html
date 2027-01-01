@@ -71,6 +71,10 @@
   .btn{padding:4px 9px;border:1px solid var(--line);border-radius:3px;background:var(--bg);
     color:var(--ink);font-size:12px;cursor:pointer}
   .btn:hover{background:var(--code)}
+  /* ⭐ISLE-SWITCH-2027-01-01 ── 島（種類）を1つずつ切り替えるボタン（燻太さんの依頼・Item 283） */
+  .islenav{display:flex;align-items:center;gap:3px}
+  .islenav #isleName{font-size:11px;color:var(--ink);white-space:nowrap;
+    min-width:116px;text-align:center;padding:0 2px}
   /* 説明欄の幅を手で変えるつまみ。ドラッグで動かし、ダブルクリックで既定に戻る */
   #drag{width:7px;flex:none;cursor:col-resize;background:var(--panel);
     position:relative;user-select:none;touch-action:none}
@@ -308,6 +312,14 @@
       <button class="btn" id="resetview"
               title="拡大・縮小や移動でどこを見ているか分からなくなったら、これで戻す（Homeキーでも同じ）">表示を戻す</button>
       <button class="btn" id="foldFilters" aria-expanded="false" title="出すノードの種類をえらぶチェックボックスを出す／しまう">種類をえらぶ ▾</button>
+      <!-- ⭐⭐ISLE-SWITCH-2027-01-01 ── 島を1つずつ切り替える（燻太さんの依頼・Item 283）。
+           ⭐中身は「種類をえらぶ」のチェックボックスを押しているのと同じ。 -->
+      <span class="islenav" id="isleNav">
+        <button class="btn" id="islePrev" title="前の島へ（種類をひとつ戻る）">◀</button>
+        <b id="isleName" title="いま出している島（ノードの種類）と、その数">島：全体</b>
+        <button class="btn" id="isleNext" title="次の島へ（種類をひとつ進む）">▶</button>
+        <button class="btn" id="isleAll" title="島のしぼりこみをやめて全体に戻す（⚠手で外した種類も全部もどる）">全体</button>
+      </span>
       <div class="filters shut" id="filters"></div>
     </header>
     <div id="cy"></div>
@@ -701,6 +713,13 @@ cy.on('tap','node', ev => {
 
   buildFilters(data);
   buildList(data);
+  /* ⭐⭐ISLE-SWITCH-2027-01-01 ── 開いたときは**論文の島**から始める
+       （2027-01-01・燻太さんの決め・Item 283）。⭐「全体」でいつでも全部に戻せる。
+     ⚠`?q=` `#ノード名` で開いたときはしぼらない（その1つを見せるリンクだから）。 */
+  if (!location.hash && !/[?&](q|view)=/.test(location.search)){
+    const _i = isleNavTypes().indexOf('論文');
+    setIsleNav(_i < 0 ? 0 : _i);
+  }
   document.getElementById('layout').onchange = e => {          // HEXISLE-MIND-2026-09-17
     if (FOCUS) exitFocus();
     if (e.target.value === 'isles'){ applyIsleLayout(); return; }
@@ -1100,6 +1119,65 @@ function addIsleLabels(){
   fitIsleLabels();
 }
 
+/* ⭐⭐⭐ISLE-SWITCH-2027-01-01 ── 島を1つずつ切り替える（2027-01-01・燻太さんの依頼・Item 283）
+   ⭐ALGA で作って確かめたものを移した。⚠MIND だけ作りが違うので、次を変えてある：
+     ・`isleTypes()` は**この地図にすでにある**（島を作るほう）ので、こちらは `isleNav*`
+     ・並び順は `ORDER`（島の並びと同じ）
+     ・⚠**stub（これから調べる）は別の島**なので、島を1つ出すあいだは伏せる（`f_stub`）
+     ・`applyFilters()` は置き直さないので、こちらで島の札を伏せて、見えているものに寄せる
+   ⭐⭐仕掛けは「種類をえらぶ」のチェックボックス（`f_<型>`）そのもの。
+   ⚠「全体」は全部にチェックを戻すので、手で外していた種類も戻る。 */
+var ISLE_I = -1;
+function isleNavTypes(){
+  return ORDER.filter(t => document.getElementById('f_' + t));
+}
+function isleNavLabel(){
+  const el = document.getElementById('isleName');
+  if (!el) return;
+  const ts = isleNavTypes();
+  if (ISLE_I < 0 || !ts[ISLE_I]){ el.textContent = '島：全体'; return; }
+  const ty = ts[ISLE_I];
+  const n = (typeof cy !== 'undefined' && cy)
+    ? cy.nodes(':visible').not('.isletick').not('.ringtick').filter(x => x.data('type') === ty).length : 0;
+  el.textContent = '島：' + ty + ' ' + n + '（' + (ISLE_I + 1) + '/' + ts.length + '）';
+}
+function isleNavReset(){ ISLE_I = -1; isleNavLabel(); if (cy) cy.nodes('.isletick').style('display', 'element'); }
+function setIsleNav(i){
+  const ts = isleNavTypes();
+  if (!ts.length) return;
+  ISLE_I = (i == null || i < 0) ? -1 : ((i % ts.length) + ts.length) % ts.length;
+  ts.forEach(ty => {
+    const b = document.getElementById('f_' + ty);
+    if (b) b.checked = (ISLE_I < 0 || ty === ts[ISLE_I]);
+  });
+  // ⚠stub は「これから調べる」という別の島にまとまっているので、1つの島を出すあいだは伏せる
+  const sb = document.getElementById('f_stub');
+  if (sb) sb.checked = (ISLE_I < 0);
+  applyFilters();
+  if (typeof cy !== 'undefined' && cy){
+    // ⭐いま出している島の札だけ残す（applyFilters は飾りを触らない）
+    cy.nodes('.isletick').forEach(x => {
+      const id = x.id() || '';
+      const mine = (ISLE_I < 0) || id === '__isle_' + ts[ISLE_I] ||
+                   id.indexOf('__isle_' + ts[ISLE_I] + '_') === 0;
+      x.style('display', mine ? 'element' : 'none');
+    });
+    setTimeout(() => { try {
+      cy.fit(cy.nodes(':visible'), 80);
+      if (typeof fitIsleLabels === 'function') fitIsleLabels();
+    } catch(e){} }, 60);
+  }
+  isleNavLabel();
+}
+(function setupIsleNav(){
+  const p = document.getElementById('islePrev'), n = document.getElementById('isleNext'),
+        a = document.getElementById('isleAll');
+  if (!p || !n || !a) return;
+  p.onclick = () => setIsleNav(ISLE_I < 0 ? isleNavTypes().length - 1 : ISLE_I - 1);
+  n.onclick = () => setIsleNav(ISLE_I < 0 ? 0 : ISLE_I + 1);
+  a.onclick = () => setIsleNav(-1);
+})();
+
 /* 島の札の字＝どの zoom でも画面で 20px ほど */
 function fitIsleLabels(){
   if (!cy || !ISLE_MODE) return;
@@ -1208,7 +1286,8 @@ function buildFilters(data){
     lab.innerHTML = '<input type="checkbox" id="f_' + t + '" checked>' +
       '<span class="dot" style="background:' + (TYPE_COLOR[t]||'#888') + '"></span>' + t;
     box.appendChild(lab);
-    lab.querySelector('input').onchange = applyFilters;
+    // ⚠ISLE-SWITCH-2027-01-01 ── 手でチェックを触ったら、島の札は「全体」に戻す
+    lab.querySelector('input').onchange = () => { isleNavReset(); applyFilters(); };
   });
   const lab = document.createElement('label');
   lab.innerHTML = '<input type="checkbox" id="f_stub" checked>' +
