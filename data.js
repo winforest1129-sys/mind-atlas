@@ -1,6 +1,6 @@
 /* 生成物（tools/build_map.py）。手で直さない。data.json と同じ中身 */
 window.DATA = {
- "generated": "2027-01-01 18:41",
+ "generated": "2027-01-02 00:04",
  "nodes": [
   {
    "id": "1948 Shannon",

@@ -18,7 +18,7 @@
   html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
     font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",system-ui,sans-serif}
   #wrap{display:flex;height:100%}
-  #main{flex:1;display:flex;flex-direction:column;min-width:0}
+  #main{flex:1;display:flex;flex-direction:column;min-width:0;position:relative}   /* PAPERISLE-MIND-2027-01-01 海図と島のUIを重ねるため */
   header{padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);
     display:flex;gap:14px;align-items:center;flex-wrap:wrap}
   /* ⭐⭐**タイトルの行は⭐1行を占有する**（2026-09-09・燻太さんの指定）。
@@ -76,6 +76,60 @@
   .islenav{display:flex;align-items:center;gap:3px}
   .islenav #isleName{font-size:11px;color:var(--ink);white-space:nowrap;
     min-width:116px;text-align:center;padding:0 2px}
+  /* ⭐⭐⭐PAPERISLE-MIND-2027-01-01 ── 島の見せかた（ALGA の ISLEUI から移した）。
+     ⭐海図（既定でオン）／一覧／ミニマップ／チップ列。どれも同時に出してよい。
+     ⚠地図（#cy）の上に浮かべる。押せるのは中身だけ（pointer-events）。
+     ⚠名前は index.html 全文でぶつからないことを確かめてある。とくに航路は `.searoute`
+       （ALGA で `.route` にして論文の窓の「取得経路」とぶつかり崩れた）。 */
+  #isleUI{position:absolute;left:10px;top:0;z-index:6;display:flex;
+    flex-direction:column;align-items:flex-start;gap:6px;pointer-events:none;max-width:70%}
+  #isleUI > *{pointer-events:auto}
+  .iui{background:var(--bg);border:1px solid var(--line);border-radius:8px;
+    box-shadow:0 2px 10px rgba(0,0,0,.35);max-width:100%}
+  .iui[hidden]{display:none}
+  #isleUIbar{display:flex;flex-wrap:wrap;gap:9px;align-items:center;padding:5px 9px;font-size:11px}
+  #isleUIbar label{display:flex;align-items:center;gap:3px;white-space:nowrap;cursor:pointer}
+  .iuihead{display:flex;align-items:center;gap:8px;padding:3px 8px;font-size:11px;
+    color:var(--sub);border-bottom:1px solid var(--line)}
+  .iuihead b{font-weight:600;color:var(--ink);font-size:11.5px}
+  .iuihead .btn{font-size:10px;padding:1px 6px;margin-left:auto}
+  .iuibody{padding:7px}
+  .iui.shut .iuibody{display:none}
+  .iui.shut .iuihead{border-bottom:0}
+  #isleList{width:248px;max-height:250px;overflow:auto}
+  .ilrow{display:flex;align-items:center;gap:6px;padding:2px 4px;border-radius:4px;
+    font-size:11.5px;cursor:pointer}
+  .ilrow.on{outline:1px solid #c08a3e}
+  .ilrow .nm{width:128px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ilrow .cnt{width:30px;text-align:right;color:var(--sub);font-size:10.5px}
+  .ilrow .len{height:6px;border-radius:3px;background:#3d6ea8}
+  #isleMini{position:relative;width:360px;height:200px;overflow:hidden}
+  /* ⭐⭐海図は地図の背景に敷く。⚠浮いた窓ではないので枠も影も付けない。
+     ⭐大きさは右下のつまみで変えられ、localStorage に覚える（鍵は MIND 専用）。 */
+  #seaLayer{position:absolute;left:10px;top:0;width:420px;height:250px;z-index:1;
+    pointer-events:none;opacity:.5}
+  #seaLayer[hidden]{display:none}
+  #isleSea{position:relative;width:100%;height:100%;overflow:hidden;border-radius:10px;
+    background:radial-gradient(circle at 32% 28%,rgba(22,62,96,.85),rgba(9,22,34,.85))}
+  #seaGrip{position:absolute;right:1px;bottom:0;width:16px;height:16px;line-height:16px;
+    text-align:center;font-size:11px;color:#8fc0e6;cursor:nwse-resize;pointer-events:auto;
+    user-select:none}
+  .mbox{position:absolute;border:1px solid #6b5a3e;border-radius:3px;
+    background:rgba(40,52,70,.75);font-size:8px;color:#b9a06a;cursor:pointer;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.05}
+  .mbox.on{background:#c08a3e;color:#151a20;border-color:#ffd98a}
+  .sisle{position:absolute;width:62px;margin-left:-31px;text-align:center;cursor:pointer;
+    color:#d8c08a;font-size:14px;line-height:1.05;pointer-events:auto}
+  .sisle small{display:block;font-size:7.5px;color:#9fb6cc;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis}
+  .sisle.on{font-size:19px}
+  .sisle.on small{color:#ffd98a;font-weight:600}
+  .searoute{position:absolute;border-top:1px dashed #4d7ea8;transform-origin:0 0;pointer-events:none}
+  .seaship{position:absolute;font-size:15px;pointer-events:none}
+  #isleChips{display:flex;gap:5px;overflow-x:auto;padding:6px 7px;max-width:100%}
+  .ichip{font-size:11px;padding:2px 8px;border:1px solid var(--line);border-radius:11px;
+    white-space:nowrap;cursor:pointer;color:var(--ink)}
+  .ichip.on{background:#c08a3e;color:#151a20;border-color:#ffd98a}
   /* 説明欄の幅を手で変えるつまみ。ドラッグで動かし、ダブルクリックで既定に戻る */
   #drag{width:7px;flex:none;cursor:col-resize;background:var(--panel);
     position:relative;user-select:none;touch-action:none}
@@ -324,6 +378,35 @@
       <div class="filters shut" id="filters"></div>
     </header>
     <div id="cy"></div>
+    <!-- ⭐⭐PAPERISLE-MIND-2027-01-01 ── 島めぐりの海図は**地図の背景に敷く層**。
+         ⚠層そのものは押せない（pointer-events:none）。押せるのは島の印と右下のつまみだけ。
+         ⭐出るのは「論文の小島を１つずつ切り替えているとき」だけ。 -->
+    <div id="seaLayer" hidden>
+      <div id="isleSea"></div>
+      <div id="seaGrip" title="ドラッグで海図の大きさを変える（大きさは覚える）">◢</div>
+    </div>
+    <!-- ⭐⭐PAPERISLE-MIND-2027-01-01 ── 島の見せかたの UI。中身は JS が作る -->
+    <div id="isleUI">
+      <div class="iui" id="isleChipsBox" hidden><div id="isleChips"></div></div>
+      <div class="iui" id="isleListBox" hidden>
+        <div class="iuihead"><b>島の一覧</b>
+          <button class="btn" data-fold="isleListBox" title="中身をたたむ／出す">たたむ</button></div>
+        <div class="iuibody"><div id="isleList"></div></div>
+      </div>
+      <div class="iui" id="isleMiniBox" hidden>
+        <div class="iuihead"><b>ミニマップ</b>
+          <button class="btn" data-fold="isleMiniBox" title="中身をたたむ／出す">たたむ</button></div>
+        <div class="iuibody"><div id="isleMini"></div></div>
+      </div>
+      <!-- ⭐PAPERISLE-MIND-2027-01-01 ── このチェックボックスは buildFilters が
+           「種類をえらぶ」の窓（#filters）へ移す（既定でたたむのはそのまま） -->
+      <div class="iui" id="isleUIbar">
+        <label title="小島を海の島として描く。押すとその島へ渡る"><input type="checkbox" id="ui_sea" checked>海図</label>
+        <label title="島を数の多い順に並べた一覧"><input type="checkbox" id="ui_list">一覧</label>
+        <label title="いまの並びをそのまま縮めた地図"><input type="checkbox" id="ui_mini">ミニマップ</label>
+        <label title="島の名前を横一列に並べる"><input type="checkbox" id="ui_chip">チップ</label>
+      </div>
+    </div>
   </div>
   <div id="drag" title="ドラッグで説明欄の幅を変える／ダブルクリックで既定にもどす"></div>
   <aside id="side">
@@ -718,8 +801,7 @@ cy.on('tap','node', ev => {
        （2027-01-01・燻太さんの決め・Item 283）。⭐「全体」でいつでも全部に戻せる。
      ⚠`?q=` `#ノード名` で開いたときはしぼらない（その1つを見せるリンクだから）。 */
   if (!location.hash && !/[?&](q|view)=/.test(location.search)){
-    const _i = isleNavTypes().indexOf('論文');
-    setIsleNav(_i < 0 ? 0 : _i);
+    setIsleNav(0);   // PAPERISLE-MIND-2027-01-01 ⭐並びの先頭＝「論文（ぜんぶ）」＝小島が一度に並ぶ俯瞰
   }
   document.getElementById('layout').onchange = e => {          // HEXISLE-MIND-2026-09-17
     if (FOCUS) exitFocus();
@@ -994,6 +1076,7 @@ function applyIsleLayout(){
   // ① 島ごとに六角格子の席を作る（人物だけは肩書ごとの小島を束ねる＝PERSONCAT-MIND-2026-11-03）
   const isles = groups.map(g => {
     if (g.type === '人物') return personIsle(g.list, hexW, hexH);
+    if (g.type === '論文') return paperIsle(g.list, hexW, hexH);   // PAPERISLE-MIND-2027-01-01
     const h = hexIsle(g.list.length, hexW, hexH);
     return { type:g.type, list:g.list, rel:h.rel, w:h.w, h:h.h, x:0, y:0 };
   });
@@ -1072,6 +1155,158 @@ function personIsle(list, hexW, hexH){
            subs:subs.map(s => ({ cat:s.cat, n:s.list.length, x:s.cx, y:s.cy, w:s.w, h:s.h })) };
 }
 
+
+/* ⭐⭐⭐ PAPERISLE-MIND-2027-01-01 ── **論文の島をテーマごとの小島に割る**（Item 285）
+
+   ⭐ALGA の PAPERISLE-2027-01-01 を移した。⚠**ALGA とここが違う** ──
+     ALGA の論文には `分類` の欄があるが、⭐**MIND の論文には無い**。
+     かわりに、どの論文も**概念（用語・理論・実験…）への線**を持っている。
+     ⚠その行き先は 379 概念に散っていて、半分以上は論文１報だけ。
+   ⭐⭐**だから概念の側にテーマを１つずつ付ける（下の `PAPER_THEMES`）。**
+     ⭐論文は「主な線」の行き先のテーマの小島に入る。
+   ⭐**主な線**＝強さが「強」の線。無ければ md の links の先頭（＝edges の並びの先頭）。
+     ⚠行き先が人物・論文・表に無い概念のときは**次の線へ**。どれも当たらなければ「そのほか」。
+   ⚠**複数の島にまたがる論文も、主な１つの島にだけ置く**（複製しない）。
+     ほかの島とのつながりは線（フォーカス・検索）で見せる。
+   ⭐⭐**束ね方はこの表１か所だけ。**⏳島を足す／まとめ直すときはここだけ触ればよい。
+   ⚠**ノードの md は書きかえない**（テーマはこの表の側だけにある）。
+   ⭐表に無い概念は「そのほか」の小島へ（⚠隠さない＝数が見えないと整理が進まない）。 */
+const PAPER_ISLES = ['脳と免疫の通り道', '炎症と気分・精神疾患', '不安・うつ・気分', '性格・個人差', '共感・感情・対人', '脳のネットワーク・部位', '予測処理・意識・自己', '発達・神経多様性', '感覚・知覚・身体', '夢・睡眠・記憶', '思考・言語と機械の知能', '協力・道徳・集団', '生き物のふるまい'];
+const PAPER_ISLE_REST = 'そのほか';      // ⭐表に無い概念の行き先
+const PAPER_ISLE_NAMES = PAPER_ISLES.concat([PAPER_ISLE_REST]);
+const PAPER_THEMES = {};
+/* 脳と免疫の通り道（27概念） */
+['LPS（リポ多糖）', 'グリンパティック系', 'サイコバイオティクス', 'トキソプラズマ', 'ハッザ族', 'プラネタリー・ヘルス・ダイエット', 'マイクロバイオーム', 'ミクログリア', 'ミクログリアのプライミング',
+ '免疫受容感覚', '報酬系と免疫', '帝王切開とマイクロバイオーム', '母乳と腸内細菌', '無菌マウス', '発酵食品', '脳脊髄液', '腸内細菌と老化', '腸内細菌と運動の意欲', '腸内細菌と食の選択',
+ '腸内細菌叢移植', '腸脳相関', '自閉スペクトラム症と腸内細菌', '迷走神経', '週30種類の植物', '頭蓋骨の骨髄', '髄膜', '髄膜リンパ管']
+  .forEach(c => PAPER_THEMES[c] = '脳と免疫の通り道');
+/* 炎症と気分・精神疾患（34概念） */
+['せん妄', 'アミロイドの抗菌仮説', 'アミロイド仮説', 'アロスタティック負荷', 'ストレス応答', 'トリーア社会的ストレステスト', 'マインドフルネス', 'メンデルのランダム化', 'ロングCOVID',
+ '多発性硬化症', '太極拳', '帯状疱疹ワクチンと認知症', '急性ストレスと免疫', '感謝の実践', '抗NMDA受容体脳炎', '抗炎症生活', '炎症性うつ', '炎症性バイアス', '生物学的製剤', '畏敬',
+ '疾病行動', '病気の人を見るだけの免疫反応', '睡眠と免疫', '社会的地位と健康', '統合失調症と炎症', '職場のコントロールとストレス', '自己免疫性精神病', '自己効力感', '自然の中で過ごす時間',
+ '表現的筆記', '認知症の炎症仮説', '逆境的小児期体験', '運動とうつ', '運動と免疫']
+  .forEach(c => PAPER_THEMES[c] = '炎症と気分・精神疾患');
+/* 不安・うつ・気分（24概念） */
+['うつ病の再発と残遺症状', 'うつ病の異質性', 'うつ病の病期モデル', 'うつ病（大うつ病性障害）', 'アンヘドニア', 'ウォンティングとライキング', 'バイオタイプ', 'モデルフリー学習への偏り',
+ '不眠とうつ', '不確実性不耐性', '不確実性不耐性尺度', '前駆症状', '反芻', '孤独感と抑うつ', '対人恐怖', '心理的エントロピー', '心配', '援助要請の壁', '未知への恐怖', '気分の日内変動',
+ '計算論的精神医学', '計算論的表現型', '認知の三徴', '非定型うつ病']
+  .forEach(c => PAPER_THEMES[c] = '不安・うつ・気分');
+/* 性格・個人差（19概念） */
+['DSM-5代替モデル', 'ENFJ', 'Fe（外向的感情）', 'HEXACO', 'HEXACOの外向性', 'MBTI', 'サイコパシーと知能', 'サイコパシーの有病率', 'タイプA', 'タイプD',
+ 'ダークエンパス', 'ダーク・トライアド', 'バーナム効果', 'ビッグファイブ', 'マキャベリアニズム', 'メランコリー親和型と執着気質', '企業のサイコパシー', '恐怖欠如仮説', '敵意']
+  .forEach(c => PAPER_THEMES[c] = '性格・個人差');
+/* 共感・感情・対人（39概念） */
+['いじめの目撃', 'カメレオン効果', 'ハーバード成人発達研究', '二つの視点取得', '代理の痛みの脳内表象', '代理的困惑', '代理的困惑尺度', '共感', '共感の測りかたの問題', '共感は動機づけられている',
+ '共感性ストレス', '共感的正確性', '叫び（ムンク）', '呼びかけへの応答', '失感情症', '嫌悪と道徳判断の追試問題', '嫌悪感は軸の混線ではないか', '対人反応性指標', '思いやり', '情動伝染',
+ '感情の抑制', '感情の粒度', '感情ラベリング', '感情労働', '正確さの四成分', '目から心を読むテスト', '相性は組み合わせでは予測できない', '社会的痛み', '継続する絆', '自分は意図で・他人は行動で採点する',
+ '自発的な共感と意図的な共感', '良い知らせへの応答（キャピタリゼーション）', '視点取得は正確さを上げない', '観察による恐怖学習', '言語スタイルマッチング', '認知的再評価', '返事の速さと通じ合い',
+ '追う人と逃げる人', '類似性効果']
+  .forEach(c => PAPER_THEMES[c] = '共感・感情・対人');
+/* 脳のネットワーク・部位（14概念） */
+['WHOLE_BRAIN', 'アイオワ・ギャンブリング課題', 'アストロサイト', 'サリエンス・ネットワーク', 'セントラル・エグゼクティブ・ネットワーク', 'デフォルト・モード・ネットワーク',
+ 'フィニアス・ゲージ', '三重ネットワーク説', '分離脳', '島皮質', '帯状皮質は痛みに特異的ではない', '扁桃体', '海馬の神経新生', '逆相関は前処理でも生まれる']
+  .forEach(c => PAPER_THEMES[c] = '脳のネットワーク・部位');
+/* 予測処理・意識・自己（18概念） */
+['サプライズ', 'スワンプマン', 'ナラティブ・アイデンティティ', 'フリストン・ブランケット', '人格の同一性の記憶説', '人生からの問いに応える（フランクル）', '同一性は重要ではない（パーフィット）',
+ '拡張された心', '散逸適応', '暗い部屋問題', '期待自由エネルギー', '本質的な道徳的自己', '能動的推論', '自己情報量', '自由エネルギー原理', '自由エネルギー原理への批判', '自発的予測誤差',
+ '見かけの因果関係']
+  .forEach(c => PAPER_THEMES[c] = '予測処理・意識・自己');
+/* 発達・神経多様性（11概念） */
+['CDFの検証の不在', 'シナプス刈り込み', 'ジローナ宣言', 'ワーキングメモリ訓練の効果は不十分', '境界知能', '境界知能のメンタルヘルス', '実行機能', '発達段階の分布', '社会的・感情的発達インタビュー',
+ '自閉スペクトラム症', '行動論理']
+  .forEach(c => PAPER_THEMES[c] = '発達・神経多様性');
+/* 感覚・知覚・身体（17概念） */
+['PoNS', 'においの一兆種問題', 'においの振動説', 'ヒトのフェロモン', 'ヒトの嗅覚は劣るという神話', '一ニューロン一受容体則', '嗅球地図', '嗅覚受容体', '意識回復の嗅覚テスト',
+ '梨状皮質', '機能性神経症状症', '疼痛再処理療法', '細胞の入れ替わり', '組合せコード化', '見えないゴリラ', '非注意性盲目', '顔面フィードバック仮説']
+  .forEach(c => PAPER_THEMES[c] = '感覚・知覚・身体');
+/* 夢・睡眠・記憶（20概念） */
+['イメージリハーサル療法', 'トランザクティブ・メモリー', 'レム睡眠行動障害', '一晩の心理療法（レム睡眠と感情記憶）', '偽りの記憶の植え付け', '入眠時ミオクローヌス', '別れた相手の夢（カートライト）',
+ '反復夢', '夢の想起頻度', '夢の継続性仮説', '悪夢障害', '故人の夢', '歯が抜ける夢', '睡眠の種間比較', '社会的時差ぼけ', '脅威シミュレーション理論', '表象ドリフト', '記憶の再固定化',
+ '試験の夢', '音楽記憶の保存（アルツハイマー病）']
+  .forEach(c => PAPER_THEMES[c] = '夢・睡眠・記憶');
+/* 思考・言語と機械の知能（30概念） */
+['ただ考えるだけの時間（電気ショックの実験）', 'アネンドファジア', 'グッドハートの法則', 'ゲーデルマシン', 'タコのテスト', 'ダーウィン・ゲーデルマシン', 'デジタル・スイッチング',
+ 'マイサイドバイアス', 'マインドワンダリング', 'メタ認知', 'モデル崩壊', 'ロシア語の青（色の境界の実験）', '中国語の部屋', '二重過程理論', '仕組みを説明させると穏やかになるか', '再帰的自己改善',
+ '技術的特異点', '故人を再現するAI（デッドボット）', '比例テーゼ', '潜在的説得', '生成AIによる均質化', '直交性テーゼ', '知能爆発', '言語ネットワーク', '言語隠蔽効果', '記号接地問題',
+ '説明深度の錯覚', '退屈', '退屈とサディズム', '退屈と政治的極端化']
+  .forEach(c => PAPER_THEMES[c] = '思考・言語と機械の知能');
+/* 協力・道徳・集団（27概念） */
+['かけがえのなさ', 'アチェの4タイプ調査', 'エコーチェンバー現象', 'カラハリ論争', 'シンキングシップ・シンドローム', 'ハザベ族の配偶者選び', 'ユニバース25（カルフーンのネズミの楽園）',
+ '二次的フリーライダー問題への反論', '共有地の悲劇', '内集団バイアス', '包括適応度論争', '古着の寄付とアフリカの衣料産業', '寄付と報酬系', '強い互恵性', '排他的利他主義', '最小条件集団パラダイム',
+ '病的利他性', '禁酒法（アメリカ）', '罰することの報酬', '自己家畜化（ランガム）', '逆の支配階層', '道徳に当たる語を持たない言語はどれくらいあるか', '道徳的伝染', '道徳的義憤', '道徳的義憤の過大知覚',
+ '集団的知性', '骨の切り傷の考古学（ケセム洞窟）']
+  .forEach(c => PAPER_THEMES[c] = '協力・道徳・集団');
+/* 生き物のふるまい（12概念） */
+['AIPニューロン', 'イヌ', 'コネクトームと機能のずれ', 'ショウジョウバエの威嚇ディスプレイ', 'ツノゼミ', '下行ニューロン', '人為振動ノイズ', '外適応', '学習セット', '振動コミュニケーション',
+ '服従の姿勢', '部位ごとのモジュール制御']
+  .forEach(c => PAPER_THEMES[c] = '生き物のふるまい');
+/* そのほか（1概念） */
+['プレゼンティーイズム']
+  .forEach(c => PAPER_THEMES[c] = 'そのほか');
+/* ⭐その論文ノードが入る小島の名前。⚠cytoscape の線の並びは data.json の並び＝md の links の並び */
+var ISLE_POS = {};                 // PAPERISLE-MIND-2027-01-01 島の名前 → {x,y,w,h,n}
+var ISLE_TRAIL = [];               // PAPERISLE-MIND-2027-01-01 渡ってきた島の順（海図の航路）
+function paperIsleOf(n){
+  const es = n.outgoers('edge');
+  const order = es.filter(e => e.data('w') === '強').toArray()
+                  .concat(es.filter(e => e.data('w') !== '強').toArray());
+  for (let i = 0; i < order.length; i++){
+    const t = order[i].target(), ty = t.data('type');
+    if (ty === '人物' || ty === '論文') continue;     // ⚠行き先が人物・論文なら次の線へ
+    const th = PAPER_THEMES[t.data('label') || t.id()];
+    if (th) return th;                                  // ⚠表に無い概念も次の線へ
+  }
+  return PAPER_ISLE_REST;
+}
+/* ⭐論文の島＝テーマごとの小島を、横に折り返しながら束ねた一つのかたまり。
+   ⭐作りは personIsle（PERSONCAT-MIND-2026-11-03）と同じ。札用に小島の位置（subs）も返す。
+   ⚠**subs の順は PAPER_ISLE_NAMES の順**（数の多い順ではない）＝海図と地図で位置がずれないように。 */
+function paperIsle(list, hexW, hexH){
+  const by = {};
+  list.forEach(n => { const c = paperIsleOf(n); (by[c] = by[c] || []).push(n); });
+  const cats = PAPER_ISLE_NAMES.filter(c => by[c] && by[c].length);
+  const subs = cats.map(c => Object.assign({ cat:c, list:by[c] }, hexIsle(by[c].length, hexW, hexH)));
+  /* ⚠⭐横の間は**人物の島より広くとる**（hexW*1.6 → 2.4）。
+     テーマの名前が「思考・言語と機械の知能」のように長く、
+     ⭐札がとなりの小島の札にかぶさっていた（絵で見て気づいた）。
+     ⭐札のほうも 2 行に折る（isleSubLabel）。 */
+  const gx = hexW * 2.4, gy = hexH * 2.6;        // 小島のあいだ（横＝名前の札が触れない・縦＝小島の札が入る）
+  const area = subs.reduce((a, s) => a + (s.w + gx) * (s.h + gy), 0);
+  const maxRow = Math.max(Math.sqrt(area) * 1.5, Math.max.apply(null, subs.map(s => s.w)));
+  const rows = []; let cur = [], cw = 0;
+  subs.forEach(s => { if (cur.length && cw + gx + s.w > maxRow){ rows.push(cur); cur = []; cw = 0; }
+                      cw += (cur.length ? gx : 0) + s.w; cur.push(s); });
+  if (cur.length) rows.push(cur);
+  let y = 0; const rowsInfo = rows.map(r => { const h = Math.max.apply(null, r.map(s => s.h));
+    const w = r.reduce((a, s) => a + s.w, 0) + gx * (r.length - 1);
+    const info = { r:r, w:w, h:h, y:y + h / 2 }; y += h + gy; return info; });
+  const H = y - gy, W = Math.max.apply(null, rowsInfo.map(i => i.w));
+  rowsInfo.forEach(i => { let x = -i.w / 2;
+    i.r.forEach(s => { s.cx = x + s.w / 2; s.cy = i.y - H / 2; x += s.w + gx; }); });
+  const outList = [], rel = [];
+  subs.forEach(s => s.list.forEach((n, j) => { outList.push(n); rel.push({ x:s.cx + s.rel[j].x, y:s.cy + s.rel[j].y }); }));
+  return { type:'論文', list:outList, rel:rel, w:W, h:H, x:0, y:0,
+           subs:subs.map(s => ({ cat:s.cat, n:s.list.length, x:s.cx, y:s.cy, w:s.w, h:s.h })) };
+}
+
+/* ⭐PAPERISLE-MIND-2027-01-01 ── 論文の小島の札を 2 行に折る。
+   ⭐切り目＝「・」のうちまん中にいちばん近いもの（その後ろで折る）。
+     「・」が無ければ折らない（中途半端なところで切ると読めなくなるため）。
+   ⚠短い名前（6字以下）はそのまま。数は常に最後の行の末尾に付ける。 */
+function isleSubLabel(cat, n){
+  const s = String(cat);
+  if (s.length <= 6) return s + ' ' + n;
+  const mid = s.length / 2;
+  let at = -1, best = 1e9;
+  for (let i = 0; i < s.length - 1; i++){
+    if (s[i] !== '\u30fb') continue;
+    const d = Math.abs(i + 1 - mid);
+    if (d < best){ best = d; at = i + 1; }
+  }
+  if (at < 0) return s + ' ' + n;
+  return s.slice(0, at) + '\n' + s.slice(at) + ' ' + n;
+}
+
 /* 島を 2 段に並べて置き、札を立てる */
 function placeIsles(isles, bigs, smalls, hexW, hexH){
   const gap = hexW * 1.2, minPitch = hexW * 16;
@@ -1093,11 +1328,19 @@ function placeIsles(isles, bigs, smalls, hexW, hexH){
     isles.forEach(c => c.list.forEach((n, j) => n.position({ x:c.x + c.rel[j].x, y:c.y + c.rel[j].y })));
   });
   ISLES = isles.map(c => ({ type:c.type, n:c.list.length, x:c.x, y:c.y, w:c.w, h:c.h, subs:c.subs || null }));
+  /* ⭐PAPERISLE-MIND-2027-01-01 ── 論文の小島の**地図の上での本当の位置**を覚えておく。
+     ⭐海図とミニマップはこれをそのまま縮める（「海図の位置が地図と違って迷う」のを避けるため）。 */
+  ISLE_POS = {};
+  ISLES.forEach(c => {
+    ISLE_POS[c.type] = { x:c.x, y:c.y, w:c.w, h:c.h, n:c.n };
+    (c.subs || []).forEach(s => { ISLE_POS[s.cat] = { x:c.x + s.x, y:c.y + s.y, w:s.w, h:s.h, n:s.n }; });
+  });
   ISLE_MODE = true;
   addIsleLabels();
   hideIsleEdges();
   cy.layout({ name:'preset', fit:true, padding:80 }).run();
   setTimeout(() => { cy.fit(cy.elements(':visible'), 80); fitIsleLabels(); }, 60);
+  if (typeof isleUIRender === 'function') isleUIRender();   // PAPERISLE-MIND-2027-01-01
 }
 
 /* 島の札（種類名＋数）を置く。⚠掴めない・選べない・押せない（events:no） */
@@ -1108,12 +1351,17 @@ function addIsleLabels(){
   cy.add(ISLES.map(c => ({ group:'nodes', classes:'isletick',
     data:{ id:'__isle_' + c.type, label:c.type + '\n' + c.n,
            color:(c.type === 'これから調べる' ? SUB : (TYPE_COLOR[c.type] || '#c08a3e')) },
-    position:{ x:c.x, y:c.y - c.h / 2 - hexH * 0.75 },
+    /* ⚠PAPERISLE-MIND-2027-01-01 ── **小島を束ねた島（論文・人物）は親の札を高く上げる**。
+       上の段の小島の札と同じ高さになって、「論文 553」が「炎症と気分・精神疾患 71」に
+       かぶさっていた（絵で見て気づいた）。親の札は字が 22/z・小島は 13/z なので、その分を空ける。 */
+    position:{ x:c.x, y:c.y - c.h / 2 - hexH * (c.subs ? 3.0 : 0.75) },
     grabbable:false, selectable:false })));
   // PERSONCAT-MIND-2026-11-03 人物の島の中の小島（肩書ごと）の札＝一回り小さい
   const subTicks = [];
   ISLES.forEach(c => (c.subs || []).forEach(s => subTicks.push({ group:'nodes', classes:'isletick isletick-sub',
-    data:{ id:'__isle_' + c.type + '_' + s.cat, label:s.cat + ' ' + s.n, color:TYPE_COLOR[c.type] || '#c08a3e' },
+    data:{ id:'__isle_' + c.type + '_' + s.cat,
+           label:(c.type === '論文' ? isleSubLabel(s.cat, s.n) : s.cat + ' ' + s.n),   // PAPERISLE-MIND-2027-01-01
+           color:TYPE_COLOR[c.type] || '#c08a3e' },
     position:{ x:c.x + s.x, y:c.y + s.y - s.h / 2 - hexH * 0.85 },
     grabbable:false, selectable:false })));
   if (subTicks.length) cy.add(subTicks);
@@ -1129,54 +1377,324 @@ function addIsleLabels(){
    ⭐⭐仕掛けは「種類をえらぶ」のチェックボックス（`f_<型>`）そのもの。
    ⚠「全体」は全部にチェックを戻すので、手で外していた種類も戻る。 */
 var ISLE_I = -1;
-function isleNavTypes(){
-  return ORDER.filter(t => document.getElementById('f_' + t));
+/* ⭐⭐PAPERISLE-MIND-2027-01-01 ── ボタンで送る島の並び。
+     ⭐**先頭は「論文（ぜんぶ）」**＝論文の小島が一度に並ぶ俯瞰（開いたときはここから）。
+     ⭐そのあとに論文の小島を１つずつ、そのあとにほかの種類の島（ORDER の順）。
+   ⭐`{type: 型, name: 札に出す名前, paper: 小島名}`。paper が null なら型丸ごと。 */
+var ISLE_NAV_PAPERS = true;     // ⏳false にすれば論文も型丸ごと１つの島に戻る
+function isleNavEntries(){
+  const out = [];
+  try { if (!ORDER) return out; } catch(e){ return out; }   // ⚠⭐読みこみの途中に引かれたときの歯止め（TDZ）
+  const hasPaper = !!document.getElementById('f_論文');
+  if (hasPaper && ISLE_NAV_PAPERS){
+    out.push({ type:'論文', name:'論文（ぜんぶ）', paper:null });
+    PAPER_ISLE_NAMES.forEach(nm => { if (paperIsleCount(nm) > 0) out.push({ type:'論文', name:nm, paper:nm }); });
+  } else if (hasPaper) out.push({ type:'論文', name:'論文', paper:null });
+  ORDER.forEach(t => {
+    if (t === '論文') return;
+    if (document.getElementById('f_' + t)) out.push({ type:t, name:t, paper:null });
+  });
+  return out;
+}
+/* ⭐その小島に何報入るか。⭐ISLE_POS （島を置いたときに覚えた数）を使う。
+   ⚠まだ置いていない（島でない並べかたの）ときは、その場で数える。 */
+function paperIsleCount(nm){
+  if (ISLE_POS[nm]) return ISLE_POS[nm].n;
+  if (typeof cy === 'undefined' || !cy) return 0;
+  return cy.nodes().not('.isletick').not('.ringtick')
+           .filter(x => x.data('type') === '論文' && paperIsleOf(x) === nm).length;
+}
+function isleNavTypes(){ return isleNavEntries().map(e => e.type); }   // ⏳古い呼び出し用
+function isleCurName(){
+  const es = isleNavEntries();
+  return (ISLE_I >= 0 && es[ISLE_I]) ? es[ISLE_I].name : '';
 }
 function isleNavLabel(){
   const el = document.getElementById('isleName');
   if (!el) return;
-  const ts = isleNavTypes();
-  if (ISLE_I < 0 || !ts[ISLE_I]){ el.textContent = '島：全体'; return; }
-  const ty = ts[ISLE_I];
+  const es = isleNavEntries();
+  if (ISLE_I < 0 || !es[ISLE_I]){ el.textContent = '島：全体'; return; }
+  const e = es[ISLE_I];
   const n = (typeof cy !== 'undefined' && cy)
-    ? cy.nodes(':visible').not('.isletick').not('.ringtick').filter(x => x.data('type') === ty).length : 0;
-  el.textContent = '島：' + ty + ' ' + n + '（' + (ISLE_I + 1) + '/' + ts.length + '）';
+    ? cy.nodes(':visible').not('.isletick').not('.ringtick').filter(x => x.data('type') === e.type).length : 0;
+  el.textContent = '島：' + e.name + ' ' + n + '（' + (ISLE_I + 1) + '/' + es.length + '）';
 }
-function isleNavReset(){ ISLE_I = -1; isleNavLabel(); if (cy) cy.nodes('.isletick').style('display', 'element'); }
-function setIsleNav(i){
-  const ts = isleNavTypes();
-  if (!ts.length) return;
-  ISLE_I = (i == null || i < 0) ? -1 : ((i % ts.length) + ts.length) % ts.length;
-  ts.forEach(ty => {
+/* ⚠PAPERISLE-MIND-2027-01-01 論文の小島を１つだけ出すときのしぼり。
+   ⭐ALGA は「分類でしぼる」窓のチェックを使ったが、⚠MIND にはその窓が無いので
+     ⭐`applyFilters()` が見る変数を１つだけ足した（null ＝論文をぜんぶ出す）。 */
+var ISLE_PAPER_SUB = null;
+function isleNavReset(){
+  ISLE_I = -1; ISLE_PAPER_SUB = null; isleNavLabel();
+  if (cy) cy.nodes('.isletick').style('display', 'element');
+  if (typeof isleUIRender === 'function') isleUIRender();
+}
+function setIsleNav(i, skipFit){
+  const es = isleNavEntries();
+  if (!es.length) return;
+  ISLE_I = (i == null || i < 0) ? -1 : ((i % es.length) + es.length) % es.length;
+  const cur = ISLE_I < 0 ? null : es[ISLE_I];
+  ISLE_PAPER_SUB = cur ? cur.paper : null;
+  ORDER.forEach(ty => {
     const b = document.getElementById('f_' + ty);
-    if (b) b.checked = (ISLE_I < 0 || ty === ts[ISLE_I]);
+    if (b) b.checked = (!cur || ty === cur.type);
   });
   // ⚠stub は「これから調べる」という別の島にまとまっているので、1つの島を出すあいだは伏せる
   const sb = document.getElementById('f_stub');
-  if (sb) sb.checked = (ISLE_I < 0);
+  if (sb) sb.checked = !cur;
   applyFilters();
   if (typeof cy !== 'undefined' && cy){
     // ⭐いま出している島の札だけ残す（applyFilters は飾りを触らない）
     cy.nodes('.isletick').forEach(x => {
       const id = x.id() || '';
-      const mine = (ISLE_I < 0) || id === '__isle_' + ts[ISLE_I] ||
-                   id.indexOf('__isle_' + ts[ISLE_I] + '_') === 0;
+      let mine;
+      if (!cur) mine = true;
+      // ⚠親の「論文 553」の札は出さない（ずっと上にあるので、fit がそこまで引いてしまう）
+      else if (cur.paper) mine = (id === '__isle_論文_' + cur.paper);
+      else mine = (id === '__isle_' + cur.type || id.indexOf('__isle_' + cur.type + '_') === 0);
       x.style('display', mine ? 'element' : 'none');
     });
-    setTimeout(() => { try {
+    // ⚠skipFit＝isleBackToAll からの戻し。このあと spotlight が光らせたところへ寄せるので全体には合わせない
+    if (!skipFit) setTimeout(() => { try {
       cy.fit(cy.nodes(':visible'), 80);
       if (typeof fitIsleLabels === 'function') fitIsleLabels();
     } catch(e){} }, 60);
+    else setTimeout(() => { try { if (typeof fitIsleLabels === 'function') fitIsleLabels(); } catch(e){} }, 60);
   }
   isleNavLabel();
+  if (typeof isleUIRender === 'function') isleUIRender();   // PAPERISLE-MIND-2027-01-01
 }
 (function setupIsleNav(){
   const p = document.getElementById('islePrev'), n = document.getElementById('isleNext'),
         a = document.getElementById('isleAll');
   if (!p || !n || !a) return;
-  p.onclick = () => setIsleNav(ISLE_I < 0 ? isleNavTypes().length - 1 : ISLE_I - 1);
+  p.onclick = () => setIsleNav(ISLE_I < 0 ? isleNavEntries().length - 1 : ISLE_I - 1);
   n.onclick = () => setIsleNav(ISLE_I < 0 ? 0 : ISLE_I + 1);
   a.onclick = () => setIsleNav(-1);
+})();
+
+
+/* ⭐⭐⭐PAPERISLE-MIND-2027-01-01 ── 島の見せかた（Item 285・熻太さんの決め。ALGA の ISLEUI から移した）。
+   ⭐４つの見せかたを**チェックボックスで出し入れ**する（同時に出してもよい）。
+     海図（既定でオン）／一覧／ミニマップ／チップ列。
+   ⭐どれも押した島へ渡るだけ ── 中身は `setIsleNav()`。⚠独自の隠しかたは増やさない。
+   ⭐海図とミニマップの島の置き場所は、**地図の島の本当の位置**（`ISLE_POS`）をそのまま縮めたもの。 */
+/* ⭐UI に出す島＝いまボタンで送れる島。「ぜんぶ」は別あつかい */
+function isleUIItems(){
+  return isleNavEntries().map((e, i) => ({ i:i, name:e.name, paper:e.paper, type:e.type }))
+                         .filter(e => e.name !== '論文（ぜんぶ）');
+}
+function isleGoByName(nm){
+  const es = isleNavEntries();
+  for (let i = 0; i < es.length; i++) if (es[i].name === nm){ setIsleNav(i); return; }
+}
+function isleUIBoxes(){
+  return [['ui_sea','seaLayer'], ['ui_list','isleListBox'],
+          ['ui_mini','isleMiniBox'], ['ui_chip','isleChipsBox']];
+}
+function isleUICount(nm){ const p = ISLE_POS[nm]; return p ? p.n : 0; }
+/* ⭐A 島の一覧（数の多い順・棒つき） */
+function isleUIList(){
+  const box = document.getElementById('isleList');
+  if (!box) return;
+  const cur = isleCurName();
+  const items = isleUIItems().slice().sort((a, b) => isleUICount(b.name) - isleUICount(a.name));
+  const max = Math.max(1, Math.max.apply(null, items.map(e => isleUICount(e.name)).concat([1])));
+  box.innerHTML = '';
+  items.forEach(e => {
+    const r = document.createElement('div');
+    r.className = 'ilrow' + (e.name === cur ? ' on' : '');
+    r.innerHTML = '<span class="nm">' + esc(e.name) + '</span>' +
+                  '<span class="cnt">' + (isleUICount(e.name) || '') + '</span>';
+    const b = document.createElement('div');
+    b.className = 'len'; b.style.width = Math.max(4, 90 * isleUICount(e.name) / max) + 'px';
+    r.appendChild(b);
+    r.onclick = () => isleGoByName(e.name);
+    box.appendChild(r);
+  });
+}
+/* ⭐C チップ列 */
+function isleUIChips(){
+  const box = document.getElementById('isleChips');
+  if (!box) return;
+  const cur = isleCurName();
+  box.innerHTML = '';
+  isleNavEntries().forEach((e, i) => {
+    const c = document.createElement('span');
+    c.className = 'ichip' + (e.name === cur ? ' on' : '');
+    const n = isleUICount(e.name);
+    c.textContent = e.name + (n ? ' ' + n : '');
+    c.onclick = () => setIsleNav(i);
+    box.appendChild(c);
+  });
+}
+/* ⭐地図の座標を、箱の中（W×H）の座標に直す */
+function isleFit(names, W, H, pad){
+  const ps = names.map(n => ISLE_POS[n]).filter(Boolean);
+  if (!ps.length) return null;
+  const x0 = Math.min.apply(null, ps.map(p => p.x - p.w / 2)),
+        x1 = Math.max.apply(null, ps.map(p => p.x + p.w / 2)),
+        y0 = Math.min.apply(null, ps.map(p => p.y - p.h / 2)),
+        y1 = Math.max.apply(null, ps.map(p => p.y + p.h / 2));
+  const k = Math.min((W - pad * 2) / Math.max(1, x1 - x0), (H - pad * 2) / Math.max(1, y1 - y0));
+  return { k:k, sx:n => pad + (ISLE_POS[n].x - x0) * k, sy:n => pad + (ISLE_POS[n].y - y0) * k };
+}
+/* ⭐B ミニマップ（いまの並びをそのまま縮めたもの） */
+function isleUIMini(){
+  const box = document.getElementById('isleMini');
+  if (!box) return;
+  const cur = isleCurName();
+  const names = isleUIItems().map(e => e.name).filter(n => ISLE_POS[n]);
+  box.innerHTML = '';
+  const f = isleFit(names, 360, 200, 6);
+  if (!f) return;
+  names.forEach(n => {
+    const p = ISLE_POS[n];
+    const w = Math.max(26, p.w * f.k), h = Math.max(12, p.h * f.k);
+    const d = document.createElement('div');
+    d.className = 'mbox' + (n === cur ? ' on' : '');
+    d.style.cssText = 'left:' + (f.sx(n) - w / 2) + 'px;top:' + (f.sy(n) - h / 2) +
+                      'px;width:' + w + 'px;height:' + h + 'px';
+    d.title = n + ' ' + p.n;
+    d.textContent = n.length > 6 ? n.slice(0, 5) + '…' : n;
+    d.onclick = () => isleGoByName(n);
+    box.appendChild(d);
+  });
+}
+/* ⭐⭐海図を出してよい場面かどうか。
+     ⭐出すのは**論文の小島を１つずつ切り替えているとき**だけ（熻太さんの決め）。
+     ⚠「全体」「論文（ぜんぶ）」・ほかの種類の島・フォーカス中・島でない並べかたでは出さない。 */
+function seaShouldShow(){
+  const cb = document.getElementById('ui_sea');
+  if (!cb || !cb.checked) return false;
+  if (typeof FOCUS !== 'undefined' && FOCUS) return false;
+  if (typeof ISLE_MODE === 'undefined' || !ISLE_MODE) return false;
+  const cur = isleCurName();
+  return !!cur && PAPER_ISLE_NAMES.indexOf(cur) >= 0;
+}
+/* ⭐大きさを覚える（つまみで変えたとき）。⚠鍵は MIND 専用（file:// では置き場が共通） */
+const SEA_KEY = 'mind-seachart-size';
+function seaApplySize(w, h, save){
+  const lay = document.getElementById('seaLayer');
+  if (!lay) return;
+  w = Math.max(220, Math.min(1100, Math.round(w)));
+  h = Math.max(140, Math.min(800, Math.round(h)));
+  lay.style.width = w + 'px'; lay.style.height = h + 'px';
+  if (save){ try { localStorage.setItem(SEA_KEY, w + ',' + h); } catch(e){} }
+}
+function seaSync(){
+  const lay = document.getElementById('seaLayer');
+  if (!lay) return;
+  const on = seaShouldShow();
+  lay.hidden = !on;
+  if (on){ isleUIPlace(); isleUISea(); }
+}
+(function setupSeaGrip(){
+  const g = document.getElementById('seaGrip'), lay = document.getElementById('seaLayer');
+  if (!g || !lay) return;
+  try {
+    const v = (localStorage.getItem(SEA_KEY) || '').split(',');
+    if (v.length === 2) seaApplySize(+v[0], +v[1], false);
+  } catch(e){}
+  let sx = 0, sy = 0, sw = 0, sh = 0;
+  const move = e => { seaApplySize(sw + (e.clientX - sx), sh + (e.clientY - sy), false);
+                      isleUISea(); e.preventDefault(); };
+  const up = () => { document.removeEventListener('mousemove', move);
+                     document.removeEventListener('mouseup', up);
+                     seaApplySize(lay.offsetWidth, lay.offsetHeight, true); };
+  g.addEventListener('mousedown', e => {
+    sx = e.clientX; sy = e.clientY; sw = lay.offsetWidth; sh = lay.offsetHeight;
+    document.addEventListener('mousemove', move);
+    document.addEventListener('mouseup', up);
+    e.preventDefault(); e.stopPropagation();
+  });
+})();
+/* ⭐D 島めぐりの海図（遊び心）。⭐船がいまの島に泊まり、渡った跡が点線で残る */
+function isleUISea(){
+  const box = document.getElementById('isleSea');
+  if (!box) return;
+  const cur = isleCurName();
+  const names = PAPER_ISLE_NAMES.filter(n => ISLE_POS[n]);
+  box.innerHTML = '';
+  const W = box.clientWidth || 420, H = box.clientHeight || 250;
+  const f = isleFit(names, W, H, Math.max(22, Math.min(40, W * .07)));
+  if (!f) return;
+  const at = {};
+  names.forEach(n => { at[n] = { x:f.sx(n), y:f.sy(n) }; });
+  // ⭐航路（渡ってきた順に点線）
+  const tr = ISLE_TRAIL.filter(n => at[n]);
+  for (let i = 1; i < tr.length; i++){
+    const a = at[tr[i - 1]], b = at[tr[i]];
+    const dx = b.x - a.x, dy = b.y - a.y, len = Math.sqrt(dx * dx + dy * dy);
+    const r = document.createElement('div');
+    r.className = 'searoute';
+    r.style.cssText = 'left:' + a.x + 'px;top:' + a.y + 'px;width:' + len +
+                      'px;transform:rotate(' + Math.atan2(dy, dx) + 'rad)';
+    box.appendChild(r);
+  }
+  names.forEach(n => {
+    const p = ISLE_POS[n];
+    const d = document.createElement('div');
+    d.className = 'sisle' + (n === cur ? ' on' : '');
+    d.style.cssText = 'left:' + at[n].x + 'px;top:' + (at[n].y - 9) + 'px';
+    d.title = n + ' ' + p.n + '報';
+    d.innerHTML = '🏝' + '<small>' + esc(n.length > 5 ? n.slice(0, 4) + '…' : n) + ' ' + p.n + '</small>';
+    d.onclick = () => isleGoByName(n);
+    box.appendChild(d);
+  });
+  if (at[cur]){
+    const sh = document.createElement('div');
+    sh.className = 'seaship';
+    sh.style.cssText = 'left:' + (at[cur].x - 24) + 'px;top:' + (at[cur].y - 12) + 'px';
+    sh.textContent = '⛵';
+    box.appendChild(sh);
+  }
+}
+const ISLE_TRAIL_MAX = 6;          // ⭐航路に残す島の数（直近だけ）
+/* ⭐ヘッダの下に来るように、上からの位置を入れ直す */
+function isleUIPlace(){
+  const ui = document.getElementById('isleUI');
+  const hd = document.querySelector('#main header');
+  if (!ui || !hd) return;
+  ui.style.top = (hd.offsetHeight + 10) + 'px';
+  const lay = document.getElementById('seaLayer');
+  if (lay) lay.style.top = (hd.offsetHeight + 10) + 'px';
+}
+window.addEventListener('resize', isleUIPlace);
+function isleUIRender(){
+  isleUIPlace();
+  const cur = isleCurName();
+  /* ⭐航路は**直近6島ぶんだけ**残し、「全体」や「論文（ぜんぶ）」に戻ったら消す。 */
+  if (!cur || cur === '論文（ぜんぶ）') ISLE_TRAIL.length = 0;
+  else if (PAPER_ISLE_NAMES.indexOf(cur) >= 0 &&
+           ISLE_TRAIL[ISLE_TRAIL.length - 1] !== cur){
+    ISLE_TRAIL.push(cur);
+    if (ISLE_TRAIL.length > ISLE_TRAIL_MAX) ISLE_TRAIL.splice(0, ISLE_TRAIL.length - ISLE_TRAIL_MAX);
+  }
+  try { isleUIList(); isleUIChips(); isleUIMini(); seaSync(); } catch(e){}
+}
+(function setupIsleUI(){
+  const bar = document.getElementById('isleUIbar');
+  if (!bar) return;
+  isleUIBoxes().forEach(([cb, bx]) => {
+    const c = document.getElementById(cb), b = document.getElementById(bx);
+    if (!c || !b) return;
+    const apply = () => {
+      if (cb === 'ui_sea'){ seaSync(); return; }        // ⭐海図は場面で決まる
+      b.hidden = !c.checked; if (c.checked) isleUIRender();
+    };
+    /* ⚠⭐この IIFE は**読みこみの途中**で走る。そのとき `apply()` をその場で呼ぶと
+       海図の判定が `ORDER`（const・もっと下で宣言）を引き、
+       ⭐⭐**TDZ で script がそこで止まる**（check_local で Uncaught 1 件・島が出なくなった）。
+       ⭐だからはじめの当てかただけ１拍おく（boot を Promise でくるんでいるのと同じ手）。 */
+    c.onchange = apply; setTimeout(apply, 0);
+  });
+  document.querySelectorAll('#isleUI [data-fold]').forEach(b => {
+    b.onclick = () => {
+      const box = document.getElementById(b.dataset.fold);
+      const shut = box.classList.toggle('shut');
+      b.textContent = shut ? '出す' : 'たたむ';
+    };
+  });
 })();
 
 /* 島の札の字＝どの zoom でも画面で 20px ほど */
@@ -1237,6 +1755,7 @@ function hideIsleEdges(){
 function leaveIsleMode(){
   if (!cy) return;
   ISLE_MODE = false; ISLES = null;
+  if (typeof seaSync === 'function') setTimeout(() => { try { seaSync(); } catch(e){} }, 20);   // PAPERISLE-MIND-2027-01-01
   cy.remove('.isletick');
   cy.edges().style('display', 'element');
   applyFilters();
@@ -1295,6 +1814,22 @@ function buildFilters(data){
     '<span class="dot" style="background:' + SUB + '"></span>これから調べる';
   box.appendChild(lab);
   lab.querySelector('input').onchange = applyFilters;
+  /* ⭐PAPERISLE-MIND-2027-01-01 ── 島の見せかた（海図・一覧・ミニマップ・チップ）の
+     チェックボックスを、この窓の中へ移す。
+     ⚠`#filters` は「種類をえらぶ」で開け閉めする窓で、既定はたたんだまま。 */
+  {
+    const bar = document.getElementById('isleUIbar');
+    if (bar && bar.parentNode !== box){
+      const br = document.createElement('i'); br.className = 'brk';
+      box.appendChild(br);
+      const cap = document.createElement('span');
+      cap.textContent = '島の見せかた：'; cap.style.cssText = 'font-size:11px;opacity:.8';
+      box.appendChild(cap);
+      bar.classList.remove('iui');
+      bar.style.cssText = 'display:flex;gap:9px;align-items:center;padding:0';
+      box.appendChild(bar);
+    }
+  }
 }
 
 // ---- ① 一覧パネル ----------------------------------------------------
@@ -1416,6 +1951,8 @@ function renderLists(){
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
     if (save){ try { localStorage.setItem(KEY, open ? '1' : '0'); } catch(e){} }
     if (typeof cy !== 'undefined' && cy) setTimeout(() => { try { cy.resize(); } catch(e){} }, 30);
+    // ⭐PAPERISLE-MIND-2027-01-01 ヘッダの高さが変わるので、左上の UI も置き直す
+    setTimeout(() => { if (typeof isleUIPlace === 'function') isleUIPlace(); }, 40);
   };
   b.onclick = () => apply(box.classList.contains('shut'), true);
   let saved = null;
@@ -1447,6 +1984,7 @@ function renderLists(){
 function focusNode(id){
   const t = cy.getElementById(id);
   if (!t.length) return;
+  isleBackToAll(t);                    // PAPERISLE-MIND-2027-01-01
   cy.nodes().unselect();
   t.select();
   cy.animate({ fit:{ eles:t.closedNeighborhood(), padding:90 }, duration:380 });
@@ -1468,6 +2006,10 @@ function applyFilters(){
     const d = n.data('node');
     const box = document.getElementById('f_' + n.data('type'));
     let vis = (!box || box.checked) && (stubOn || !n.data('stub'));
+    /* ⭐PAPERISLE-MIND-2027-01-01 ── 論文の小島を１つだけ出しているあいだは、その小島の論文だけ。
+       ⚠ここだけが「小島のしぼり」の入口＝独自の隠しかたを増やさない。 */
+    if (vis && ISLE_PAPER_SUB && n.data('type') === '論文')
+      vis = (paperIsleOf(n) === ISLE_PAPER_SUB);
     // 本でしぼる：出典を持つノードだけが対象。
     // 出典を1つも持たないノード（本に紐づかない概念・stub）は常に残す。
     // 複数の本にまたがるノードは、どれか1冊でも表示中なら残る（橋を切らないため）。
@@ -1506,7 +2048,18 @@ function search(q){
 
 /* 光らせる処理の本体。検索とダブルクリックの両方から呼ぶ。
    直接つながっているノードとその線だけを残し、あとは薄くする。 */
+/* ⭐PAPERISLE-MIND-2027-01-01 ── 島をしぼっているときに、**隠れている島のノード**を
+     検索・フォーカスしたら、島を「全体」に戻してから光らせる。
+   ⚠これが無いと、開いてすぐに用語を検索しても何も出ない（初期表示が論文の島のため）。 */
+function isleBackToAll(node){
+  if (typeof ISLE_I === 'undefined' || ISLE_I < 0) return false;
+  if (!node || !node.length) return false;
+  if (node.style('display') !== 'none') return false;
+  setIsleNav(-1, true);
+  return true;
+}
 function spotlight(hit, note){
+  isleBackToAll(hit);                  // PAPERISLE-MIND-2027-01-01
   cy.elements().addClass('dim');
   cy.nodes('.isletick').removeClass('dim');    // HEXISLE-MIND-2026-09-17 島の札は薄くしない
   hit.removeClass('dim');
@@ -1894,6 +2447,8 @@ function findByName(s){
    ⭐**置きかた**＝左に A、右に B、⭐**まん中の縦の列に共通の相手**（種類ごと）。 */
 function enterFocusPair(a, b){
   if (!cy || !a || !b || FOCUS_BUSY) return;
+  isleBackToAll(a); isleBackToAll(b);   // PAPERISLE-MIND-2027-01-01
+  setTimeout(() => { try { seaSync(); } catch(e){} }, 60);   // PAPERISLE-MIND-2027-01-01
   FOCUS_BUSY = true;
   const gen = ++FOCUS_GEN;
   try {
@@ -1944,6 +2499,8 @@ function enterFocusPair(a, b){
 
 function enterFocus(node, depth){
   if (!cy || !node || !node.length || FOCUS_BUSY) return;
+  isleBackToAll(node);                 // PAPERISLE-MIND-2027-01-01
+  setTimeout(() => { try { seaSync(); } catch(e){} }, 60);   // PAPERISLE-MIND-2027-01-01
   FOCUS_BUSY = true;
   const gen = ++FOCUS_GEN;
   try {
@@ -2018,6 +2575,7 @@ function refocus(){
 }
 /* ⭐**出る。**⚠計算はしない ── 控えた座標を置き直すだけ。 */
 function exitFocus(){
+  setTimeout(() => { try { seaSync(); } catch(e){} }, 60);   // PAPERISLE-MIND-2027-01-01
   stopFocusBlink();
   clearPeek();   // PEEK-LIGHT
   FOCUS_GEN++;                         // ⚠あとから来る処理を全部むこうにする
