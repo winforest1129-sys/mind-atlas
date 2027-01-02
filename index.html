@@ -1245,13 +1245,30 @@ const PAPER_THEMES = {};
 /* ⭐その論文ノードが入る小島の名前。⚠cytoscape の線の並びは data.json の並び＝md の links の並び */
 var ISLE_POS = {};                 // PAPERISLE-MIND-2027-01-01 島の名前 → {x,y,w,h,n}
 var ISLE_TRAIL = [];               // PAPERISLE-MIND-2027-01-01 渡ってきた島の順（海図の航路）
-function paperIsleOf(n){
+/* ⭐⭐PAPERHOP-MIND-2027-01-02 ── **主な線が論文なら、その論文の島を 1 段だけたどる**
+     （2027-01-02・燻太さんの決め・Item 285の続き）。
+   ⚠前は行き先が論文だと**飛ばしていた**ので、概念への線を 1 本も持たない論文
+     （ほかの論文にだけ線がある追試・反論の類）が、みんな「そのほか」に落ちていた。
+   ⭐**1 段だけ**＝`noHop` を立てて呼ぶので、たどった先の論文はもう論文をたどらない。
+     ⚠論文が互いに引き合っていてもぐるぐる回らない（これが歯止め）。
+   ⚠たどった先が「そのほか」なら採らず、次の線へ移る。
+   ⭐**ほかの報の島は変わらない**＝機械で数えて確かめた（553報のうち動いたのは下の 5 報だけ）。
+     2014 Fox・2020 Martinovic・2021 Crawford・2025 Lind → 思考・言語と機械の知能／
+     2025 Barton → 炎症と気分・精神疾患。
+   ⚠人物にだけ線がある 1980 Basseches・1987 Miller は「そのほか」のまま（燻太さんの決め）。 */
+function paperIsleOf(n, noHop){
   const es = n.outgoers('edge');
   const order = es.filter(e => e.data('w') === '強').toArray()
                   .concat(es.filter(e => e.data('w') !== '強').toArray());
   for (let i = 0; i < order.length; i++){
     const t = order[i].target(), ty = t.data('type');
-    if (ty === '人物' || ty === '論文') continue;     // ⚠行き先が人物・論文なら次の線へ
+    if (ty === '人物') continue;                        // ⚠行き先が人物なら次の線へ
+    if (ty === '論文'){                                 // PAPERHOP-MIND-2027-01-02
+      if (noHop) continue;                              // ⚠たどるのは 1 段だけ
+      const hop = paperIsleOf(t, true);
+      if (hop !== PAPER_ISLE_REST) return hop;
+      continue;                                         // ⚠その先も「そのほか」なら次の線へ
+    }
     const th = PAPER_THEMES[t.data('label') || t.id()];
     if (th) return th;                                  // ⚠表に無い概念も次の線へ
   }
@@ -1472,7 +1489,7 @@ function setIsleNav(i, skipFit){
 })();
 
 
-/* ⭐⭐⭐PAPERISLE-MIND-2027-01-01 ── 島の見せかた（Item 285・熻太さんの決め。ALGA の ISLEUI から移した）。
+/* ⭐⭐⭐PAPERISLE-MIND-2027-01-01 ── 島の見せかた（Item 285・燻太さんの決め。ALGA の ISLEUI から移した）。
    ⭐４つの見せかたを**チェックボックスで出し入れ**する（同時に出してもよい）。
      海図（既定でオン）／一覧／ミニマップ／チップ列。
    ⭐どれも押した島へ渡るだけ ── 中身は `setIsleNav()`。⚠独自の隠しかたは増やさない。
@@ -1560,7 +1577,7 @@ function isleUIMini(){
   });
 }
 /* ⭐⭐海図を出してよい場面かどうか。
-     ⭐出すのは**論文の小島を１つずつ切り替えているとき**だけ（熻太さんの決め）。
+     ⭐出すのは**論文の小島を１つずつ切り替えているとき**だけ（燻太さんの決め）。
      ⚠「全体」「論文（ぜんぶ）」・ほかの種類の島・フォーカス中・島でない並べかたでは出さない。 */
 function seaShouldShow(){
   const cb = document.getElementById('ui_sea');
